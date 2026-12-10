@@ -1,0 +1,26 @@
+import { chromium } from "playwright";
+const out = process.argv[2];
+const b = await chromium.launch({ executablePath: process.env.CHROME });
+const p = await b.newPage({ viewport: { width: 1100, height: 1500 } });
+const logs = [];
+p.on("console", (m) => { if (["error", "warning"].includes(m.type())) logs.push(`${m.type()}: ${m.text()}`); });
+p.on("pageerror", (e) => logs.push(`pageerror: ${e.message}`));
+await p.goto("http://127.0.0.1:8093/");
+await p.fill("#model-input", "HuggingFaceH4/zephyr-7b-beta");
+await p.click("#trace-button");
+await p.waitForSelector(".verdict-word", { timeout: 40000 });
+console.log("verdict:", await p.textContent(".verdict-word"));
+console.log("nodes:", await p.locator(".node").count());
+console.log("status:", await p.textContent("#trace-status"));
+console.log("assistant:", (await p.textContent("#assistant-status")).slice(0, 120));
+// error state
+await p.fill("#model-input", "nobody/zzzz-missing");
+await p.click("#trace-button");
+await p.waitForSelector(".error-box", { timeout: 20000 });
+console.log("error box:", (await p.textContent(".error-box")).slice(0, 140));
+await p.fill("#model-input", "HuggingFaceH4/zephyr-7b-beta");
+await p.click("#trace-button");
+await p.waitForSelector(".verdict-word");
+await p.screenshot({ path: out, fullPage: true });
+console.log("console:", JSON.stringify(logs, null, 1));
+await b.close();

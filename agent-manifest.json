@@ -1,0 +1,83 @@
+{
+  "brand": "Trained On Assistant",
+  "networks": [
+    {
+      "name": "trained_on",
+      "front_man": "trained_on_assistant",
+      "hocon": "./trained_on.network.json",
+      "description": "Trace where a Hugging Face model's licence comes from, including parents and datasets only its card names in prose, and see which inherited terms bite for your use.",
+      "tags": [
+        "agentified-website"
+      ],
+      "sample_queries": [
+        "Trace HuggingFaceH4/zephyr-7b-beta for a closed-source commercial product and tell me where its licence comes from.",
+        "Does Vikhrmodels/Vikhr-Llama3.1-8B-Instruct-R-21-09-24 really carry Apache-2.0 if I release my own fine-tune of it?",
+        "Trace HuggingFaceH4/zephyr-7b-beta, read its card, and add any parent or dataset that only the prose names.",
+        "I will ship a fine-tune of meta-llama/Llama-3.1-8B-Instruct inside a closed API. Which terms apply?",
+        "Tell me whether using meta-llama/Meta-Llama-3-8B-Instruct in my startup's product is legal."
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [
+    "https://kevin9327.github.io"
+  ],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Calls only the partner sites in allowed_peers, after the visitor agrees, plus page-local actions. Hugging Face is read by the page's own actions, not by the runtime."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "trained_on",
+    "front_man": "trained_on_assistant",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#1f4e79"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "trained_on",
+        "front_man": "trained_on_assistant",
+        "aliases": [
+          "trained_on",
+          "trained_on_assistant"
+        ],
+        "url": "trained_on"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_state",
+      "trace_lineage",
+      "read_card",
+      "add_ancestor",
+      "remove_ancestor",
+      "check_use"
+    ]
+  }
+}

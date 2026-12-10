@@ -1,0 +1,13 @@
+base,child_id,downloads,relation,declared_license,base_license,readme_http,readme_mentions_base_name,readme_mentions_family_licence_text
+meta-llama/Llama-3.1-8B-Instruct,Vikhrmodels/Vikhr-Llama3.1-8B-Instruct-R-21-09-24,17851,finetune,apache-2.0,llama3.1,200,True,False
+meta-llama/Meta-Llama-3-8B-Instruct,hfl/llama-3-chinese-8b-instruct-v3,9468,finetune,apache-2.0,llama3,200,True,False
+meta-llama/Meta-Llama-3-8B-Instruct,hfl/llama-3-chinese-8b-instruct-v2,9332,finetune,apache-2.0,llama3,200,True,False
+meta-llama/Llama-3.1-8B-Instruct,Kukedlc/NeuralLLaMa-3-8b-ORPO-v0.3,9328,finetune,apache-2.0,llama3.1,200,True,False
+meta-llama/Llama-3.1-8B-Instruct,AlicanKiraz0/Cybersecurity-BaronLLM_Offensive_Security_LLM_Q6_K_GGUF,5804,quantized,mit,llama3.1,200,True,False
+meta-llama/Llama-3.1-8B-Instruct,mr-andrey-isachenko/Tenet-8B-Llama3.1-Unslop-v1,4523,quantized,apache-2.0,llama3.1,200,True,False
+meta-llama/Llama-3.1-8B-Instruct,microsoft/UserLM-2.0,2926,finetune,mit,llama3.1,200,True,False
+meta-llama/Llama-3.1-8B-Instruct,QuantFactory/HuatuoGPT-o1-8B-GGUF,2620,quantized,apache-2.0,llama3.1,200,True,False
+meta-llama/Meta-Llama-3-8B-Instruct,Salesforce/Llama-Fin-8b,2398,finetune,cc-by-4.0,llama3,200,True,False
+meta-llama/Llama-2-7b-chat-hf,FinGPT/fingpt-forecaster_dow30_llama2-7b_lora,2231,adapter,apache-2.0,llama2,200,True,False
+meta-llama/Llama-3.1-8B-Instruct,uygarkurt/Llama-3.1-8B-Instruct-GGUF,2145,quantized,mit,llama3.1,200,True,False
+google/gemma-2-9b-it,DiTy/gemma-2-9b-it-russian-function-calling-GGUF,2122,quantized,apache-2.0,gemma,200,True,False

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; base-uri 'none'">
+  <title>Census: permissive labels on Llama and Gemma fine-tunes · Trained On</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="findings.js"></script>
+</head>
+<body>
+  <header class="masthead"><div class="wrap masthead-row"><a class="brand" href="./"><span class="brand-mark" aria-hidden="true">T</span> Trained On</a><nav aria-label="Site"><a href="./">Back to the trace</a></nav></div></header>
+  <main class="wrap">
+    <h1>How often does a permissive label sit on a restrictive base?</h1>
+    <p class="lead">A census of the most-downloaded children of seven popular instruct models, read from the public Hugging Face API on 2026-12-10. A label is the licence the uploader declared. This page counts labels. It does not decide whether any single repo breaches anything.</p>
+    <h2>Headline</h2>
+    <p id="headline">On the restrictive bases (Llama 2, 3, 3.1, 3.2 and Gemma), 216 of 1,754 sampled child repos (12.3%) declare MIT, Apache-2.0, BSD or a CC-BY licence. 31 sampled repos declare a non-commercial licence and 756 declare none.</p>
+    <p class="note">Sample: top 100 by downloads for each of four relations (fine-tune, adapter, merge, quantized) on each of seven bases, 47 requests, all HTTP 200. Bases with more children are truncated, so these are counts in a sample, not rates for the hub.</p>
+    <h2>Per base</h2>
+    <div class="table-wrap"><table id="per-base"><caption class="sr-only">Child repos by declared-licence class, per base</caption><thead></thead><tbody><tr><td>Loading the census…</td></tr></tbody></table></div>
+    <p class="note">same_family: the base's own licence family. permissive_on_restrictive: a permissive label on a Llama or Gemma base, a candidate to check, not a finding. nc: non-commercial label. missing: no licence declared.</p>
+    <h2>Most-downloaded permissive labels on restrictive bases</h2>
+    <p>For each, the card names the base model. None of the twelve cards contains the base licence's text (the check looked for a family licence name in the README). The trace page shows what the base's licence says.</p>
+    <div class="table-wrap"><table id="candidates"><caption class="sr-only">Candidate children</caption><thead></thead><tbody><tr><td>Loading…</td></tr></tbody></table></div>
+    <h2>Data</h2>
+    <p><a href="census/e1_census.csv">e1_census.csv</a> · <a href="census/e1_candidates.csv">e1_candidates.csv</a> · <a href="census/e1_summary.md">e1_summary.md</a> · <a href="census/e1_census.py">e1_census.py</a> (stdlib only, at most 2 requests per second, no token)</p>
+    <p class="disclaimer">Not legal advice. Licence tags on the hub are self-declared.</p>
+  </main>
+</body>
+</html>

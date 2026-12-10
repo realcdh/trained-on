@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "trained_on",
+      "front_man": "trained_on_assistant",
+      "aliases": [
+        "trained_on",
+        "trained_on_assistant"
+      ],
+      "url": "trained_on"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

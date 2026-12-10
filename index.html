@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://huggingface.co https://kevin9327.github.io https://api.otari.ai https://eu.api.otari.ai https://otari.ai https://openrouter.ai https://api.openai.com https://generativelanguage.googleapis.com https://api.anthropic.com https://api.groq.com http://127.0.0.1:* http://localhost:*; frame-src 'self' https://kevin9327.github.io; worker-src 'self' blob:; base-uri 'none'; form-action 'none'">
+  <title>Trained On: what is this model's licence really built on?</title>
+  <meta name="description" content="Paste a Hugging Face model id and an intended use. Trained On walks the model's ancestry, including parents and datasets that only the model card's prose names, and shows where the licence on the card and the terms it inherited disagree.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+  <script type="module" src="site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#trace-form">Skip to the trace form</a>
+  <header class="masthead">
+    <div class="wrap masthead-row">
+      <a class="brand" href="./" aria-label="Trained On, home"><span class="brand-mark" aria-hidden="true">T</span> Trained On</a>
+      <nav aria-label="Site">
+        <a href="#results">Lineage</a>
+        <a href="#assistant">Ask the assistant</a>
+        <a href="findings.html">Census</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title">What is this model's licence really built on?</h1>
+      <p class="lead">A model card says one licence. The base models, merged parents and training datasets behind it each carry their own. Trained On walks that ancestry and shows where the label and the inherited terms disagree for the way you plan to use the model.</p>
+
+      <form id="trace-form" class="trace-form" autocomplete="off" novalidate>
+        <div class="field grow">
+          <label for="model-input">Hugging Face model</label>
+          <input id="model-input" name="model" type="text" inputmode="url" spellcheck="false" autocapitalize="off"
+                 placeholder="owner/name or a huggingface.co link" aria-describedby="input-error model-hint" required>
+          <p id="model-hint" class="hint">For example HuggingFaceH4/zephyr-7b-beta</p>
+          <p id="input-error" class="field-error" role="alert" hidden></p>
+        </div>
+        <div class="field">
+          <label for="use-select">How you will use it</label>
+          <select id="use-select" name="use">
+            <option value="closed" selected>Closed-source commercial product (API/SaaS)</option>
+            <option value="release">Release fine-tuned weights publicly</option>
+            <option value="internal">Internal / research only</option>
+          </select>
+        </div>
+        <button id="trace-button" type="submit" class="primary">Trace</button>
+      </form>
+
+      <div id="examples" class="examples">
+        <span class="examples-label" id="examples-label">Try one:</span>
+        <ul aria-labelledby="examples-label">
+          <li><button type="button" class="chip" data-model="HuggingFaceH4/zephyr-7b-beta" data-use="closed">zephyr-7b-beta <span>tags and cards agree</span></button></li>
+          <li><button type="button" class="chip" data-model="Vikhrmodels/Vikhr-Llama3.1-8B-Instruct-R-21-09-24" data-use="release">Vikhr-Llama3.1-8B <span>Apache-2.0 label on a Llama 3.1 fine-tune</span></button></li>
+          <li><button type="button" class="chip" data-model="hfl/llama-3-chinese-8b-instruct-v3" data-use="closed">llama-3-chinese-8b-v3 <span>Apache-2.0 label on a Llama 3 fine-tune</span></button></li>
+          <li><button type="button" class="chip" data-model="unsloth/Llama-3.1-8B-Instruct" data-use="release">unsloth Llama-3.1-8B <span>Llama label kept</span></button></li>
+        </ul>
+      </div>
+      <p class="fine">The trace reads public Hugging Face records straight from your browser. No key, no account, nothing stored. The two Apache-2.0 examples come from the <a href="findings.html">census</a> of Llama fine-tunes that relabel their licence.</p>
+    </section>
+
+    <section id="results" class="results" aria-labelledby="results-heading">
+      <div class="results-head">
+        <h2 id="results-heading" tabindex="-1">Lineage and verdict</h2>
+        <button id="export-json" type="button" class="secondary small" hidden>Download JSON</button>
+      </div>
+      <p id="trace-status" class="status" role="status" aria-live="polite" data-state="idle"></p>
+      <div id="lineage" class="lineage" aria-live="polite">
+        <p class="empty">Nothing traced yet. Paste a model id above, or try one of the examples. The trace runs in your browser and needs no key.</p>
+      </div>
+      <div id="verdict" class="verdict" aria-labelledby="verdict-heading"></div>
+      <noscript><p class="empty">This page needs JavaScript to read the Hugging Face API.</p></noscript>
+    </section>
+
+    <!--
+      Assistant mount (agentify-website skill). The page above works without it: the assistant
+      only adds a reader for what cards say in prose.
+    -->
+    <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+      <h2 id="assistant-heading">Ask Trained On</h2>
+      <p>The trace follows the hub's tags. Many cards name more in prose: "fine-tuned on a mix of ...", "merged from X and Y". The assistant reads that prose, adds an ancestor only when the repo exists on the hub and the card sentence is quoted word for word, then explains the verdict in plain words. It can also ask <a id="licenseledger-link" href="https://kevin9327.github.io/license-ledger/">LicenseLedger</a>, another agentic site, about your application's own code, after you agree.</p>
+      <p class="assistant-note">The assistant needs your own LLM key. Your messages and the lineage it reads go to the LLM provider you choose in the settings below. It never has a tool that cannot be undone on this page.</p>
+      <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. The trace above still works.</p>
+      <div id="agent-app">
+        <div data-ns-slot="header"></div>
+        <div class="assistant-panels">
+          <div data-ns-slot="chat"></div>
+          <div data-ns-slot="agents"></div>
+        </div>
+        <div data-ns-slot="settings"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p><strong>Not legal advice.</strong> Licence tags on the hub are self-declared by whoever uploaded the repo. Clause quotes come from the licence texts read on 2026-12-10; see <a href="LICENSE-SOURCES.md">the source of each text</a>. Code is MIT-licensed.</p>
+      <p>Agent network: <code>trained_on</code> · Other agentic sites can call it at <code>https://realcdh.github.io/trained-on/trained_on</code></p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "networks": [
+    {
+      "name": "trained_on"
+    }
+  ],
+  "actions": {
+    "version": 1,
+    "module": "./bridge-actions.js"
+  }
+}

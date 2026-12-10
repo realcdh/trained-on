@@ -1,0 +1,15 @@
+# Judgment calls
+
+Decisions made while building, each with why and how to revert.
+
+- `trace_lineage` is effect `write` on the page (it replaces what the page shows). The bridge copy is a stateless `read` open to `"*"`: it returns public hub facts and public licence quotes only, imports DOM-free modules, and holds no visitor state. Revert: drop it from bridge-actions.js and rebuild.
+- No irreversible action exists, so `DIALOGS` in site.js is empty and the template's dialog, consent-focus and approved-record tests are not in tests/agentified.test.mjs. Kept: network valid, actions match manifest, read as tool, write changes state, refusals.
+- add_ancestor grounding: the repo must resolve on the hub and the quote must be a verbatim substring of the child's README (whitespace and case folded, 12+ characters) that names the ancestor's id or repo name. The page offers the same through "Read card sentences" (+ model / + dataset), so a visitor without a key can do it by hand.
+- Licence clause table is read from real texts saved in data/licence_texts/ (copies of ../분석/licence_texts). Every quote is 25 words or fewer and checked against its file by a test. Licences not read are `unverified` stubs: the page claims nothing for them and says so. `openrail`, `bigscience-openrail-m` and `bigscience-bloom-rail-1.0` are unverified (the BLOOM text was saved but not used). Gemma `commercial` is recorded as absent (the terms read do not restrict it), and the rules do not treat it as a restriction.
+- Verdict words are fixed: Consistent / Check these terms / Unknown — licence missing. A missing licence alone gives Unknown; any conflict, drift or duty gives Check these terms. "Drift" means a permissive-labelled descendant of a heavier-licence ancestor. Unlabelled merges are not drift; they show as Unknown. E1 uses the same definition as a candidate, not a finding.
+- Datasets only get NC, share-alike, unverified and note findings, with a caveat that dataset licences and model licences are different legal questions.
+- CSP: style-src has 'unsafe-inline' because the runtime injects style elements. connect-src lists the LLM providers the settings offer plus localhost for local servers. Verified clean in the Playwright console (the only console line is the hub's expected 401 for a missing repo).
+- The runtime dir is copied unchanged from the skill. The assistant section is a mount only; app.js loads without it, so the trace works if the assistant fails to boot (status line says so).
+- Sample queries include one the site declines (the "is it legal" question: the answer uses the verdict words and says it is not legal advice).
+- Playwright: the cached browser is chromium-1223 while npm `playwright@1.57` expects another build, so the smoke script passes `executablePath` (env CHROME). `_dev/node_modules` is gitignored.
+- E2 files are prepared and not run. e2_run.mjs selects the runtime's settings fields by label; check those selectors against the runtime version before the real run.
