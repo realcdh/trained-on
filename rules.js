@@ -256,6 +256,8 @@ export function evaluate(nodes, use) {
         quote: cell && cell.status === "found" ? cell.quote : null,
         source: ares.entry.sourceUrl,
         driftChild: byId.has(child.id) ? child.id : null,
+        childId: child.id,
+        childLicense: cres.entry.id,
       });
     }
   }
@@ -280,9 +282,11 @@ export function evaluate(nodes, use) {
 export function groupFindings(findings) {
   const groups = new Map();
   for (const finding of findings) {
-    const key = finding.rule === "drift" || finding.rule === "gated"
-      ? finding.id
-      : `${finding.rule}|${finding.licenseId}|${finding.nodeKind}`;
+    // One drift card per (child, licence): Llama-3.1-8B and its Instruct sibling under the same
+    // licence are one fact about the child's label, not two.
+    const key = finding.rule === "drift"
+      ? `drift|${finding.childId}|${finding.licenseId}`
+      : finding.rule === "gated" ? finding.id : `${finding.rule}|${finding.licenseId}|${finding.nodeKind}`;
     if (!groups.has(key)) {
       groups.set(key, { key, kind: finding.kind, rule: finding.rule, title: finding.title, text: finding.text,
         quote: finding.quote, source: finding.source, licenseLabel: finding.licenseLabel, licenseId: finding.licenseId,
@@ -290,6 +294,15 @@ export function groupFindings(findings) {
     }
     groups.get(key).nodes.push(finding.nodeId);
   }
+  for (const g of groups.values()) {
+    if (g.rule === "drift" && g.nodes.length > 1) {
+      const f = findings.find((x) => x.rule === "drift" && `drift|${x.childId}|${x.licenseId}` === g.key);
+      g.title = `${f.childId} says ${f.childLicense}; ${g.nodes.join(" and ")} are under ${g.licenseLabel}`;
+    }
+  }
+  // A drift card already quotes its clause; drop the duty card that repeats the same clause.
+  const driftClauses = new Set([...groups.values()].filter((g) => g.rule === "drift").map((g) => `${g.licenseId}|${g.field}`));
+  const kept = [...groups.values()].filter((g) => g.kind !== "duty" || !driftClauses.has(`${g.licenseId}|${g.field}`));
   const order = { conflict: 0, drift: 1, duty: 2, note: 3 };
-  return [...groups.values()].sort((a, b) => order[a.kind] - order[b.kind]);
+  return kept.sort((a, b) => order[a.kind] - order[b.kind]);
 }

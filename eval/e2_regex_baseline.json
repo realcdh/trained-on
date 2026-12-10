@@ -1,0 +1,140 @@
+{
+ "summary": {
+  "prose_only_total": 11,
+  "found": 11,
+  "wrong_additions": 25
+ },
+ "rows": [
+  {
+   "id": "lightblue/suzume-llama-3-8B-multilingual",
+   "truth": [
+    "lightblue/tagengo-gpt4",
+    "lmsys/lmsys-chat-1m",
+    "kunishou/hh-rlhf-49k-ja",
+    "openchat/openchat_sharegpt4_dataset"
+   ],
+   "found": [
+    "lightblue/tagengo-gpt4",
+    "lmsys/lmsys-chat-1m",
+    "kunishou/hh-rlhf-49k-ja",
+    "openchat/openchat_sharegpt4_dataset"
+   ],
+   "wrong": [
+    "lightblue/suzume-llama-3-8b-multilingual-gguf",
+    "nexusflow/starling-lm-7b-beta",
+    "megagonlabs/instruction_ja"
+   ]
+  },
+  {
+   "id": "princeton-nlp/Llama-3-8B-ProLong-64k-Base",
+   "truth": [],
+   "found": [],
+   "wrong": [
+    "princeton_nlp/llama-3-8b-prolong-64k-base",
+    "princeton-nlp/llama-3-8b-prolong-512k-instruct",
+    "princeton-nlp/llama-3-8b-prolong-64k-instruct",
+    "princeton_nlp/llama-3-8b-prolong-64k-instruct",
+    "princeton-nlp/llama-3-8b-prolong-512k-base",
+    "princeton_nlp/llama-3-8b-prolong-512k-base",
+    "princeton_nlp/llama-3-8b-prolong-512k-instruct",
+    "princeton-nlp/prolong-data-512k",
+    "huggingfaceh4/ultrachat_200k"
+   ]
+  },
+  {
+   "id": "lightblue/suzume-llama-3-8B-japanese",
+   "truth": [
+    "kunishou/hh-rlhf-49k-ja",
+    "openchat/openchat_sharegpt4_dataset",
+    "lmsys/lmsys-chat-1m"
+   ],
+   "found": [
+    "kunishou/hh-rlhf-49k-ja",
+    "openchat/openchat_sharegpt4_dataset",
+    "lmsys/lmsys-chat-1m"
+   ],
+   "wrong": [
+    "lightblue/tagengo-gpt4",
+    "lightblue-tech/japanese_llm_eval",
+    "image/png",
+    "lightblue/suzume-llama-3-8b-multilingual",
+    "nexusflow/starling-lm-7b-beta",
+    "megagonlabs/instruction_ja"
+   ]
+  },
+  {
+   "id": "NCSOFT/Llama-3-OffsetBias-RM-8B",
+   "truth": [],
+   "found": [],
+   "wrong": []
+  },
+  {
+   "id": "saishf/Merge-Mayhem-L3-V2.1",
+   "truth": [],
+   "found": [],
+   "wrong": []
+  },
+  {
+   "id": "matrixportalx/Llama3-Turkish",
+   "truth": [],
+   "found": [],
+   "wrong": []
+  },
+  {
+   "id": "UKzExecution/LlamaExecutor-8B-3.0.5",
+   "truth": [],
+   "found": [],
+   "wrong": [
+    "huggingfaceh4/ifeval",
+    "hendrycks/competition_math",
+    "idavidrein/gpqa",
+    "taur-lab/musr",
+    "tiger-lab/mmlu-pro",
+    "open-llm-leaderboard/details_ukzexecution__llamaexecutor-8b-3.0.5"
+   ]
+  },
+  {
+   "id": "vdtry06/deveerbench-llama3-v3-hf",
+   "truth": [
+    "mlx-community/meta-llama-3-8b-instruct-4bit"
+   ],
+   "found": [
+    "mlx-community/meta-llama-3-8b-instruct-4bit"
+   ],
+   "wrong": [
+    "vdtry06/deveerbench-llama3-v3"
+   ]
+  },
+  {
+   "id": "ArpitSinghGautam/MonsterAPI-LLaMA3-Hackathon-Model-3",
+   "truth": [
+    "flytech/python-codes-25k"
+   ],
+   "found": [
+    "flytech/python-codes-25k"
+   ],
+   "wrong": []
+  },
+  {
+   "id": "smhsmh/llama3-8b-persian-lora",
+   "truth": [
+    "smhsmh/persian-bitnet-sft"
+   ],
+   "found": [
+    "smhsmh/persian-bitnet-sft"
+   ],
+   "wrong": []
+  },
+  {
+   "id": "matrixportalx/Llama3-Turkish-GGUF",
+   "truth": [
+    "matrixportalx/llama3-turkish"
+   ],
+   "found": [
+    "matrixportalx/llama3-turkish"
+   ],
+   "wrong": []
+  }
+ ],
+ "note": "Run 2026-12-10. Tag nodes from e2_results.json tagsOnly; renamed ids folded with the same aliases as e2_relabel.json."
+}

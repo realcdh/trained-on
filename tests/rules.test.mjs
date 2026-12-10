@@ -138,3 +138,15 @@ test("grouping puts one clause shared by several nodes on one line", () => {
   assert.equal(mau.length, 1);
   assert.deepEqual(mau[0].nodes, ["a/child", "m/one", "m/two"]);
 });
+
+test("two Llama 3.1 ancestors of one Apache-2.0 card make one drift card naming both", () => {
+  const nodes = [node("a/child", "apache-2.0"),
+    node("meta-llama/Llama-3.1-8B-Instruct", "llama3.1", { from: "a/child", depth: 1 }),
+    node("meta-llama/Llama-3.1-8B", "llama3.1", { from: "meta-llama/Llama-3.1-8B-Instruct", depth: 2 })];
+  const groups = groupFindings(evaluate(nodes, "closed").findings).filter((g) => g.kind === "drift");
+  assert.equal(groups.length, 1);
+  assert.deepEqual(groups[0].nodes, ["meta-llama/Llama-3.1-8B-Instruct", "meta-llama/Llama-3.1-8B"]);
+  assert.match(groups[0].title, /^a\/child says apache-2.0; .* and .* are under /);
+  const all = groupFindings(evaluate(nodes, "closed").findings);
+  assert.ok(!all.some((g) => g.kind === "duty" && g.field === "naming"), "the drift card already quotes the naming clause");
+});
