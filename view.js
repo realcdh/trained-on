@@ -204,10 +204,12 @@ export function renderVerdict(state) {
   const v = state.verdict;
   const groups = groupFindings(v.findings);
   const counts = [];
+  // Count the cards shown (grouped findings), not the raw findings behind them.
+  const ONE = { conflict: "conflict", drift: "licence drift", duty: "term to meet", note: "good to know" };
+  const MANY = { conflict: "conflicts", drift: "licence drifts", duty: "terms to meet", note: "good to know" };
   for (const kind of ["conflict", "drift", "duty", "note"]) {
-    if (v.counts[kind]) {
-      counts.push(`${v.counts[kind]} ${KIND_LABELS[kind].toLowerCase()}`);
-    }
+    const n = groups.filter((g) => g.kind === kind).length;
+    if (n) counts.push(`${n} ${n === 1 ? ONE[kind] : MANY[kind]}`);
   }
   const unknownText = v.unknown.length
     ? `No licence found for: ${v.unknown.join(", ")}.` : "";
