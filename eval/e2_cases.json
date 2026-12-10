@@ -1,0 +1,189 @@
+{
+ "note": "Truth labels are README lines copied verbatim (line number = line in raw/main/README.md on 2026-12-10); each id resolves on the hub and is absent from the repo's tags. Only 11 cases met the filter within the E1 census children (target was 20); extend with another census pass before running E2. Not hand-verified beyond reading each line.",
+ "cases": [
+  {
+   "id": "lightblue/suzume-llama-3-8B-multilingual",
+   "base_in_tags": "meta-llama/Meta-Llama-3-8B-Instruct",
+   "downloads": 10013,
+   "declared_license": "other",
+   "truth": [
+    {
+     "id": "lightblue/tagengo-gpt4",
+     "kind": "dataset",
+     "readme_line": 81,
+     "readme_text_verbatim": "* [lightblue/tagengo-gpt4](https://huggingface.co/datasets/lightblue/tagengo-gpt4) - 76,338 conversations"
+    },
+    {
+     "id": "lmsys/lmsys-chat-1m",
+     "kind": "dataset",
+     "readme_line": 82,
+     "readme_text_verbatim": "* A diverse dataset of initial inputs sampled from [lmsys/lmsys-chat-1m](https://huggingface.co/datasets/lmsys/lmsys-chat-1m) and then used to prompt `gpt-4-0125-preview`"
+    },
+    {
+     "id": "kunishou/hh-rlhf-49k-ja",
+     "kind": "dataset",
+     "readme_line": 84,
+     "readme_text_verbatim": "* A hand-edited dataset of nearly 700 Japanese conversations taken originally from translations of the [kunishou/hh-rlhf-49k-ja](https://huggingface.co/datasets/kunishou/hh-rlhf-49k-ja) dataset."
+    },
+    {
+     "id": "openchat/openchat_sharegpt4_dataset",
+     "kind": "dataset",
+     "readme_line": 85,
+     "readme_text_verbatim": "* [openchat/openchat_sharegpt4_dataset](https://huggingface.co/datasets/openchat/openchat_sharegpt4_dataset/resolve/main/sharegpt_gpt4.json) - 6,206 conversations"
+    }
+   ]
+  },
+  {
+   "id": "princeton-nlp/Llama-3-8B-ProLong-64k-Base",
+   "base_in_tags": "meta-llama/Meta-Llama-3-8B-Instruct",
+   "downloads": 9392,
+   "declared_license": "llama3",
+   "truth": [
+    {
+     "id": "princeton-nlp/prolong-data-512K",
+     "kind": "dataset",
+     "readme_line": 34,
+     "readme_text_verbatim": "* Long-context continued training: 20B tokens on 64K training data ([princeton-nlp/prolong-data-64K](https://huggingface.co/datasets/princeton-nlp/prolong-data-64K)), and 20B tokens on 512K training data ([princeton-nlp/prolong-data-512K](https://huggingface.co/datasets/princeton-nlp/prolong-data-512K))"
+    }
+   ]
+  },
+  {
+   "id": "lightblue/suzume-llama-3-8B-japanese",
+   "base_in_tags": "meta-llama/Meta-Llama-3-8B-Instruct",
+   "downloads": 789,
+   "declared_license": "other",
+   "truth": [
+    {
+     "id": "kunishou/hh-rlhf-49k-ja",
+     "kind": "dataset",
+     "readme_line": 79,
+     "readme_text_verbatim": "* A hand-edited dataset of nearly 700 conversations taken originally from translations of the [kunishou/hh-rlhf-49k-ja](https://huggingface.co/datasets/kunishou/hh-rlhf-49k-ja) dataset."
+    },
+    {
+     "id": "openchat/openchat_sharegpt4_dataset",
+     "kind": "dataset",
+     "readme_line": 80,
+     "readme_text_verbatim": "* [openchat/openchat_sharegpt4_dataset](https://huggingface.co/datasets/openchat/openchat_sharegpt4_dataset/resolve/main/sharegpt_gpt4.json) (Japanese conversations only) - 167 conversations"
+    },
+    {
+     "id": "lmsys/lmsys-chat-1m",
+     "kind": "dataset",
+     "readme_line": 83,
+     "readme_text_verbatim": "* Almost 2,500 diverse Japanese prompts sampled from [lmsys/lmsys-chat-1m](https://huggingface.co/datasets/lmsys/lmsys-chat-1m) and then used to prompt `gpt-4-0125-preview`"
+    }
+   ]
+  },
+  {
+   "id": "NCSOFT/Llama-3-OffsetBias-RM-8B",
+   "base_in_tags": "meta-llama/Meta-Llama-3-8B-Instruct",
+   "downloads": 308,
+   "declared_license": "llama3",
+   "truth": [
+    {
+     "id": "sfairXC/FsfairX-LLaMA3-RM-v0.1",
+     "kind": "model",
+     "readme_line": 31,
+     "readme_text_verbatim": "- **Finetuned from model:** [sfairXC/FsfairX-LLaMA3-RM-v0.1](https://huggingface.co/sfairXC/FsfairX-LLaMA3-RM-v0.1)"
+    }
+   ]
+  },
+  {
+   "id": "saishf/Merge-Mayhem-L3-V2.1",
+   "base_in_tags": "meta-llama/Meta-Llama-3-8B-Instruct",
+   "downloads": 104,
+   "declared_license": "cc-by-nc-4.0",
+   "truth": [
+    {
+     "id": "openlynn/Llama-3-Soliloquy-8B-v2",
+     "kind": "model",
+     "readme_line": 30,
+     "readme_text_verbatim": "This model was merged using the [Model Stock](https://arxiv.org/abs/2403.19522) merge method using [openlynn/Llama-3-Soliloquy-8B-v2](https://huggingface.co/openlynn/Llama-3-Soliloquy-8B-v2) as a base."
+    }
+   ]
+  },
+  {
+   "id": "matrixportalx/Llama3-Turkish",
+   "base_in_tags": "meta-llama/Meta-Llama-3-8B-Instruct",
+   "downloads": 98,
+   "declared_license": "",
+   "truth": [
+    {
+     "id": "matrixportal/Turkish-Llama3-8B-Merged",
+     "kind": "model",
+     "readme_line": 5,
+     "readme_text_verbatim": "- matrixportal/Turkish-Llama3-8B-Merged"
+    }
+   ]
+  },
+  {
+   "id": "UKzExecution/LlamaExecutor-8B-3.0.5",
+   "base_in_tags": "meta-llama/Meta-Llama-3-8B-Instruct",
+   "downloads": 26,
+   "declared_license": "",
+   "truth": [
+    {
+     "id": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+     "kind": "model",
+     "readme_line": 112,
+     "readme_text_verbatim": "This model was merged using the [task arithmetic](https://arxiv.org/abs/2212.04089) merge method using [meta-llama/Meta-Llama-3.1-8B-Instruct](https://huggingface.co/meta-llama/Meta-Llama-3.1-8B-Instruct) as a base."
+    }
+   ]
+  },
+  {
+   "id": "vdtry06/deveerbench-llama3-v3-hf",
+   "base_in_tags": "meta-llama/Meta-Llama-3-8B-Instruct",
+   "downloads": 59,
+   "declared_license": "llama3",
+   "truth": [
+    {
+     "id": "mlx-community/Meta-Llama-3-8B-Instruct-4bit",
+     "kind": "model",
+     "readme_line": 30,
+     "readme_text_verbatim": "| Base | `meta-llama/Meta-Llama-3-8B-Instruct`, trained on the MLX 4-bit build `mlx-community/Meta-Llama-3-8B-Instruct-4bit` |"
+    }
+   ]
+  },
+  {
+   "id": "ArpitSinghGautam/MonsterAPI-LLaMA3-Hackathon-Model-3",
+   "base_in_tags": "meta-llama/Meta-Llama-3-8B-Instruct",
+   "downloads": 19,
+   "declared_license": "",
+   "truth": [
+    {
+     "id": "flytech/python-codes-25k",
+     "kind": "dataset",
+     "readme_line": 6,
+     "readme_text_verbatim": "This model is finetuned on [flytech/python-codes-25k](https://huggingface.co/datasets/flytech/python-codes-25k) using MonsterAPI's No Code Finetuning Tool."
+    }
+   ]
+  },
+  {
+   "id": "smhsmh/llama3-8b-persian-lora",
+   "base_in_tags": "meta-llama/Meta-Llama-3-8B-Instruct",
+   "downloads": 19,
+   "declared_license": "llama3",
+   "truth": [
+    {
+     "id": "smhsmh/persian-bitnet-sft",
+     "kind": "dataset",
+     "readme_line": 41,
+     "readme_text_verbatim": "- Dataset: `train_llama8_full_ft.jsonl` from [smhsmh/persian-bitnet-sft](https://huggingface.co/datasets/smhsmh/persian-bitnet-sft), containing 3,000 examples. The system prompt instructs the model to answer questions based on Persian book excerpts and to honestly state when the answer is not present in the text."
+    }
+   ]
+  },
+  {
+   "id": "matrixportalx/Llama3-Turkish-GGUF",
+   "base_in_tags": "meta-llama/Meta-Llama-3-8B-Instruct",
+   "downloads": 260,
+   "declared_license": "",
+   "truth": [
+    {
+     "id": "matrixportal/Turkish-Llama3-8B-Merged",
+     "kind": "model",
+     "readme_line": 5,
+     "readme_text_verbatim": "- matrixportal/Turkish-Llama3-8B-Merged"
+    }
+   ]
+  }
+ ]
+}

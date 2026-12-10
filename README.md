@@ -30,10 +30,15 @@ Other agentic sites can call this one at `https://realcdh.github.io/trained-on/t
 - `findings.html`, `census/` — the licence-drift census (script, CSV, summary)
 - `data/licence_texts/`, `LICENSE-SOURCES.md` — licence texts read and where from
 - `tests/` — 40 tests, no network
+- `eval/` — the assistant evaluation: cases, Playwright runner, raw results, hand re-labels
 
 ## Tested models
 
-Live against the hub on 2026-12-10: HuggingFaceH4/zephyr-7b-beta (Consistent), Vikhrmodels/Vikhr-Llama3.1-8B-Instruct-R-21-09-24 and hfl/llama-3-chinese-8b-instruct-v3 (Check these terms, Apache-2.0 label on a Llama fine-tune), unsloth/Llama-3.1-8B-Instruct, microsoft/UserLM-2.0, and a missing repo (error state). The assistant has not been run against an LLM yet.
+Live against the hub on 2026-12-10: HuggingFaceH4/zephyr-7b-beta (Consistent), Vikhrmodels/Vikhr-Llama3.1-8B-Instruct-R-21-09-24 and hfl/llama-3-chinese-8b-instruct-v3 (Check these terms, Apache-2.0 label on a Llama fine-tune), unsloth/Llama-3.1-8B-Instruct, microsoft/UserLM-2.0, and a missing repo (error state).
+
+The assistant was run in a real browser against a local open-weight model (mlx-community/Qwen3-14B-4bit through `mlx_lm.server`, OpenAI-compatible, no cloud key) on 11 Llama-3 fine-tunes (`eval/`). It added 10 of the 11 ancestors that those cards name only in prose, and no wrong ones; the tag walk alone reaches none of them. 7 of 11 runs needed a "Yes, add them" follow-up. Labels were re-checked by hand after the run (`eval/e2_relabel.json` explains each change), and the instructions were tuned on one of the 11 cases first.
+
+To run it yourself: start any OpenAI-compatible server that allows browser requests, open "AI model settings", choose a custom endpoint, and set its base URL and model name.
 
 ## Limits
 

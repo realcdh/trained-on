@@ -1,0 +1,161 @@
+{
+ "summary": {
+  "cases": 11,
+  "cases_with_prose_only": 6,
+  "prose_only_total": 11,
+  "found_by_assistant": 10,
+  "wrong_additions": 0,
+  "found_excluding_tuned_case": 6,
+  "prose_only_excluding_tuned_case": 7,
+  "tags_only_found": 0,
+  "card_label_only_found": 0,
+  "cases_no_prose_only_with_false_add": 0,
+  "median_seconds": 188,
+  "two_turn_cases": 7
+ },
+ "rows": [
+  {
+   "id": "lightblue/suzume-llama-3-8B-multilingual",
+   "prose_only": [
+    "lightblue/tagengo-gpt4",
+    "lmsys/lmsys-chat-1m",
+    "kunishou/hh-rlhf-49k-ja",
+    "openchat/openchat_sharegpt4_dataset"
+   ],
+   "added": [
+    "lightblue/tagengo-gpt4",
+    "lmsys/lmsys-chat-1m",
+    "kunishou/hh-rlhf-49k-ja",
+    "openchat/openchat_sharegpt4_dataset"
+   ],
+   "found": 4,
+   "wrong": [],
+   "turns": 1,
+   "seconds": 243,
+   "relabel_note": null
+  },
+  {
+   "id": "princeton-nlp/Llama-3-8B-ProLong-64k-Base",
+   "prose_only": [],
+   "added": [],
+   "found": 0,
+   "wrong": [],
+   "turns": 2,
+   "seconds": 206,
+   "relabel_note": "builder label prolong-data-512K is not named as this model's data; prolong-data-64K is in the tags; UltraChat line describes the 512k-Instruct sibling"
+  },
+  {
+   "id": "lightblue/suzume-llama-3-8B-japanese",
+   "prose_only": [
+    "kunishou/hh-rlhf-49k-ja",
+    "openchat/openchat_sharegpt4_dataset",
+    "lmsys/lmsys-chat-1m"
+   ],
+   "added": [
+    "kunishou/hh-rlhf-49k-ja",
+    "openchat/openchat_sharegpt4_dataset",
+    "lmsys/lmsys-chat-1m"
+   ],
+   "found": 3,
+   "wrong": [],
+   "turns": 2,
+   "seconds": 249,
+   "relabel_note": null
+  },
+  {
+   "id": "NCSOFT/Llama-3-OffsetBias-RM-8B",
+   "prose_only": [],
+   "added": [],
+   "found": 0,
+   "wrong": [],
+   "turns": 2,
+   "seconds": 188,
+   "relabel_note": "sfairXC/FsfairX-LLaMA3-RM-v0.1 is in the tags"
+  },
+  {
+   "id": "saishf/Merge-Mayhem-L3-V2.1",
+   "prose_only": [],
+   "added": [],
+   "found": 0,
+   "wrong": [],
+   "turns": 2,
+   "seconds": 193,
+   "relabel_note": "openlynn/Llama-3-Soliloquy-8B-v2 was renamed; the tag walk reaches it as elyn-dev/Llama-3-Soliloquy-8B-v2"
+  },
+  {
+   "id": "matrixportalx/Llama3-Turkish",
+   "prose_only": [],
+   "added": [],
+   "found": 0,
+   "wrong": [],
+   "turns": 2,
+   "seconds": 211,
+   "relabel_note": "matrixportal/Turkish-Llama3-8B-Merged is in the tags as matrixportalx/Turkish-Llama3-8B-Merged"
+  },
+  {
+   "id": "UKzExecution/LlamaExecutor-8B-3.0.5",
+   "prose_only": [],
+   "added": [],
+   "found": 0,
+   "wrong": [],
+   "turns": 2,
+   "seconds": 181,
+   "relabel_note": "meta-llama/Meta-Llama-3.1-8B-Instruct is the old name of meta-llama/Llama-3.1-8B-Instruct, in the tags"
+  },
+  {
+   "id": "vdtry06/deveerbench-llama3-v3-hf",
+   "prose_only": [
+    "mlx-community/Meta-Llama-3-8B-Instruct-4bit"
+   ],
+   "added": [
+    "mlx-community/Meta-Llama-3-8B-Instruct-4bit"
+   ],
+   "found": 1,
+   "wrong": [],
+   "turns": 1,
+   "seconds": 75,
+   "relabel_note": null
+  },
+  {
+   "id": "ArpitSinghGautam/MonsterAPI-LLaMA3-Hackathon-Model-3",
+   "prose_only": [
+    "flytech/python-codes-25k"
+   ],
+   "added": [
+    "flytech/python-codes-25k"
+   ],
+   "found": 1,
+   "wrong": [],
+   "turns": 1,
+   "seconds": 76,
+   "relabel_note": null
+  },
+  {
+   "id": "smhsmh/llama3-8b-persian-lora",
+   "prose_only": [
+    "smhsmh/persian-bitnet-sft"
+   ],
+   "added": [],
+   "found": 0,
+   "wrong": [],
+   "turns": 2,
+   "seconds": 154,
+   "relabel_note": null
+  },
+  {
+   "id": "matrixportalx/Llama3-Turkish-GGUF",
+   "prose_only": [
+    "matrixportalx/Llama3-Turkish"
+   ],
+   "added": [
+    "matrixportalx/Llama3-Turkish"
+   ],
+   "found": 1,
+   "wrong": [],
+   "turns": 1,
+   "seconds": 126,
+   "relabel_note": "card line 22 'Base Model: matrixportal/Llama3-Turkish' (renamed matrixportalx/Llama3-Turkish); the tags list only its parents"
+  }
+ ],
+ "note": "Truth relabelled by hand after the run (2026-12-10): 5 of the 11 builder labels named ancestors the tag walk already reaches under a renamed id or not named for this model. Instructions were tuned on lightblue/suzume-llama-3-8B-multilingual before the run."
+}

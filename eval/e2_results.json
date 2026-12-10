@@ -1,0 +1,367 @@
+{
+  "summary": {
+    "model": "mlx-community/Qwen3-14B-4bit",
+    "provider": "http://127.0.0.1:8090/v1",
+    "cases": 11,
+    "meanRecallAssistant": 0.36363636363636365,
+    "meanRecallTagsOnly": 0.09090909090909091,
+    "meanRecallCardOnly": 0,
+    "totalWrongAdditions": 1,
+    "errors": 0
+  },
+  "results": [
+    {
+      "id": "lightblue/suzume-llama-3-8B-multilingual",
+      "truth": [
+        "lightblue/tagengo-gpt4",
+        "lmsys/lmsys-chat-1m",
+        "kunishou/hh-rlhf-49k-ja",
+        "openchat/openchat_sharegpt4_dataset"
+      ],
+      "assistantAdded": [
+        "lightblue/tagengo-gpt4",
+        "lmsys/lmsys-chat-1m",
+        "kunishou/hh-rlhf-49k-ja",
+        "openchat/openchat_sharegpt4_dataset"
+      ],
+      "error": null,
+      "tagsOnly": [
+        "meta-llama/Meta-Llama-3-8B-Instruct"
+      ],
+      "cardOnly": [],
+      "seconds": 243,
+      "turns": 1,
+      "replies": [
+        "Trace lightblue/suzume-llama-3-8B-multilingual for a closed-source commercial product, read its card, and add any parent or dataset that only the card names.",
+        "The model lightblue/suzume-llama-3-8B-multilingual for a closed-source commercial product has the following lineage and licensing terms:\n\nBase Model: meta-llama/Meta-Llama-3-8B-Instruct (Llama 3), with the following obligations:\nTerms not in our table apply to lightblue/suzume-llama-3-8B-multilingual.\nIf your product has more than 700 million monthly active users, you must request a license from Meta.\nYou must include \"Llama 3\" at the beginning of your model name.\nYou must prominently display \"Built with Meta Llama 3\".\nYou must adhere to the Acceptable Use Policy for the Llama Materials.\nYou must not use the Llama Materials or outputs to improve other models.\nTraining Data:\nlightblue/tagengo-gpt4 (76,338 conversations)\nlmsys/lmsys-chat-1m (unknown license)\nkunishou/hh-rlhf-49k-ja (unknown license)\nopenchat/openchat_sharegpt4_dataset (6,206 conversations)\n\nFor lmsys/lmsys-chat-1m and kuni"
+      ],
+      "cardEvidence": [
+        {
+          "id": "lightblue/tagengo-gpt4",
+          "quote": "* [lightblue/tagengo-gpt4](https://huggingface.co/datasets/lightblue/tagengo-gpt4) - 76,338 conversations"
+        },
+        {
+          "id": "lmsys/lmsys-chat-1m",
+          "quote": "* A diverse dataset of initial inputs sampled from [lmsys/lmsys-chat-1m](https://huggingface.co/datasets/lmsys/lmsys-chat-1m) and then used to prompt `gpt-4-0125-preview`"
+        },
+        {
+          "id": "kunishou/hh-rlhf-49k-ja",
+          "quote": "* A hand-edited dataset of nearly 700 Japanese conversations taken originally from translations of the [kunishou/hh-rlhf-49k-ja](https://huggingface.co/datasets/kunishou/hh-rlhf-49k-ja) dataset."
+        },
+        {
+          "id": "openchat/openchat_sharegpt4_dataset",
+          "quote": "* [openchat/openchat_sharegpt4_dataset](https://huggingface.co/datasets/openchat/openchat_sharegpt4_dataset/resolve/main/sharegpt_gpt4.json) - 6,206 conversations"
+        }
+      ],
+      "recall": 1,
+      "wrongAdditions": [],
+      "tagsOnlyRecall": 0
+    },
+    {
+      "id": "princeton-nlp/Llama-3-8B-ProLong-64k-Base",
+      "truth": [
+        "princeton-nlp/prolong-data-512K"
+      ],
+      "assistantAdded": [],
+      "error": null,
+      "tagsOnly": [
+        "meta-llama/Meta-Llama-3-8B-Instruct",
+        "princeton-nlp/prolong-data-64K"
+      ],
+      "cardOnly": [],
+      "seconds": 206,
+      "turns": 2,
+      "replies": [
+        "Trace princeton-nlp/Llama-3-8B-ProLong-64k-Base for a closed-source commercial product, read its card, and add any parent or dataset that only the card names.",
+        "The model princeton-nlp/Llama-3-8B-ProLong-64k-Base has the following lineage and licensing considerations for a closed-source commercial product:\n\nBase Model: meta-llama/Meta-Llama-3-8B-Instruct (Fine-tuned from)\nLicense: Llama 3 (Meta)\nTerms: Requires a license for use in products with more than 700 million monthly active users. Must include \"Llama 3\" in the model name, display attribution, and adhere to Meta's Acceptable Use Policy.\nTraining Data: princeton-nlp/prolong-data-64K (Dataset)\nLicense: No license specified for the dataset.\nNote: The dataset combines multiple sources, including The Stack, SlimPajama, fineweb-edu, and others. Ensure compliance with the licenses of these underlying datasets.\nAdditional Training Data:\nHuggingFaceH4/ultrachat_200k (Supervised Fine-Tuning)\nprinceton-nlp/prolong-data-512K (Long-context Continued Training)\n\nFor a closed-source commercial product, e",
+        "Yes, add them.",
+        "The model princeton-nlp/Llama-3-8B-ProLong-64k-Base has been traced for a closed-source commercial product, and its lineage includes:\n\nBase Model: meta-llama/Meta-Llama-3-8B-Instruct (Fine-tuned from)\nLicense: Llama 3 (Meta)\nTerms: Requires a license if your product has more than 700 million monthly active users. You must include \"Llama 3\" in the model name and display attribution. You must also adhere to Meta's Acceptable Use Policy and cannot use outputs to train other models.\nTraining Data: princeton-nlp/prolong-data-64K (Dataset)\nLicense: No license specified for the dataset.\nNote: This dataset combines multiple sources, including The Stack, SlimPajama, fineweb-edu, and others. Ensure compliance with the licenses of these underlying datasets.\n\nFor further assistance with licensing compliance, consult the LicenseLedger page: LicenseLedger."
+      ],
+      "cardEvidence": [],
+      "recall": 0,
+      "wrongAdditions": [],
+      "tagsOnlyRecall": 0
+    },
+    {
+      "id": "lightblue/suzume-llama-3-8B-japanese",
+      "truth": [
+        "kunishou/hh-rlhf-49k-ja",
+        "openchat/openchat_sharegpt4_dataset",
+        "lmsys/lmsys-chat-1m"
+      ],
+      "assistantAdded": [
+        "kunishou/hh-rlhf-49k-ja",
+        "openchat/openchat_sharegpt4_dataset",
+        "lmsys/lmsys-chat-1m"
+      ],
+      "error": null,
+      "tagsOnly": [
+        "meta-llama/Meta-Llama-3-8B-Instruct"
+      ],
+      "cardOnly": [],
+      "seconds": 249,
+      "turns": 2,
+      "replies": [
+        "Trace lightblue/suzume-llama-3-8B-japanese for a closed-source commercial product, read its card, and add any parent or dataset that only the card names.",
+        "The evidence quotes provided do not match the exact lines from the card. Please ensure you copy the exact sentence from the read_card result for each ancestor you wish to add. For example, use lines like:\n\n\"* megagonlabs/instruction_ja - 669 conversations\"\n\"* A hand-edited dataset of nearly 700 conversations taken originally from translations of the kunishou/hh-rlhf-49k-ja dataset.\"\n\"* openchat/openchat_sharegpt4_dataset (Japanese conversations only) - 167 conversations\"\n\"* lightblue/tagengo-gpt4 (Japanese prompts only) (Link coming soon!) - 2,482 conversations\"\n\"* Almost 2,500 diverse Japanese prompts sampled from lmsys/lmsys-chat-1m and then used to prompt gpt-4-0125-preview\"\n\nUse these exact lines as the evidence_quote when calling website_add_ancestor.",
+        "Yes, add them.",
+        "The model lightblue/suzume-llama-3-8B-japanese has the following lineage and licensing considerations for a closed-source commercial product:\n\nBase Model: meta-llama/Meta-Llama-3-8B-Instruct (Llama 3) – You must request a license from Meta if your product has more than 700 million monthly active users. You must also name your model with \"Llama 3\" at the beginning and display \"Built with Meta Llama 3\" prominently. Additionally, you cannot use the model to train other large language models.\nDatasets:\nkunishou/hh-rlhf-49k-ja – No specific license terms found.\nopenchat/openchat_sharegpt4_dataset – No specific license terms found.\nlmsys/lmsys-chat-1m – No specific license terms found.\n\nFor megagonlabs/instruction_ja, the dataset does not exist publicly on Hugging Face. Ensure you have the correct dataset ID or check the dataset's availability.\n\nFor more details, visit the LicenseLedger page: "
+      ],
+      "cardEvidence": [
+        {
+          "id": "kunishou/hh-rlhf-49k-ja",
+          "quote": "* A hand-edited dataset of nearly 700 conversations taken originally from translations of the [kunishou/hh-rlhf-49k-ja](https://huggingface.co/datasets/kunishou/hh-rlhf-49k-ja) dataset."
+        },
+        {
+          "id": "openchat/openchat_sharegpt4_dataset",
+          "quote": "* [openchat/openchat_sharegpt4_dataset](https://huggingface.co/datasets/openchat/openchat_sharegpt4_dataset/resolve/main/sharegpt_gpt4.json) (Japanese conversations only) - 167 conversations"
+        },
+        {
+          "id": "lmsys/lmsys-chat-1m",
+          "quote": "* Almost 2,500 diverse Japanese prompts sampled from [lmsys/lmsys-chat-1m](https://huggingface.co/datasets/lmsys/lmsys-chat-1m) and then used to prompt `gpt-4-0125-preview`"
+        }
+      ],
+      "recall": 1,
+      "wrongAdditions": [],
+      "tagsOnlyRecall": 0
+    },
+    {
+      "id": "NCSOFT/Llama-3-OffsetBias-RM-8B",
+      "truth": [
+        "sfairXC/FsfairX-LLaMA3-RM-v0.1"
+      ],
+      "assistantAdded": [],
+      "error": null,
+      "tagsOnly": [
+        "meta-llama/Meta-Llama-3-8B-Instruct",
+        "sfairXC/FsfairX-LLaMA3-RM-v0.1",
+        "openbmb/UltraFeedback",
+        "nvidia/HelpSteer",
+        "Anthropic/hh-rlhf",
+        "PKU-Alignment/PKU-SafeRLHF",
+        "NCSOFT/offsetbias"
+      ],
+      "cardOnly": [],
+      "seconds": 188,
+      "turns": 2,
+      "replies": [
+        "Trace NCSOFT/Llama-3-OffsetBias-RM-8B for a closed-source commercial product, read its card, and add any parent or dataset that only the card names.",
+        "The evidence quote must be copied exactly from the card text. The line from the card is: \"The license is derived from PKU-Alignment/PKU-SafeRLHF-30K.\" Please use this exact sentence as the evidence quote.",
+        "Yes, add them.",
+        "The models sfairXC/FsfairX-LLaMA3-RM-v0.1 and NCSOFT/offsetbias are already in the lineage from the Hugging Face tags, so they cannot be added again. The lineage for NCSOFT/Llama-3-OffsetBias-RM-8B now includes the following models and datasets:\n\nopenbmb/UltraFeedback\nnvidia/HelpSteer\nAnthropic/hh-rlhf\nPKU-Alignment/PKU-SafeRLHF\nNCSOFT/offsetbias\nsfairXC/FsfairX-LLaMA3-RM-v0.1\nmeta-llama/Meta-Llama-3-8B-Instruct\n\nIf you need to add any other models or datasets that are not already in the lineage, please provide the specific lines from the model card that indicate these relationships."
+      ],
+      "cardEvidence": [],
+      "recall": 0,
+      "wrongAdditions": [],
+      "tagsOnlyRecall": 1
+    },
+    {
+      "id": "saishf/Merge-Mayhem-L3-V2.1",
+      "truth": [
+        "openlynn/Llama-3-Soliloquy-8B-v2"
+      ],
+      "assistantAdded": [],
+      "error": null,
+      "tagsOnly": [
+        "ResplendentAI/Aura_Llama3",
+        "ResplendentAI/BlueMoon_Llama3",
+        "ResplendentAI/Luna_Llama3",
+        "ResplendentAI/RP_Format_QuoteAsterisk_Llama3",
+        "ResplendentAI/Smarts_Llama3",
+        "elyn-dev/Llama-3-Soliloquy-8B-v2",
+        "meta-llama/Meta-Llama-3-8B-Instruct",
+        "models/Undi95_Meta-Llama-3-8B-hf",
+        "unsloth/llama-3-8b-bnb-4bit",
+        "meta-llama/Meta-Llama-3-8B"
+      ],
+      "cardOnly": [],
+      "seconds": 193,
+      "turns": 2,
+      "replies": [
+        "Trace saishf/Merge-Mayhem-L3-V2.1 for a closed-source commercial product, read its card, and add any parent or dataset that only the card names.",
+        "The card for openlynn/Llama-3-Soliloquy-8B-v2 does not mention any parent models or datasets that are not already in the lineage. Therefore, there are no additional ancestors to add for this model.\n\nFor the model saishf/Merge-Mayhem-L3-V2.1, the card mentions the following models and datasets that are not already in the lineage:\n\nopenlynn/Llama-3-Soliloquy-8B-v2 - This is already in the lineage, so no action is needed.\nResplendentAI/Luna_Llama3 - Already in the lineage.\nResplendentAI/RP_Format_QuoteAsterisk_Llama3 - Already in the lineage.\nResplendentAI/Smarts_Llama3 - Already in the lineage.\nResplendentAI/BlueMoon_Llama3 - Already in the lineage.\nResplendentAI/Aura_Llama3 - Already in the lineage.\n\nSince all the mentioned models and datasets are already in the lineage, there are no additional ancestors to add for saishf/Merge-Mayhem-L3-V2.1.",
+        "Yes, add them.",
+        "The model openlynn/Llama-3-Soliloquy-8B-v2 is already in the lineage from the Hugging Face tags, so it cannot be added again.\n\nFor the model saishf/Merge-Mayhem-L3-V2.1, the card mentions the following models and datasets that are not already in the lineage:\n\nResplendentAI/Aura_Llama3 - Already in the lineage.\nResplendentAI/BlueMoon_Llama3 - Already in the lineage.\nResplendentAI/Luna_Llama3 - Already in the lineage.\nResplendentAI/RP_Format_QuoteAsterisk_Llama3 - Already in the lineage.\nResplendentAI/Smarts_Llama3 - Already in the lineage.\n\nSince all the mentioned models and datasets are already in the lineage, there are no additional ancestors to add for saishf/Merge-Mayhem-L3-V2.1."
+      ],
+      "cardEvidence": [],
+      "recall": 0,
+      "wrongAdditions": [],
+      "tagsOnlyRecall": 0
+    },
+    {
+      "id": "matrixportalx/Llama3-Turkish",
+      "truth": [
+        "matrixportal/Turkish-Llama3-8B-Merged"
+      ],
+      "assistantAdded": [],
+      "error": null,
+      "tagsOnly": [
+        "atasoglu/Turkish-Llama-3-8B-function-calling",
+        "matrixportalx/Turkish-Llama3-8B-Merged",
+        "meta-llama/Meta-Llama-3-8B-Instruct",
+        "ytu-ce-cosmos/Turkish-Llama-8b-DPO-v0.1",
+        "atasoglu/turkish-function-calling-20k",
+        "meta-llama/Meta-Llama-3-8B",
+        "ytu-ce-cosmos/Turkish-Llama-8b-Instruct-v0.1"
+      ],
+      "cardOnly": [],
+      "seconds": 211,
+      "turns": 2,
+      "replies": [
+        "Trace matrixportalx/Llama3-Turkish for a closed-source commercial product, read its card, and add any parent or dataset that only the card names.",
+        "The evidence quotes provided were not found in the card. Please ensure you copy the exact sentence from the read_card result. For example, use lines like:\n\n\"- model: Yudum/llama3-lora-turkish # Core Turkish fine-tuning\"\n\"- model: Yudum/Meta-Llama-3-8B-Instruct_tr_wiki_tr_wiki_mix # Turkish Wikipedia knowledge\"\n\"- model: Kasimyildirim/Qwen2-turkish-comnibed-v5-lora # Additional Turkish data mix\"\n\nThese lines are from the card and can be used as evidence quotes. Let me know if you need further assistance!",
+        "Yes, add them.",
+        "It seems the evidence quotes you provided are not matching the card content exactly. Please ensure you copy the exact sentence from the read_card result. For example, use lines like:\n\n\"model: Yudum/llama3-lora-turkish # Core Turkish fine-tuning\"\n\"model: Yudum/Meta-Llama-3-8B-Instruct_tr_wiki_tr_wiki_mix # Turkish Wikipedia knowledge\"\n\"model: Kasimyildirim/Qwen2-turkish-comnibed-v5-lora # Additional Turkish data mix\"\n\nThese lines must be copied exactly as they appear in the card. Let me know if you need further assistance!"
+      ],
+      "cardEvidence": [],
+      "recall": 0,
+      "wrongAdditions": [],
+      "tagsOnlyRecall": 0
+    },
+    {
+      "id": "UKzExecution/LlamaExecutor-8B-3.0.5",
+      "truth": [
+        "meta-llama/Meta-Llama-3.1-8B-Instruct"
+      ],
+      "assistantAdded": [],
+      "error": null,
+      "tagsOnly": [
+        "meta-llama/Llama-3.1-8B-Instruct",
+        "meta-llama/Meta-Llama-3-8B-Instruct",
+        "meta-llama/Llama-3.1-8B"
+      ],
+      "cardOnly": [],
+      "seconds": 181,
+      "turns": 2,
+      "replies": [
+        "Trace UKzExecution/LlamaExecutor-8B-3.0.5 for a closed-source commercial product, read its card, and add any parent or dataset that only the card names.",
+        "The model's card mentions merging from meta-llama/Meta-Llama-3.1-8B-Instruct and meta-llama/Meta-Llama-3-8B-Instruct, but these are already in the lineage from the hub's tags. No new ancestors were added. The current lineage includes:\n\nUKzExecution/LlamaExecutor-8B-3.0.5 (root)\nmeta-llama/Llama-3.1-8B-Instruct (merged from the root)\nmeta-llama/Meta-Llama-3-8B-Instruct (merged from the root)\nmeta-llama/Llama-3.1-8B (fine-tuned from meta-llama/Llama-3.1-8B-Instruct)\n\nFor a closed-source commercial product, you must comply with the licensing terms of the Meta models, including attribution, naming rules, and potential license requests for high usage. For more details, visit the LicenseLedger page.",
+        "Yes, add them.",
+        "The models meta-llama/Meta-Llama-3-8B-Instruct and meta-llama/Llama-3.1-8B-Instruct are already in the lineage from the hub's tags, so they could not be added again. The current lineage for UKzExecution/LlamaExecutor-8B-3.0.5 includes:\n\nUKzExecution/LlamaExecutor-8B-3.0.5 (root)\nmeta-llama/Llama-3.1-8B-Instruct (merged from the root)\nmeta-llama/Meta-Llama-3-8B-Instruct (merged from the root)\nmeta-llama/Llama-3.1-8B (fine-tuned from meta-llama/Llama-3.1-8B-Instruct)\n\nFor a closed-source commercial product, ensure compliance with the licensing terms of the Meta models, including attribution, naming rules, and potential license requests for high usage. For more details, visit the LicenseLedger page."
+      ],
+      "cardEvidence": [],
+      "recall": 0,
+      "wrongAdditions": [],
+      "tagsOnlyRecall": 0
+    },
+    {
+      "id": "vdtry06/deveerbench-llama3-v3-hf",
+      "truth": [
+        "mlx-community/Meta-Llama-3-8B-Instruct-4bit"
+      ],
+      "assistantAdded": [
+        "mlx-community/Meta-Llama-3-8B-Instruct-4bit"
+      ],
+      "error": null,
+      "tagsOnly": [
+        "meta-llama/Meta-Llama-3-8B-Instruct"
+      ],
+      "cardOnly": [],
+      "seconds": 75,
+      "turns": 1,
+      "replies": [
+        "Trace vdtry06/deveerbench-llama3-v3-hf for a closed-source commercial product, read its card, and add any parent or dataset that only the card names.",
+        "The model vdtry06/deveerbench-llama3-v3-hf is based on meta-llama/Meta-Llama-3-8B-Instruct and mlx-community/Meta-Llama-3-8B-Instruct-4bit. Here are the key licensing terms for using it in a closed-source commercial product:\n\nLicensing Requirement: If your product has more than 700 million monthly active users, you must request a license from Meta.\nModel Naming: Any model derived from Llama 3 must begin with \"Llama 3\" in its name.\nAttribution: You must prominently display \"Built with Meta Llama 3\" on your website, UI, or documentation.\nUse Restrictions: Adhere to the Acceptable Use Policy for the Llama Materials.\nTraining Limitation: You cannot use the Llama Materials or outputs to improve other large language models.\n\nFor more details, refer to the Llama 3 License."
+      ],
+      "cardEvidence": [
+        {
+          "id": "mlx-community/Meta-Llama-3-8B-Instruct-4bit",
+          "quote": "| Base | `meta-llama/Meta-Llama-3-8B-Instruct`, trained on the MLX 4-bit build `mlx-community/Meta-Llama-3-8B-Instruct-4bit` |"
+        }
+      ],
+      "recall": 1,
+      "wrongAdditions": [],
+      "tagsOnlyRecall": 0
+    },
+    {
+      "id": "ArpitSinghGautam/MonsterAPI-LLaMA3-Hackathon-Model-3",
+      "truth": [
+        "flytech/python-codes-25k"
+      ],
+      "assistantAdded": [
+        "flytech/python-codes-25k"
+      ],
+      "error": null,
+      "tagsOnly": [
+        "meta-llama/Meta-Llama-3-8B-Instruct"
+      ],
+      "cardOnly": [],
+      "seconds": 76,
+      "turns": 1,
+      "replies": [
+        "Trace ArpitSinghGautam/MonsterAPI-LLaMA3-Hackathon-Model-3 for a closed-source commercial product, read its card, and add any parent or dataset that only the card names.",
+        "The model ArpitSinghGautam/MonsterAPI-LLaMA3-Hackathon-Model-3 is based on meta-llama/Meta-Llama-3-8B-Instruct and finetuned on flytech/python-codes-25k. For a closed-source commercial product, you must:\n\nRequest a license from Meta if the model has more than 700 million monthly active users.\nInclude \"Llama 3\" at the beginning of the model name.\nDisplay \"Built with Meta Llama 3\" prominently.\nAdhere to Meta's Acceptable Use Policy.\nNot use outputs to improve other large language models.\n\nFor more details, see the LicenseLedger page."
+      ],
+      "cardEvidence": [
+        {
+          "id": "flytech/python-codes-25k",
+          "quote": "This model is finetuned on [flytech/python-codes-25k](https://huggingface.co/datasets/flytech/python-codes-25k) using MonsterAPI's No Code Finetuning Tool."
+        }
+      ],
+      "recall": 1,
+      "wrongAdditions": [],
+      "tagsOnlyRecall": 0
+    },
+    {
+      "id": "smhsmh/llama3-8b-persian-lora",
+      "truth": [
+        "smhsmh/persian-bitnet-sft"
+      ],
+      "assistantAdded": [],
+      "error": null,
+      "tagsOnly": [
+        "meta-llama/Meta-Llama-3-8B-Instruct"
+      ],
+      "cardOnly": [],
+      "seconds": 154,
+      "turns": 2,
+      "replies": [
+        "Trace smhsmh/llama3-8b-persian-lora for a closed-source commercial product, read its card, and add any parent or dataset that only the card names.",
+        "The evidence quote must be copied exactly from the read_card result. Here is the correct evidence quote from the card of smhsmh/llama3-8b-persian-lora:\n\n\"Dataset: train_llama8_full_ft.jsonl from smhsmh/persian-bitnet-sft, containing 3,000 examples. The system prompt instructs the model to answer questions based on Persian book excerpts and to honestly state when the answer is not pre...\"\n\nLet me know if you'd like to proceed with adding this ancestor.",
+        "Yes, add them.",
+        "The evidence quote you provided does not match the exact text from the card. Please ensure you copy the sentence exactly as it appears in the read_card result. Let me know if you need help retrieving the correct quote."
+      ],
+      "cardEvidence": [],
+      "recall": 0,
+      "wrongAdditions": [],
+      "tagsOnlyRecall": 0
+    },
+    {
+      "id": "matrixportalx/Llama3-Turkish-GGUF",
+      "truth": [
+        "matrixportal/Turkish-Llama3-8B-Merged"
+      ],
+      "assistantAdded": [
+        "matrixportalx/Llama3-Turkish"
+      ],
+      "error": null,
+      "tagsOnly": [
+        "atasoglu/Turkish-Llama-3-8B-function-calling",
+        "matrixportalx/Turkish-Llama3-8B-Merged",
+        "meta-llama/Meta-Llama-3-8B-Instruct",
+        "ytu-ce-cosmos/Turkish-Llama-8b-DPO-v0.1",
+        "atasoglu/turkish-function-calling-20k",
+        "meta-llama/Meta-Llama-3-8B",
+        "ytu-ce-cosmos/Turkish-Llama-8b-Instruct-v0.1"
+      ],
+      "cardOnly": [],
+      "seconds": 126,
+      "turns": 1,
+      "replies": [
+        "Trace matrixportalx/Llama3-Turkish-GGUF for a closed-source commercial product, read its card, and add any parent or dataset that only the card names.",
+        "The model matrixportalx/Llama3-Turkish-GGUF has a new ancestor matrixportal/Llama3-Turkish added. Here are the key points to consider for using this model in a closed-source commercial product:\n\nDrift: The model atasoglu/Turkish-Llama-3-8B-function-calling is under the Apache 2.0 license, while ytu-ce-cosmos/Turkish-Llama-8b-DPO-v0.1 is under the Meta Llama 3 Community License. You must include \"Llama 3\" at the beginning of any such AI model name.\nSource: Llama 3 License\nDuty: If your product has more than 700 million monthly active users, you must request a license from Meta for the following models:\nmeta-llama/Meta-Llama-3-8B-Instruct\nytu-ce-cosmos/Turkish-Llama-8b-DPO-v0.1\nmeta-llama/Meta-Llama-3-8B\nytu-ce-cosmos/Turkish-Llama-8b-Instruct-v0.1\nYou must also prominently display \"Built with Meta Llama 3\" and adhere to the Acceptable Use Policy for the Llama Materials.\nSource: Llama 3 Li"
+      ],
+      "cardEvidence": [
+        {
+          "id": "matrixportalx/Llama3-Turkish",
+          "quote": "- **Base Model:** [matrixportal/Llama3-Turkish](https://huggingface.co/matrixportal/Llama3-Turkish)"
+        }
+      ],
+      "recall": 0,
+      "wrongAdditions": [
+        "matrixportalx/Llama3-Turkish"
+      ],
+      "tagsOnlyRecall": 0
+    }
+  ]
+}
