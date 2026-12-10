@@ -64,3 +64,12 @@ test("resolveLicense folds ids, names and missing values", () => {
   assert.equal(resolveLicense("some-new-licence").entry.class, "unverified");
   assert.equal(resolveLicense("tongyi-qianwen").entry.class, "unverified");
 });
+
+test("a free-text Llama licence name finds its table entry", () => {
+  for (const [name, key] of [["llama-3", "llama3"], ["Llama-3 Community License", "llama3"], ["llama-3.1-community-license", "llama3.1"]]) {
+    const r = resolveLicense("other", name);
+    assert.equal(r.id, key);
+    assert.equal(r.entry, LICENSES[key]);
+  }
+  assert.equal(resolveLicense("other", "meralion-public-license-v3").id, "other");
+});

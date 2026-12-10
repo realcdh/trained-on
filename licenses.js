@@ -497,6 +497,16 @@ export const LICENSES = {
 export const NO_LICENCE = new Set(["", "unknown", "none", "null", "undefined"]);
 
 /**
+ * A card's free-text `license_name` as a table key: "Llama-3 Community License" -> "llama3".
+ * Only Llama names need folding; anything else must already be a table key.
+ */
+export function licenceNameKey(name) {
+  const k = (name || "").toString().trim().toLowerCase().replace(/[\s_]+/g, "-");
+  const m = k.match(/^(?:meta-)?llama-?(\d(?:\.\d)?)(?:-community)?(?:-license)?$/);
+  return m ? `llama${m[1]}` : k;
+}
+
+/**
  * Fold a declared licence into a table entry.
  *
  * :param declared: The id from the card or the `license:` tag, or null.
@@ -517,7 +527,7 @@ export function resolveLicense(declared, name = "", link = "") {
     return { id, entry: LICENSES[id], via: "tag" };
   }
   if (id === "other") {
-    const named = (name || "").toString().trim().toLowerCase();
+    const named = licenceNameKey(name);
     if (named && LICENSES[named] && named !== "other") {
       return { id: named, entry: LICENSES[named], via: "license_name" };
     }
