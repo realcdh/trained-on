@@ -36,16 +36,33 @@ try {
   const census = await load("census/e1_census.csv");
   const classes = ["same_family", "permissive_on_restrictive", "permissive_on_permissive", "nc", "other_label", "missing"];
   const bases = [...new Set(census.map((r) => r.base))];
-  fill("per-base", ["base", "declared licence", "rows", ...classes], bases.map((b) => {
+  const head = ["Base model", "Its licence", "Children", "Same family", "Permissive label", "Non-commercial", "Other label", "No licence"];
+  const table = document.getElementById("per-base");
+  table.querySelector("thead").replaceChildren(h("tr", {}, head.map((t) => h("th", { scope: "col", text: t }))));
+  table.querySelector("tbody").replaceChildren(...bases.map((b) => {
     const rows = census.filter((r) => r.base === b);
-    return [b, rows[0].base_license, rows.length, ...classes.map((c) => rows.filter((r) => r.class === c).length)];
+    const n = (c) => rows.filter((r) => r.class === c).length;
+    const permissive = n("permissive_on_restrictive") + n("permissive_on_permissive");
+    const share = Math.round((100 * permissive) / rows.length);
+    const flagged = n("permissive_on_restrictive") > 0;
+    return h("tr", {},
+      h("th", { scope: "row", title: b, text: b.split("/").pop() }),
+      h("td", { text: rows[0].base_license }),
+      h("td", { class: "num", text: String(rows.length) }),
+      h("td", { class: "num", text: String(n("same_family")) }),
+      h("td", { class: "num" },
+        h("span", { class: `share-bar${flagged ? " flagged" : ""}`, style: `--w:${share}%`, "aria-hidden": "true" }),
+        h("span", { text: `${permissive} (${share}%)` })),
+      h("td", { class: "num", text: String(n("nc")) }),
+      h("td", { class: "num", text: String(n("other_label")) }),
+      h("td", { class: "num", text: String(n("missing")) }));
   }));
 } catch (error) {
   document.getElementById("per-base").querySelector("tbody").replaceChildren(h("tr", {}, h("td", { text: `Could not load the census data (${error.message}). The headline above still holds.` })));
 }
 try {
   const cands = await load("census/e1_candidates.csv");
-  fill("candidates", ["child", "base", "downloads", "declared"], cands.map((r) => [r.child_id, r.base, r.downloads, r.declared_license]));
+  fill("candidates", ["Child repo", "Base model", "Downloads", "Label"], cands.map((r) => [r.child_id, r.base.split("/").pop(), Number(r.downloads).toLocaleString("en-US"), r.declared_license]));
 } catch (error) {
   document.getElementById("candidates").querySelector("tbody").replaceChildren(h("tr", {}, h("td", { text: `Could not load (${error.message}).` })));
 }

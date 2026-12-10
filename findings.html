@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; base-uri 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; base-uri 'none'">
   <title>Census: permissive labels on Llama and Gemma fine-tunes · Trained On</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
@@ -19,7 +19,7 @@
     <p class="note">Sample: top 100 by downloads for each of four relations (fine-tune, adapter, merge, quantized) on each of seven bases, 47 requests, all HTTP 200. Bases with more children are truncated, so these are counts in a sample, not rates for the hub.</p>
     <h2>Per base</h2>
     <div class="table-wrap"><table id="per-base"><caption class="sr-only">Child repos by declared-licence class, per base</caption><thead></thead><tbody><tr><td>Loading the census…</td></tr></tbody></table></div>
-    <p class="note">same_family: the base's own licence family. permissive_on_restrictive: a permissive label on a Llama or Gemma base, a candidate to check, not a finding. nc: non-commercial label. missing: no licence declared.</p>
+    <p class="note">Same family: the base's own licence family. Permissive label: MIT, Apache-2.0, BSD or CC-BY. On a Llama or Gemma base (orange bar) it is a candidate to check, not a finding; on Qwen 2.5 and Mistral, which are Apache-2.0 themselves, it is expected. The CSV keeps the raw class names.</p>
     <h2>Most-downloaded permissive labels on restrictive bases</h2>
     <p>For each, the card names the base model. None of the twelve cards contains the base licence's text (the check looked for a family licence name in the README). The trace page shows what the base's licence says.</p>
     <div class="table-wrap"><table id="candidates"><caption class="sr-only">Candidate children</caption><thead></thead><tbody><tr><td>Loading…</td></tr></tbody></table></div>

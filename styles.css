@@ -281,3 +281,12 @@ body > dialog button { margin-right: 8px; }
   .assistant-review dl { grid-template-columns: 1fr; gap: 0; }
   .assistant-review dd { margin-bottom: 8px; }
 }
+
+/* Census table */
+#per-base th[scope="row"] { font-weight: 600; white-space: nowrap; }
+#per-base td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.share-bar { display: inline-block; vertical-align: middle; width: 48px; height: 8px; margin-right: 8px; border-radius: 4px;
+  background: linear-gradient(90deg, var(--muted, #6b7280) var(--w), var(--border, #e5e7eb) var(--w)); }
+.share-bar.flagged { background: linear-gradient(90deg, #b45309 var(--w), var(--border, #e5e7eb) var(--w)); }
+#candidates td:nth-child(n+3) { white-space: nowrap; font-variant-numeric: tabular-nums; }
+#per-base td:nth-child(2) { white-space: nowrap; }
