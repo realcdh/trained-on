@@ -137,6 +137,8 @@ class PageController {
       chars: picked.chars,
       truncated: picked.truncated,
       totalLines: picked.totalLines,
+      already_in_lineage: [...new Set(picked.lines.flatMap((l) => l.ids))].filter((id) => this.#find(id)),
+      next_step: "For each repo a line says this model was trained or fine-tuned on, merged from or distilled from (including lines under a training-data heading) that is not already_in_lineage, call website_add_ancestor with that line's text as evidence_quote. Skip benchmarks, comparisons, citations and links to other versions of this model.",
       note: picked.truncated ? "Cut at 3,000 characters." : null,
     };
   }

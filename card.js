@@ -54,17 +54,23 @@ export function candidateIds(line) {
  * characters, until 3,000 characters are used.
  *
  * :param readme: The README text.
- * :return: {lines: [{n, text, ids}], chars, truncated, totalLines}.
+ * :return: {lines: [{n, text, ids, section?}], chars, truncated, totalLines}. section is the
+ *   nearest markdown heading above the line, such as "Training data".
  */
 export function lineageLines(readme) {
   const all = readme.slice(0, MAX_README_CHARS).split(/\r?\n/);
   const lines = [];
   let chars = 0;
   let truncated = false;
+  let section = "";
   for (let index = 0; index < all.length; index += 1) {
     const raw = all[index].trim();
     if (!raw) {
       continue;
+    }
+    const heading = raw.match(/^#{1,6}\s+(.+)$/);
+    if (heading) {
+      section = heading[1].replace(/[*_`]/g, "").trim().slice(0, 80);
     }
     const ids = candidateIds(raw);
     if (!LINEAGE_WORDS.test(raw) && !ids.length) {
@@ -76,7 +82,11 @@ export function lineageLines(readme) {
       break;
     }
     chars += text.length;
-    lines.push({ n: index + 1, text, ids: ids.map((item) => item.id) });
+    const line = { n: index + 1, text, ids: ids.map((item) => item.id) };
+    if (section && !heading) {
+      line.section = section;
+    }
+    lines.push(line);
   }
   return { lines, chars, truncated, totalLines: all.length };
 }
