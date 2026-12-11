@@ -1,0 +1,1301 @@
+{
+ "summary": {
+  "run_at": "2026-12-11T16:40:56.600Z",
+  "seconds": 97,
+  "use": "closed",
+  "requests": 99,
+  "census_class": "permissive_on_permissive",
+  "models": 29,
+  "traced": 29,
+  "failed": 0,
+  "verdicts": {
+   "Consistent": 23,
+   "Check these terms": 1,
+   "Unknown — licence missing": 5
+  },
+  "repos_with_point_kind": {
+   "note": 29,
+   "drift": 1,
+   "duty": 1
+  },
+  "top_point_titles": [
+   [
+    "Attribution",
+    29
+   ],
+   [
+    "Share-alike applies when you share adapted material",
+    1
+   ],
+   [
+    "varox34/Llama-3-Mistral-v0.2-Instruct-slerp says mit; meta-llama/Meta-Llama-3-8B-Instruct is under Meta Llama 3 Community License",
+    1
+   ],
+   [
+    "Needs a separate licence above 700 million monthly active users",
+    1
+   ],
+   [
+    "Use restrictions travel with the model",
+    1
+   ],
+   [
+    "Limit on training other models from its outputs",
+    1
+   ]
+  ],
+  "downloads_check_these_terms": 14
+ },
+ "results": [
+  {
+   "id": "liuwenhan/reasonrank-7B",
+   "base": "Qwen/Qwen2.5-7B-Instruct",
+   "base_license": "apache-2.0",
+   "declared": "mit",
+   "downloads": 807,
+   "ok": true,
+   "reason": null,
+   "verdict": "Consistent",
+   "lineage": [
+    {
+     "id": "liuwenhan/reasonrank-7B",
+     "kind": "model",
+     "license": "mit"
+    },
+    {
+     "id": "Qwen/Qwen2.5-7B-Instruct",
+     "kind": "model",
+     "license": "apache-2.0"
+    },
+    {
+     "id": "liuwenhan/reasonrank_data_sft",
+     "kind": "dataset",
+     "license": "mit"
+    },
+    {
+     "id": "liuwenhan/reasonrank_data_rl",
+     "kind": "dataset",
+     "license": "mit"
+    },
+    {
+     "id": "liuwenhan/reasonrank_data_13k",
+     "kind": "dataset",
+     "license": "mit"
+    },
+    {
+     "id": "Qwen/Qwen2.5-7B",
+     "kind": "model",
+     "license": "apache-2.0"
+    }
+   ],
+   "points": [
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/MIT.txt"
+    },
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "truncated": null
+  },
+  {
+   "id": "SamsungSAILMontreal/ByteCraft",
+   "base": "Qwen/Qwen2.5-7B-Instruct",
+   "base_license": "apache-2.0",
+   "declared": "mit",
+   "downloads": 508,
+   "ok": true,
+   "reason": null,
+   "verdict": "Consistent",
+   "lineage": [
+    {
+     "id": "SamsungSAILMontreal/ByteCraft",
+     "kind": "model",
+     "license": "mit"
+    },
+    {
+     "id": "Qwen/Qwen2.5-7B-Instruct",
+     "kind": "model",
+     "license": "apache-2.0"
+    },
+    {
+     "id": "Qwen/Qwen2.5-7B",
+     "kind": "model",
+     "license": "apache-2.0"
+    }
+   ],
+   "points": [
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/MIT.txt"
+    },
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "truncated": null
+  },
+  {
+   "id": "agentrl/ReSearch-Qwen-7B-Instruct",
+   "base": "Qwen/Qwen2.5-7B-Instruct",
+   "base_license": "apache-2.0",
+   "declared": "mit",
+   "downloads": 467,
+   "ok": true,
+   "reason": null,
+   "verdict": "Consistent",
+   "lineage": [
+    {
+     "id": "agentrl/ReSearch-Qwen-7B-Instruct",
+     "kind": "model",
+     "license": "mit"
+    },
+    {
+     "id": "Qwen/Qwen2.5-7B-Instruct",
+     "kind": "model",
+     "license": "apache-2.0"
+    },
+    {
+     "id": "RUC-NLPIR/FlashRAG_datasets",
+     "kind": "dataset",
+     "license": "cc-by-sa-4.0"
+    },
+    {
+     "id": "Qwen/Qwen2.5-7B",
+     "kind": "model",
+     "license": "apache-2.0"
+    }
+   ],
+   "points": [
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/MIT.txt"
+    },
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    },
+    {
+     "kind": "note",
+     "title": "Share-alike applies when you share adapted material",
+     "source": "https://creativecommons.org/licenses/by-sa/4.0/legalcode.en"
+    }
+   ],
+   "truncated": null
+  },
+  {
+   "id": "gaotang/RM-R1-Qwen2.5-Instruct-7B",
+   "base": "Qwen/Qwen2.5-7B-Instruct",
+   "base_license": "apache-2.0",
+   "declared": "mit",
+   "downloads": 179,
+   "ok": true,
+   "reason": null,
+   "verdict": "Consistent",
+   "lineage": [
+    {
+     "id": "gaotang/RM-R1-Qwen2.5-Instruct-7B",
+     "kind": "model",
+     "license": "mit"
+    },
+    {
+     "id": "Qwen/Qwen2.5-7B-Instruct",
+     "kind": "model",
+     "license": "apache-2.0"
+    },
+    {
+     "id": "Qwen/Qwen2.5-7B",
+     "kind": "model",
+     "license": "apache-2.0"
+    }
+   ],
+   "points": [
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/MIT.txt"
+    },
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "truncated": null
+  },
+  {
+   "id": "LoganResearch/ARC-Cognitive-Qwen-7B",
+   "base": "Qwen/Qwen2.5-7B-Instruct",
+   "base_license": "apache-2.0",
+   "declared": "cc-by-4.0",
+   "downloads": 178,
+   "ok": true,
+   "reason": null,
+   "verdict": "Consistent",
+   "lineage": [
+    {
+     "id": "LoganResearch/ARC-Cognitive-Qwen-7B",
+     "kind": "model",
+     "license": "cc-by-4.0"
+    },
+    {
+     "id": "Qwen/Qwen2.5-7B-Instruct",
+     "kind": "model",
+     "license": "apache-2.0"
+    },
+    {
+     "id": "Qwen/Qwen2.5-7B",
+     "kind": "model",
+     "license": "apache-2.0"
+    }
+   ],
+   "points": [
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://creativecommons.org/licenses/by/4.0/legalcode.en"
+    },
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "truncated": null
+  },
+  {
+   "id": "OpenNoorIlm/Noor-ul-ilm-7B-Qwen-15-3-2026-GGUF",
+   "base": "Qwen/Qwen2.5-7B-Instruct",
+   "base_license": "apache-2.0",
+   "declared": "mit",
+   "downloads": 2535,
+   "ok": true,
+   "reason": null,
+   "verdict": "Consistent",
+   "lineage": [
+    {
+     "id": "OpenNoorIlm/Noor-ul-ilm-7B-Qwen-15-3-2026-GGUF",
+     "kind": "model",
+     "license": "mit"
+    },
+    {
+     "id": "Qwen/Qwen2.5-7B-Instruct",
+     "kind": "model",
+     "license": "apache-2.0"
+    },
+    {
+     "id": "OpenNoorIlm/Noor-Ul-Ilm-1.0-Qwen2.5-7B-training-dataset-15-03-2026",
+     "kind": "dataset",
+     "license": "mit"
+    },
+    {
+     "id": "Qwen/Qwen2.5-7B",
+     "kind": "model",
+     "license": "apache-2.0"
+    }
+   ],
+   "points": [
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/MIT.txt"
+    },
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "truncated": null
+  },
+  {
+   "id": "TIGER-Lab/StopLoss-Qwen2.5-7B-Instruct",
+   "base": "Qwen/Qwen2.5-7B-Instruct",
+   "base_license": "apache-2.0",
+   "declared": "mit",
+   "downloads": 358,
+   "ok": true,
+   "reason": null,
+   "verdict": "Consistent",
+   "lineage": [
+    {
+     "id": "TIGER-Lab/StopLoss-Qwen2.5-7B-Instruct",
+     "kind": "model",
+     "license": "mit"
+    },
+    {
+     "id": "Qwen/Qwen2.5-7B-Instruct",
+     "kind": "model",
+     "license": "apache-2.0"
+    },
+    {
+     "id": "TIGER-Lab/StopLoss-Training-Data",
+     "kind": "dataset",
+     "license": "cc-by-4.0"
+    },
+    {
+     "id": "Qwen/Qwen2.5-7B",
+     "kind": "model",
+     "license": "apache-2.0"
+    }
+   ],
+   "points": [
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/MIT.txt"
+    },
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "truncated": null
+  },
+  {
+   "id": "Godners/dao-zang-sft-qwen2.5-7b",
+   "base": "Qwen/Qwen2.5-7B-Instruct",
+   "base_license": "apache-2.0",
+   "declared": "mit",
+   "downloads": 336,
+   "ok": true,
+   "reason": null,
+   "verdict": "Consistent",
+   "lineage": [
+    {
+     "id": "Godners/dao-zang-sft-qwen2.5-7b",
+     "kind": "model",
+     "license": "mit"
+    },
+    {
+     "id": "Qwen/Qwen2.5-7B-Instruct",
+     "kind": "model",
+     "license": "apache-2.0"
+    },
+    {
+     "id": "Godners/DaoZang",
+     "kind": "dataset",
+     "license": "apache-2.0"
+    },
+    {
+     "id": "Qwen/Qwen2.5-7B",
+     "kind": "model",
+     "license": "apache-2.0"
+    }
+   ],
+   "points": [
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/MIT.txt"
+    },
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "truncated": null
+  },
+  {
+   "id": "devon-ai/devonai-dev0.1-7b",
+   "base": "Qwen/Qwen2.5-7B-Instruct",
+   "base_license": "apache-2.0",
+   "declared": "mit",
+   "downloads": 210,
+   "ok": true,
+   "reason": null,
+   "verdict": "Consistent",
+   "lineage": [
+    {
+     "id": "devon-ai/devonai-dev0.1-7b",
+     "kind": "model",
+     "license": "mit"
+    },
+    {
+     "id": "Qwen/Qwen2.5-7B-Instruct",
+     "kind": "model",
+     "license": "apache-2.0"
+    },
+    {
+     "id": "Qwen/Qwen2.5-7B",
+     "kind": "model",
+     "license": "apache-2.0"
+    }
+   ],
+   "points": [
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/MIT.txt"
+    },
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "truncated": null
+  },
+  {
+   "id": "XiaoXu123123/academic-humanize-qwen25-7b-dpo-v2-lora",
+   "base": "Qwen/Qwen2.5-7B-Instruct",
+   "base_license": "apache-2.0",
+   "declared": "mit",
+   "downloads": 137,
+   "ok": true,
+   "reason": null,
+   "verdict": "Consistent",
+   "lineage": [
+    {
+     "id": "XiaoXu123123/academic-humanize-qwen25-7b-dpo-v2-lora",
+     "kind": "model",
+     "license": "mit"
+    },
+    {
+     "id": "Qwen/Qwen2.5-7B-Instruct",
+     "kind": "model",
+     "license": "apache-2.0"
+    },
+    {
+     "id": "Qwen/Qwen2.5-7B",
+     "kind": "model",
+     "license": "apache-2.0"
+    }
+   ],
+   "points": [
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/MIT.txt"
+    },
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "truncated": null
+  },
+  {
+   "id": "wc8084/cnc-qwen2.5-7b-lora",
+   "base": "Qwen/Qwen2.5-7B-Instruct",
+   "base_license": "apache-2.0",
+   "declared": "mit",
+   "downloads": 111,
+   "ok": true,
+   "reason": null,
+   "verdict": "Unknown — licence missing",
+   "lineage": [
+    {
+     "id": "wc8084/cnc-qwen2.5-7b-lora",
+     "kind": "model",
+     "license": "mit"
+    },
+    {
+     "id": "Qwen/Qwen2.5-7B-Instruct",
+     "kind": "model",
+     "license": "apache-2.0"
+    },
+    {
+     "id": "custom",
+     "kind": "dataset",
+     "license": null
+    },
+    {
+     "id": "Qwen/Qwen2.5-7B",
+     "kind": "model",
+     "license": "apache-2.0"
+    }
+   ],
+   "points": [
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/MIT.txt"
+    },
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "truncated": null
+  },
+  {
+   "id": "diegogs1451/qwen2.5-7B-Instruct-dUO-finetuned-20260706-3epochs",
+   "base": "Qwen/Qwen2.5-7B-Instruct",
+   "base_license": "apache-2.0",
+   "declared": "mit",
+   "downloads": 102,
+   "ok": true,
+   "reason": null,
+   "verdict": "Consistent",
+   "lineage": [
+    {
+     "id": "diegogs1451/qwen2.5-7B-Instruct-dUO-finetuned-20260706-3epochs",
+     "kind": "model",
+     "license": "mit"
+    },
+    {
+     "id": "Qwen/Qwen2.5-7B-Instruct",
+     "kind": "model",
+     "license": "apache-2.0"
+    },
+    {
+     "id": "Qwen/Qwen2.5-7B",
+     "kind": "model",
+     "license": "apache-2.0"
+    }
+   ],
+   "points": [
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/MIT.txt"
+    },
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "truncated": null
+  },
+  {
+   "id": "mlabonne/Qwerus-7B",
+   "base": "Qwen/Qwen2.5-7B-Instruct",
+   "base_license": "apache-2.0",
+   "declared": "mit",
+   "downloads": 50,
+   "ok": true,
+   "reason": null,
+   "verdict": "Consistent",
+   "lineage": [
+    {
+     "id": "mlabonne/Qwerus-7B",
+     "kind": "model",
+     "license": "mit"
+    },
+    {
+     "id": "PRIME-RL/Eurus-2-7B-PRIME",
+     "kind": "model",
+     "license": "apache-2.0"
+    },
+    {
+     "id": "Qwen/Qwen2.5-7B-Instruct",
+     "kind": "model",
+     "license": "apache-2.0"
+    },
+    {
+     "id": "Qwen/Qwen2.5-7B",
+     "kind": "model",
+     "license": "apache-2.0"
+    }
+   ],
+   "points": [
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/MIT.txt"
+    },
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "truncated": null
+  },
+  {
+   "id": "Mungert/agentflow-planner-7b-GGUF",
+   "base": "Qwen/Qwen2.5-7B-Instruct",
+   "base_license": "apache-2.0",
+   "declared": "mit",
+   "downloads": 1581,
+   "ok": true,
+   "reason": null,
+   "verdict": "Consistent",
+   "lineage": [
+    {
+     "id": "Mungert/agentflow-planner-7b-GGUF",
+     "kind": "model",
+     "license": "mit"
+    },
+    {
+     "id": "Qwen/Qwen2.5-7B-Instruct",
+     "kind": "model",
+     "license": "apache-2.0"
+    },
+    {
+     "id": "Qwen/Qwen2.5-7B",
+     "kind": "model",
+     "license": "apache-2.0"
+    }
+   ],
+   "points": [
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/MIT.txt"
+    },
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "truncated": null
+  },
+  {
+   "id": "QuantFactory/OpenReasoning-Nemotron-7B-GGUF",
+   "base": "Qwen/Qwen2.5-7B-Instruct",
+   "base_license": "apache-2.0",
+   "declared": "cc-by-4.0",
+   "downloads": 418,
+   "ok": true,
+   "reason": null,
+   "verdict": "Consistent",
+   "lineage": [
+    {
+     "id": "QuantFactory/OpenReasoning-Nemotron-7B-GGUF",
+     "kind": "model",
+     "license": "cc-by-4.0"
+    },
+    {
+     "id": "Qwen/Qwen2.5-7B-Instruct",
+     "kind": "model",
+     "license": "apache-2.0"
+    },
+    {
+     "id": "Qwen/Qwen2.5-7B",
+     "kind": "model",
+     "license": "apache-2.0"
+    }
+   ],
+   "points": [
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://creativecommons.org/licenses/by/4.0/legalcode.en"
+    },
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "truncated": null
+  },
+  {
+   "id": "Mungert/OpenReasoning-Nemotron-7B-GGUF",
+   "base": "Qwen/Qwen2.5-7B-Instruct",
+   "base_license": "apache-2.0",
+   "declared": "cc-by-4.0",
+   "downloads": 377,
+   "ok": true,
+   "reason": null,
+   "verdict": "Consistent",
+   "lineage": [
+    {
+     "id": "Mungert/OpenReasoning-Nemotron-7B-GGUF",
+     "kind": "model",
+     "license": "cc-by-4.0"
+    },
+    {
+     "id": "Qwen/Qwen2.5-7B-Instruct",
+     "kind": "model",
+     "license": "apache-2.0"
+    },
+    {
+     "id": "Qwen/Qwen2.5-7B",
+     "kind": "model",
+     "license": "apache-2.0"
+    }
+   ],
+   "points": [
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://creativecommons.org/licenses/by/4.0/legalcode.en"
+    },
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "truncated": null
+  },
+  {
+   "id": "microsoft/Sentiment-Analysis-7B",
+   "base": "mistralai/Mistral-7B-Instruct-v0.2",
+   "base_license": "apache-2.0",
+   "declared": "mit",
+   "downloads": 2427,
+   "ok": true,
+   "reason": null,
+   "verdict": "Consistent",
+   "lineage": [
+    {
+     "id": "microsoft/Sentiment-Analysis-7B",
+     "kind": "model",
+     "license": "mit"
+    },
+    {
+     "id": "mistralai/Mistral-7B-Instruct-v0.2",
+     "kind": "model",
+     "license": "apache-2.0"
+    }
+   ],
+   "points": [
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/MIT.txt"
+    },
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "truncated": null
+  },
+  {
+   "id": "naver/pisco-mistral",
+   "base": "mistralai/Mistral-7B-Instruct-v0.2",
+   "base_license": "apache-2.0",
+   "declared": "cc-by-4.0",
+   "downloads": 562,
+   "ok": true,
+   "reason": null,
+   "verdict": "Consistent",
+   "lineage": [
+    {
+     "id": "naver/pisco-mistral",
+     "kind": "model",
+     "license": "cc-by-4.0"
+    },
+    {
+     "id": "mistralai/Mistral-7B-Instruct-v0.2",
+     "kind": "model",
+     "license": "apache-2.0"
+    }
+   ],
+   "points": [
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://creativecommons.org/licenses/by/4.0/legalcode.en"
+    },
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "truncated": null
+  },
+  {
+   "id": "OpenGVLab/VideoChat2_HD_stage4_Mistral_7B_hf",
+   "base": "mistralai/Mistral-7B-Instruct-v0.2",
+   "base_license": "apache-2.0",
+   "declared": "mit",
+   "downloads": 56,
+   "ok": true,
+   "reason": null,
+   "verdict": "Consistent",
+   "lineage": [
+    {
+     "id": "OpenGVLab/VideoChat2_HD_stage4_Mistral_7B_hf",
+     "kind": "model",
+     "license": "mit"
+    },
+    {
+     "id": "mistralai/Mistral-7B-Instruct-v0.2",
+     "kind": "model",
+     "license": "apache-2.0"
+    }
+   ],
+   "points": [
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/MIT.txt"
+    },
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "truncated": null
+  },
+  {
+   "id": "OpenGVLab/VideoChat-TPO",
+   "base": "mistralai/Mistral-7B-Instruct-v0.2",
+   "base_license": "apache-2.0",
+   "declared": "mit",
+   "downloads": 46,
+   "ok": true,
+   "reason": null,
+   "verdict": "Consistent",
+   "lineage": [
+    {
+     "id": "OpenGVLab/VideoChat-TPO",
+     "kind": "model",
+     "license": "mit"
+    },
+    {
+     "id": "mistralai/Mistral-7B-Instruct-v0.2",
+     "kind": "model",
+     "license": "apache-2.0"
+    }
+   ],
+   "points": [
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/MIT.txt"
+    },
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "truncated": null
+  },
+  {
+   "id": "mehar13hamza/Sentiment-Analysis-7B",
+   "base": "mistralai/Mistral-7B-Instruct-v0.2",
+   "base_license": "apache-2.0",
+   "declared": "mit",
+   "downloads": 36,
+   "ok": true,
+   "reason": null,
+   "verdict": "Consistent",
+   "lineage": [
+    {
+     "id": "mehar13hamza/Sentiment-Analysis-7B",
+     "kind": "model",
+     "license": "mit"
+    },
+    {
+     "id": "mistralai/Mistral-7B-Instruct-v0.2",
+     "kind": "model",
+     "license": "apache-2.0"
+    }
+   ],
+   "points": [
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/MIT.txt"
+    },
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "truncated": null
+  },
+  {
+   "id": "Sunshine279/gammaPO-mistral-7b-instruct-v0.2",
+   "base": "mistralai/Mistral-7B-Instruct-v0.2",
+   "base_license": "apache-2.0",
+   "declared": "mit",
+   "downloads": 21,
+   "ok": true,
+   "reason": null,
+   "verdict": "Unknown — licence missing",
+   "lineage": [
+    {
+     "id": "Sunshine279/gammaPO-mistral-7b-instruct-v0.2",
+     "kind": "model",
+     "license": "mit"
+    },
+    {
+     "id": "mistralai/Mistral-7B-Instruct-v0.2",
+     "kind": "model",
+     "license": "apache-2.0"
+    },
+    {
+     "id": "princeton-nlp/mistral-instruct-ultrafeedback",
+     "kind": "dataset",
+     "license": null
+    }
+   ],
+   "points": [
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/MIT.txt"
+    },
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "truncated": null
+  },
+  {
+   "id": "tpo-alignment/Mistral-Instruct-7B-TPO-y2-v0.2",
+   "base": "mistralai/Mistral-7B-Instruct-v0.2",
+   "base_license": "apache-2.0",
+   "declared": "mit",
+   "downloads": 19,
+   "ok": true,
+   "reason": null,
+   "verdict": "Unknown — licence missing",
+   "lineage": [
+    {
+     "id": "tpo-alignment/Mistral-Instruct-7B-TPO-y2-v0.2",
+     "kind": "model",
+     "license": "mit"
+    },
+    {
+     "id": "mistralai/Mistral-7B-Instruct-v0.2",
+     "kind": "model",
+     "license": "apache-2.0"
+    },
+    {
+     "id": "princeton-nlp/mistral-instruct-ultrafeedback",
+     "kind": "dataset",
+     "license": null
+    }
+   ],
+   "points": [
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/MIT.txt"
+    },
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "truncated": null
+  },
+  {
+   "id": "SecretLab/biden-mistral-adapter",
+   "base": "mistralai/Mistral-7B-Instruct-v0.2",
+   "base_license": "apache-2.0",
+   "declared": "mit",
+   "downloads": 59,
+   "ok": true,
+   "reason": null,
+   "verdict": "Unknown — licence missing",
+   "lineage": [
+    {
+     "id": "SecretLab/biden-mistral-adapter",
+     "kind": "model",
+     "license": "mit"
+    },
+    {
+     "id": "mistralai/Mistral-7B-Instruct-v0.2",
+     "kind": "model",
+     "license": "apache-2.0"
+    },
+    {
+     "id": "rohanrao/joe-biden-tweets",
+     "kind": "dataset",
+     "license": null
+    },
+    {
+     "id": "christianlillelund/joe-biden-2020-dnc-speech",
+     "kind": "dataset",
+     "license": null
+    }
+   ],
+   "points": [
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/MIT.txt"
+    },
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "truncated": null
+  },
+  {
+   "id": "RRK1987/automotive-diagnostics-llm",
+   "base": "mistralai/Mistral-7B-Instruct-v0.2",
+   "base_license": "apache-2.0",
+   "declared": "mit",
+   "downloads": 23,
+   "ok": true,
+   "reason": null,
+   "verdict": "Consistent",
+   "lineage": [
+    {
+     "id": "RRK1987/automotive-diagnostics-llm",
+     "kind": "model",
+     "license": "mit"
+    },
+    {
+     "id": "mistralai/Mistral-7B-Instruct-v0.2",
+     "kind": "model",
+     "license": "apache-2.0"
+    }
+   ],
+   "points": [
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/MIT.txt"
+    },
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "truncated": null
+  },
+  {
+   "id": "Ziaxer/Mistral-grok-instract-2-7B-slerp",
+   "base": "mistralai/Mistral-7B-Instruct-v0.2",
+   "base_license": "apache-2.0",
+   "declared": "mit",
+   "downloads": 304,
+   "ok": true,
+   "reason": null,
+   "verdict": "Consistent",
+   "lineage": [
+    {
+     "id": "Ziaxer/Mistral-grok-instract-2-7B-slerp",
+     "kind": "model",
+     "license": "mit"
+    },
+    {
+     "id": "HuggingFaceH4/mistral-7b-grok",
+     "kind": "model",
+     "license": "apache-2.0"
+    },
+    {
+     "id": "mistralai/Mistral-7B-Instruct-v0.2",
+     "kind": "model",
+     "license": "apache-2.0"
+    },
+    {
+     "id": "mistralai/Mistral-7B-v0.1",
+     "kind": "model",
+     "license": "apache-2.0"
+    },
+    {
+     "id": "HuggingFaceH4/grok-conversation-harmless",
+     "kind": "dataset",
+     "license": "apache-2.0"
+    },
+    {
+     "id": "HuggingFaceH4/ultrachat_200k",
+     "kind": "dataset",
+     "license": "mit"
+    }
+   ],
+   "points": [
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/MIT.txt"
+    },
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "truncated": null
+  },
+  {
+   "id": "nasiruddin15/Mistral-grok-instract-2-7B-slerp",
+   "base": "mistralai/Mistral-7B-Instruct-v0.2",
+   "base_license": "apache-2.0",
+   "declared": "mit",
+   "downloads": 141,
+   "ok": true,
+   "reason": null,
+   "verdict": "Consistent",
+   "lineage": [
+    {
+     "id": "nasiruddin15/Mistral-grok-instract-2-7B-slerp",
+     "kind": "model",
+     "license": "mit"
+    },
+    {
+     "id": "HuggingFaceH4/mistral-7b-grok",
+     "kind": "model",
+     "license": "apache-2.0"
+    },
+    {
+     "id": "mistralai/Mistral-7B-Instruct-v0.2",
+     "kind": "model",
+     "license": "apache-2.0"
+    },
+    {
+     "id": "mistralai/Mistral-7B-v0.1",
+     "kind": "model",
+     "license": "apache-2.0"
+    },
+    {
+     "id": "HuggingFaceH4/grok-conversation-harmless",
+     "kind": "dataset",
+     "license": "apache-2.0"
+    },
+    {
+     "id": "HuggingFaceH4/ultrachat_200k",
+     "kind": "dataset",
+     "license": "mit"
+    }
+   ],
+   "points": [
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/MIT.txt"
+    },
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "truncated": null
+  },
+  {
+   "id": "LeroyDyer/Mixtral_BaseModel-7b",
+   "base": "mistralai/Mistral-7B-Instruct-v0.2",
+   "base_license": "apache-2.0",
+   "declared": "mit",
+   "downloads": 107,
+   "ok": true,
+   "reason": null,
+   "verdict": "Unknown — licence missing",
+   "lineage": [
+    {
+     "id": "LeroyDyer/Mixtral_BaseModel-7b",
+     "kind": "model",
+     "license": "mit"
+    },
+    {
+     "id": "NousResearch/Hermes-2-Pro-Mistral-7B",
+     "kind": "model",
+     "license": "apache-2.0"
+    },
+    {
+     "id": "mistralai/Mistral-7B-Instruct-v0.2",
+     "kind": "model",
+     "license": "apache-2.0"
+    },
+    {
+     "id": "mistralai/Mistral-7B-v0.1",
+     "kind": "model",
+     "license": "apache-2.0"
+    },
+    {
+     "id": "teknium/OpenHermes-2.5",
+     "kind": "dataset",
+     "license": null
+    }
+   ],
+   "points": [
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/MIT.txt"
+    },
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "truncated": null
+  },
+  {
+   "id": "varox34/Llama-3-Mistral-v0.2-Instruct-slerp",
+   "base": "mistralai/Mistral-7B-Instruct-v0.2",
+   "base_license": "apache-2.0",
+   "declared": "mit",
+   "downloads": 14,
+   "ok": true,
+   "reason": null,
+   "verdict": "Check these terms",
+   "lineage": [
+    {
+     "id": "varox34/Llama-3-Mistral-v0.2-Instruct-slerp",
+     "kind": "model",
+     "license": "mit"
+    },
+    {
+     "id": "meta-llama/Meta-Llama-3-8B-Instruct",
+     "kind": "model",
+     "license": "llama3"
+    },
+    {
+     "id": "mistralai/Mistral-7B-Instruct-v0.2",
+     "kind": "model",
+     "license": "apache-2.0"
+    }
+   ],
+   "points": [
+    {
+     "kind": "drift",
+     "title": "varox34/Llama-3-Mistral-v0.2-Instruct-slerp says mit; meta-llama/Meta-Llama-3-8B-Instruct is under Meta Llama 3 Community License",
+     "source": "https://www.llama.com/llama3/license/"
+    },
+    {
+     "kind": "duty",
+     "title": "Needs a separate licence above 700 million monthly active users",
+     "source": "https://www.llama.com/llama3/license/"
+    },
+    {
+     "kind": "duty",
+     "title": "Attribution",
+     "source": "https://www.llama.com/llama3/license/"
+    },
+    {
+     "kind": "duty",
+     "title": "Use restrictions travel with the model",
+     "source": "https://www.llama.com/llama3/license/"
+    },
+    {
+     "kind": "duty",
+     "title": "Limit on training other models from its outputs",
+     "source": "https://www.llama.com/llama3/license/"
+    },
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/MIT.txt"
+    },
+    {
+     "kind": "note",
+     "title": "Attribution",
+     "source": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+    }
+   ],
+   "truncated": null
+  }
+ ]
+}
