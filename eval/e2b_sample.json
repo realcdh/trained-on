@@ -1,0 +1,186 @@
+{
+ "note": "E2b pre-registered sample: 30 children drawn with random.seed(20261212) from e1_census.csv rows with relation in finetune/merge/adapter, not gated, not in the 11 E2 cases, de-duplicated by child id. Drawn 2026-12-12 before any card was read.",
+ "pool_size": 1832,
+ "cases": [
+  {
+   "id": "deltanym/llama3.1-base-instruct-gradient-1",
+   "base": "meta-llama/Llama-3.1-8B-Instruct",
+   "relation": "merge",
+   "downloads": 10
+  },
+  {
+   "id": "wayne-SFT/Llama-3.2-3B-Instruct-SFT-ALFWorld",
+   "base": "meta-llama/Llama-3.2-3B-Instruct",
+   "relation": "finetune",
+   "downloads": 144
+  },
+  {
+   "id": "mergekit-community/L3.1-Athena-h-8B",
+   "base": "meta-llama/Llama-3.1-8B-Instruct",
+   "relation": "merge",
+   "downloads": 5
+  },
+  {
+   "id": "choprahetarth/llama-it-merged-default_ties_nobasesparsity",
+   "base": "meta-llama/Meta-Llama-3-8B-Instruct",
+   "relation": "merge",
+   "downloads": 89
+  },
+  {
+   "id": "mdot77/fingpt-llama2-7b-forecaster-finetuned",
+   "base": "meta-llama/Llama-2-7b-chat-hf",
+   "relation": "adapter",
+   "downloads": 9
+  },
+  {
+   "id": "HKUSTAudio/Llasa-8B",
+   "base": "meta-llama/Llama-3.1-8B-Instruct",
+   "relation": "finetune",
+   "downloads": 579
+  },
+  {
+   "id": "MaziyarPanahi/Mistral-7B-Instruct-v0.1-16k-Mistral-7B-Instruct-v0.2-slerp",
+   "base": "mistralai/Mistral-7B-Instruct-v0.2",
+   "relation": "finetune",
+   "downloads": 20
+  },
+  {
+   "id": "Yuuta208/Qwen2.5-7B-Instruct-Qwen2.5-Math-7B-Instruct-Merged-ties-29",
+   "base": "Qwen/Qwen2.5-7B-Instruct",
+   "relation": "merge",
+   "downloads": 12
+  },
+  {
+   "id": "thejaminator/gemma-25aug-22k-step-8000",
+   "base": "google/gemma-2-9b-it",
+   "relation": "adapter",
+   "downloads": 12
+  },
+  {
+   "id": "b61414/Sadim-7B-v1",
+   "base": "Qwen/Qwen2.5-7B-Instruct",
+   "relation": "merge",
+   "downloads": 15
+  },
+  {
+   "id": "vukien2301/ctrap-qwen25-7b-instruct-seed42-step500",
+   "base": "Qwen/Qwen2.5-7B-Instruct",
+   "relation": "finetune",
+   "downloads": 208
+  },
+  {
+   "id": "specialv/Vims2-7B",
+   "base": "Qwen/Qwen2.5-7B-Instruct",
+   "relation": "merge",
+   "downloads": 36
+  },
+  {
+   "id": "Alelcv27/Qwen2.5-7B-Dare-Linear-v1",
+   "base": "Qwen/Qwen2.5-7B-Instruct",
+   "relation": "merge",
+   "downloads": 12
+  },
+  {
+   "id": "vivek1192/merged_medicalQAdella-hindi_rev1",
+   "base": "mistralai/Mistral-7B-Instruct-v0.2",
+   "relation": "merge",
+   "downloads": 12
+  },
+  {
+   "id": "haqishen/Llama-3-8B-Japanese-Instruct",
+   "base": "meta-llama/Meta-Llama-3-8B-Instruct",
+   "relation": "finetune",
+   "downloads": 201
+  },
+  {
+   "id": "ermiaazarkhalili/Llama-3-8B-Instruct_Function_Calling_xLAM",
+   "base": "meta-llama/Meta-Llama-3-8B-Instruct",
+   "relation": "adapter",
+   "downloads": 17
+  },
+  {
+   "id": "gsjang/zh-llama-3-chinese-8b-instruct-x-meta-llama-3-8b-instruct-dare_ties-50_50",
+   "base": "meta-llama/Meta-Llama-3-8B-Instruct",
+   "relation": "merge",
+   "downloads": 19
+  },
+  {
+   "id": "yuyunlu/llama-3.2-3b-emotion-vibe-check",
+   "base": "meta-llama/Llama-3.2-3B-Instruct",
+   "relation": "adapter",
+   "downloads": 24
+  },
+  {
+   "id": "ChinniAjay/mistral-7b-sft-lora-custom",
+   "base": "mistralai/Mistral-7B-Instruct-v0.2",
+   "relation": "adapter",
+   "downloads": 12
+  },
+  {
+   "id": "xummer/gemma2-9b-nli-lora-bn",
+   "base": "google/gemma-2-9b-it",
+   "relation": "adapter",
+   "downloads": 16
+  },
+  {
+   "id": "Kamyar-zeinalipour/Llama3-8B-CS-AR",
+   "base": "meta-llama/Llama-3.1-8B-Instruct",
+   "relation": "adapter",
+   "downloads": 54
+  },
+  {
+   "id": "galwert/AnchorRep-Mistral-7B-Instruct-v0.2",
+   "base": "mistralai/Mistral-7B-Instruct-v0.2",
+   "relation": "adapter",
+   "downloads": 13
+  },
+  {
+   "id": "gqfeng317/dsaa3051-a3-backward-s3051",
+   "base": "meta-llama/Llama-2-7b-chat-hf",
+   "relation": "adapter",
+   "downloads": 22
+  },
+  {
+   "id": "xummer/gemma2-9b-gsm8k-lora-de",
+   "base": "google/gemma-2-9b-it",
+   "relation": "adapter",
+   "downloads": 12
+  },
+  {
+   "id": "Jeesup/svd-safety-l2_jbbpure_ka4_a1p0_free_remove40",
+   "base": "meta-llama/Llama-2-7b-chat-hf",
+   "relation": "finetune",
+   "downloads": 102
+  },
+  {
+   "id": "JasonShiii/step-llm-llama3b",
+   "base": "meta-llama/Llama-3.2-3B-Instruct",
+   "relation": "adapter",
+   "downloads": 21
+  },
+  {
+   "id": "Shankarblr/Llama-3.2-3B-TechWriter-Instruct-Unsloth",
+   "base": "meta-llama/Llama-3.2-3B-Instruct",
+   "relation": "finetune",
+   "downloads": 327
+  },
+  {
+   "id": "josephimperial/qwen2.5-7b-prt-gdpr-structured-full-policy",
+   "base": "Qwen/Qwen2.5-7B-Instruct",
+   "relation": "adapter",
+   "downloads": 111
+  },
+  {
+   "id": "noirchan/Llama-3-8B_Suzume_TIES0.5",
+   "base": "meta-llama/Meta-Llama-3-8B-Instruct",
+   "relation": "merge",
+   "downloads": 93
+  },
+  {
+   "id": "Orion-zhen/Qwen2.5-7B-Instruct-Uncensored",
+   "base": "Qwen/Qwen2.5-7B-Instruct",
+   "relation": "finetune",
+   "downloads": 1452
+  }
+ ]
+}

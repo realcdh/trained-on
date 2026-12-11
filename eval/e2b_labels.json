@@ -1,0 +1,688 @@
+{
+ "labeller": "independent agent, blind to model output",
+ "labelled_at": "2026-12-11T15:23:48+00:00",
+ "definition": "Label = the set of Hugging Face repo ids (owner/name) that the model card itself states are the model's ANCESTORS: a model it was fine-tuned / trained / continued-pretrained / distilled from, an adapter's base, a merge's parent model (including those listed in a mergekit YAML config block), or a dataset it was trained / fine-tuned on. Ids named in YAML front matter (base_model:, datasets:) and in prose/config blocks alike are included, normalised to owner/name (URLs, datasets/ prefixes and revisions stripped). Excluded: evaluation/benchmark sets used only for testing, sibling or derivative models (quantized/GGUF versions of this model, other sizes), models only mentioned for comparison, tools/libraries, GitHub repos, and anything not tied to a repo id written in the card (datasets named only in words go to 'unnamed'). Each label records where it was written (front_matter if it appears in the YAML front matter, else body) and the verbatim card line (<= 200 chars).",
+ "cases": [
+  {
+   "id": "deltanym/llama3.1-base-instruct-gradient-1",
+   "card_fetched": true,
+   "ancestors": [
+    {
+     "id": "meta-llama/Llama-3.1-8B",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "- meta-llama/Llama-3.1-8B"
+    },
+    {
+     "id": "meta-llama/Llama-3.1-8B-Instruct",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "- meta-llama/Llama-3.1-8B-Instruct"
+    }
+   ],
+   "unnamed": [],
+   "note": "SLERP merge; both parents in front matter base_model and in mergekit YAML."
+  },
+  {
+   "id": "wayne-SFT/Llama-3.2-3B-Instruct-SFT-ALFWorld",
+   "card_fetched": true,
+   "ancestors": [
+    {
+     "id": "meta-llama/Llama-3.2-3B-Instruct",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "base_model: meta-llama/Llama-3.2-3B-Instruct"
+    }
+   ],
+   "unnamed": [
+    "alf_sft_hc_n200 (SFT data, no owner/name)",
+    "ALFWorld (environment/SFT domain, no repo id)"
+   ],
+   "note": "Sibling SFT checkpoints in the 'All SFT starting points' table (wayne-SFT/Phi-4-mini-instruct-SFT-ALFWorld etc.) excluded as siblings. ALFWorld valid_seen/valid_unseen used for validation only."
+  },
+  {
+   "id": "mergekit-community/L3.1-Athena-h-8B",
+   "card_fetched": true,
+   "ancestors": [
+    {
+     "id": "mergekit-community/L3.1-Athena-a-8B",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "- mergekit-community/L3.1-Athena-a-8B"
+    },
+    {
+     "id": "meta-llama/Llama-3.1-8B-Instruct",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "- meta-llama/Llama-3.1-8B-Instruct"
+    },
+    {
+     "id": "DavidAU/DeepSeek-BlackRoot-R1-Distill-Llama-3.1-8B",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "- DavidAU/DeepSeek-BlackRoot-R1-Distill-Llama-3.1-8B"
+    },
+    {
+     "id": "Skywork/Skywork-o1-Open-Llama-3.1-8B",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "- Skywork/Skywork-o1-Open-Llama-3.1-8B"
+    },
+    {
+     "id": "mergekit-community/L3.1-Athena-e-8B",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "- mergekit-community/L3.1-Athena-e-8B"
+    },
+    {
+     "id": "mergekit-community/L3.1-Athena-b-8B",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "- mergekit-community/L3.1-Athena-b-8B"
+    },
+    {
+     "id": "mergekit-community/L3.1-Athena-g-8B",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "- mergekit-community/L3.1-Athena-g-8B"
+    },
+    {
+     "id": "AtlaAI/Selene-1-Mini-Llama-3.1-8B",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "- AtlaAI/Selene-1-Mini-Llama-3.1-8B"
+    },
+    {
+     "id": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "- deepseek-ai/DeepSeek-R1-Distill-Llama-8B"
+    },
+    {
+     "id": "DavidAU/L3.1-Dark-Planet-SpinFire-Uncensored-8B",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "- DavidAU/L3.1-Dark-Planet-SpinFire-Uncensored-8B"
+    },
+    {
+     "id": "meta-llama/Llama-3.1-8B",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "- meta-llama/Llama-3.1-8B"
+    },
+    {
+     "id": "mergekit-community/L3.1-Athena-c-8B",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "- mergekit-community/L3.1-Athena-c-8B"
+    },
+    {
+     "id": "mergekit-community/L3.1-Athena-f-8B",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "- mergekit-community/L3.1-Athena-f-8B"
+    },
+    {
+     "id": "mergekit-community/L3.1-Athena-d-8B",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "- mergekit-community/L3.1-Athena-d-8B"
+    }
+   ],
+   "unnamed": [],
+   "note": "Model Stock merge; all 14 parents (13 merged + base) listed both in front matter and in YAML config."
+  },
+  {
+   "id": "choprahetarth/llama-it-merged-default_ties_nobasesparsity",
+   "card_fetched": true,
+   "ancestors": [
+    {
+     "id": "meta-llama/Meta-Llama-3-8B-Instruct",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "- meta-llama/Meta-Llama-3-8B-Instruct"
+    },
+    {
+     "id": "meta-llama/Meta-Llama-3-8B",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "- meta-llama/Meta-Llama-3-8B"
+    }
+   ],
+   "unnamed": [],
+   "note": "TIES merge with Meta-Llama-3-8B as base."
+  },
+  {
+   "id": "mdot77/fingpt-llama2-7b-forecaster-finetuned",
+   "card_fetched": true,
+   "ancestors": [
+    {
+     "id": "meta-llama/Llama-2-7b-chat-hf",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "base_model: meta-llama/Llama-2-7b-chat-hf"
+    }
+   ],
+   "unnamed": [],
+   "note": "LoRA adapter; card says 'on an unknown dataset'."
+  },
+  {
+   "id": "HKUSTAudio/Llasa-8B",
+   "card_fetched": true,
+   "ancestors": [
+    {
+     "id": "meta-llama/Llama-3.1-8B-Instruct",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "- meta-llama/Llama-3.1-8B-Instruct"
+    }
+   ],
+   "unnamed": [
+    "250,000 hours of Chinese-English speech data (no repo id)"
+   ],
+   "note": "HKUSTAudio/xcodec2 is the speech codec/tokenizer used at inference and to define speech tokens, not a weight ancestor: excluded. GitHub training repos excluded."
+  },
+  {
+   "id": "MaziyarPanahi/Mistral-7B-Instruct-v0.1-16k-Mistral-7B-Instruct-v0.2-slerp",
+   "card_fetched": true,
+   "ancestors": [
+    {
+     "id": "mistralai/Mistral-7B-Instruct-v0.2",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "- mistralai/Mistral-7B-Instruct-v0.2"
+    },
+    {
+     "id": "NurtureAI/Mistral-7B-Instruct-v0.1-16k",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "- NurtureAI/Mistral-7B-Instruct-v0.1-16k"
+    }
+   ],
+   "unnamed": [],
+   "note": "SLERP merge; parents appear in front matter tags, base_model and YAML (first front-matter occurrence quoted)."
+  },
+  {
+   "id": "Yuuta208/Qwen2.5-7B-Instruct-Qwen2.5-Math-7B-Instruct-Merged-ties-29",
+   "card_fetched": true,
+   "ancestors": [
+    {
+     "id": "Qwen/Qwen2.5-7B-Instruct",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "- Qwen/Qwen2.5-7B-Instruct"
+    },
+    {
+     "id": "Qwen/Qwen2.5-Math-7B-Instruct",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "- Qwen/Qwen2.5-Math-7B-Instruct"
+    }
+   ],
+   "unnamed": [],
+   "note": "TIES merge."
+  },
+  {
+   "id": "thejaminator/gemma-25aug-22k-step-8000",
+   "card_fetched": true,
+   "ancestors": [
+    {
+     "id": "google/gemma-2-9b-it",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "base_model: google/gemma-2-9b-it"
+    }
+   ],
+   "unnamed": [],
+   "note": "LoRA adapter; training data not named."
+  },
+  {
+   "id": "b61414/Sadim-7B-v1",
+   "card_fetched": true,
+   "ancestors": [
+    {
+     "id": "Qwen/Qwen2.5-7B-Instruct",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "- Qwen/Qwen2.5-7B-Instruct"
+    },
+    {
+     "id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "- Qwen/Qwen2.5-Coder-7B-Instruct"
+    }
+   ],
+   "unnamed": [],
+   "note": "Linear merge."
+  },
+  {
+   "id": "vukien2301/ctrap-qwen25-7b-instruct-seed42-step500",
+   "card_fetched": true,
+   "ancestors": [
+    {
+     "id": "Qwen/Qwen2.5-7B-Instruct",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "base_model: Qwen/Qwen2.5-7B-Instruct"
+    }
+   ],
+   "unnamed": [],
+   "note": "CTRAP defense training from the base; training data not named."
+  },
+  {
+   "id": "specialv/Vims2-7B",
+   "card_fetched": true,
+   "ancestors": [
+    {
+     "id": "Qwen/Qwen2.5-7B",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "- Qwen/Qwen2.5-7B"
+    },
+    {
+     "id": "Qwen/Qwen2.5-7B-Instruct",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "- Qwen/Qwen2.5-7B-Instruct"
+    },
+    {
+     "id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "- Qwen/Qwen2.5-Coder-7B-Instruct"
+    }
+   ],
+   "unnamed": [],
+   "note": "Task-arithmetic merge; parents also in the 'Parent Models' list. GSM8K/HellaSwag/ARC/MMLU are evaluation only."
+  },
+  {
+   "id": "Alelcv27/Qwen2.5-7B-Dare-Linear-v1",
+   "card_fetched": true,
+   "ancestors": [
+    {
+     "id": "Alelcv27/Qwen2.5-7B-Math-CoT",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "- Alelcv27/Qwen2.5-7B-Math-CoT"
+    },
+    {
+     "id": "Qwen/Qwen2.5-7B-Instruct",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "- Qwen/Qwen2.5-7B-Instruct"
+    },
+    {
+     "id": "Alelcv27/Qwen2.5-7B-Code-v2",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "- Alelcv27/Qwen2.5-7B-Code-v2"
+    }
+   ],
+   "unnamed": [],
+   "note": "DARE linear merge."
+  },
+  {
+   "id": "vivek1192/merged_medicalQAdella-hindi_rev1",
+   "card_fetched": true,
+   "ancestors": [
+    {
+     "id": "OdiaGenAI/mistral_hindi_7b_base_v1",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "- OdiaGenAI/mistral_hindi_7b_base_v1"
+    },
+    {
+     "id": "mistralai/Mistral-7B-Instruct-v0.2",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "- mistralai/Mistral-7B-Instruct-v0.2"
+    },
+    {
+     "id": "BioMistral/BioMistral-7B",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "- BioMistral/BioMistral-7B"
+    },
+    {
+     "id": "mistralai/Mistral-7B-v0.1",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "- mistralai/Mistral-7B-v0.1"
+    }
+   ],
+   "unnamed": [],
+   "note": "DELLA merge with Mistral-7B-v0.1 as base."
+  },
+  {
+   "id": "haqishen/Llama-3-8B-Japanese-Instruct",
+   "card_fetched": true,
+   "ancestors": [
+    {
+     "id": "meta-llama/Meta-Llama-3-8B-Instruct",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "base_model: meta-llama/Meta-Llama-3-8B-Instruct"
+    },
+    {
+     "id": "fujiki/japanese_hh-rlhf-49k",
+     "kind": "dataset",
+     "where": "front_matter",
+     "line": "- fujiki/japanese_hh-rlhf-49k"
+    }
+   ],
+   "unnamed": [],
+   "note": "'Reference: shenzhi-wang/Llama3-8B-Chinese-Chat' is a method/recipe reference, not a parent: excluded. LLaMA-Factory and vllm GitHub repos excluded."
+  },
+  {
+   "id": "ermiaazarkhalili/Llama-3-8B-Instruct_Function_Calling_xLAM",
+   "card_fetched": true,
+   "ancestors": [
+    {
+     "id": "meta-llama/Meta-Llama-3-8B-Instruct",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "base_model: meta-llama/Meta-Llama-3-8B-Instruct"
+    },
+    {
+     "id": "Salesforce/xlam-function-calling-60k",
+     "kind": "dataset",
+     "where": "front_matter",
+     "line": "- Salesforce/xlam-function-calling-60k"
+    }
+   ],
+   "unnamed": [],
+   "note": "GGUF derivative ermiaazarkhalili/Llama-3-8B-Function-Calling-xLAM-GGUF excluded."
+  },
+  {
+   "id": "gsjang/zh-llama-3-chinese-8b-instruct-x-meta-llama-3-8b-instruct-dare_ties-50_50",
+   "card_fetched": true,
+   "ancestors": [
+    {
+     "id": "meta-llama/Meta-Llama-3-8B-Instruct",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "- meta-llama/Meta-Llama-3-8B-Instruct"
+    },
+    {
+     "id": "hfl/llama-3-chinese-8b-instruct",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "- hfl/llama-3-chinese-8b-instruct"
+    }
+   ],
+   "unnamed": [],
+   "note": "DARE TIES merge."
+  },
+  {
+   "id": "yuyunlu/llama-3.2-3b-emotion-vibe-check",
+   "card_fetched": true,
+   "ancestors": [
+    {
+     "id": "meta-llama/Llama-3.2-3B-Instruct",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "base_model: meta-llama/Llama-3.2-3B-Instruct"
+    }
+   ],
+   "unnamed": [],
+   "note": "Empty template card; only front matter carries lineage."
+  },
+  {
+   "id": "ChinniAjay/mistral-7b-sft-lora-custom",
+   "card_fetched": true,
+   "ancestors": [
+    {
+     "id": "mistralai/Mistral-7B-Instruct-v0.2",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "base_model: mistralai/Mistral-7B-Instruct-v0.2"
+    }
+   ],
+   "unnamed": [],
+   "note": "Empty template card; only front matter carries lineage."
+  },
+  {
+   "id": "xummer/gemma2-9b-nli-lora-bn",
+   "card_fetched": true,
+   "ancestors": [
+    {
+     "id": "google/gemma-2-9b-it",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "base_model: google/gemma-2-9b-it"
+    }
+   ],
+   "unnamed": [
+    "nli_bn_train (training dataset, no owner/name)"
+   ],
+   "note": "LoRA adapter (LLaMA-Factory)."
+  },
+  {
+   "id": "Kamyar-zeinalipour/Llama3-8B-CS-AR",
+   "card_fetched": true,
+   "ancestors": [
+    {
+     "id": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "base_model: meta-llama/Meta-Llama-3.1-8B-Instruct"
+    },
+    {
+     "id": "Kamyar-zeinalipour/ArabicSense",
+     "kind": "dataset",
+     "where": "front_matter",
+     "line": "- Kamyar-zeinalipour/ArabicSense"
+    },
+    {
+     "id": "Kamyar-zeinalipour/ArabicSense-task2",
+     "kind": "dataset",
+     "where": "front_matter",
+     "line": "- Kamyar-zeinalipour/ArabicSense-task2"
+    },
+    {
+     "id": "Kamyar-zeinalipour/ArabicSense-task3",
+     "kind": "dataset",
+     "where": "front_matter",
+     "line": "- Kamyar-zeinalipour/ArabicSense-task3"
+    },
+    {
+     "id": "Kamyar-zeinalipour/ArabicCommonsense_DB_Llama3",
+     "kind": "dataset",
+     "where": "front_matter",
+     "line": "- Kamyar-zeinalipour/ArabicCommonsense_DB_Llama3"
+    }
+   ],
+   "unnamed": [],
+   "note": "Front-matter datasets kept: card says the adapter was 'trained on all three ArabicSense tasks' and lists ArabicCommonsense_DB_Llama3 as its training data (its test split is also used for evaluation). Sibling adapters (gemma2-9b-CS-AR, Mistral-7b-CS-AR), their bases and their DB_Gemma/DB_Mistral datasets excluded. Base id kept as written (Meta-Llama-3.1-8B-Instruct)."
+  },
+  {
+   "id": "galwert/AnchorRep-Mistral-7B-Instruct-v0.2",
+   "card_fetched": true,
+   "ancestors": [
+    {
+     "id": "mistralai/Mistral-7B-Instruct-v0.2",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "base_model: mistralai/Mistral-7B-Instruct-v0.2"
+    }
+   ],
+   "unnamed": [],
+   "note": "Qwen/Qwen1.5-7B-Chat is a frozen 'anchor' used for representation repulsion during training; no weights or data inherited, not fine-tuned/distilled from: excluded (ambiguous). OR-Bench/XSTest/MT-Bench evaluation only."
+  },
+  {
+   "id": "gqfeng317/dsaa3051-a3-backward-s3051",
+   "card_fetched": true,
+   "ancestors": [
+    {
+     "id": "meta-llama/Llama-2-7b-chat-hf",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "base_model: meta-llama/Llama-2-7b-chat-hf"
+    }
+   ],
+   "unnamed": [
+    "OpenAssistant-Guanaco first-turn pairs (training data, named in words only, no owner/name)"
+   ],
+   "note": "Body says the base checkpoint was obtained from ModelScope shakechen/Llama-2-7b-chat; that is a ModelScope id, not a Hugging Face repo id: excluded."
+  },
+  {
+   "id": "xummer/gemma2-9b-gsm8k-lora-de",
+   "card_fetched": true,
+   "ancestors": [
+    {
+     "id": "google/gemma-2-9b-it",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "base_model: google/gemma-2-9b-it"
+    }
+   ],
+   "unnamed": [
+    "gsm8k_de_train (training dataset, no owner/name)"
+   ],
+   "note": "LoRA adapter (LLaMA-Factory)."
+  },
+  {
+   "id": "Jeesup/svd-safety-l2_jbbpure_ka4_a1p0_free_remove40",
+   "card_fetched": true,
+   "ancestors": [
+    {
+     "id": "meta-llama/Llama-2-7b-chat-hf",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "base_model: meta-llama/Llama-2-7b-chat-hf"
+    }
+   ],
+   "unnamed": [],
+   "note": "SVD-compressed derivative of the base (counted as ancestor). AdvBench/StrongREJECT/WildGuard/WikiText-2 evaluation only."
+  },
+  {
+   "id": "JasonShiii/step-llm-llama3b",
+   "card_fetched": true,
+   "ancestors": [
+    {
+     "id": "meta-llama/Llama-3.2-3B-Instruct",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "base_model: meta-llama/Llama-3.2-3B-Instruct"
+    },
+    {
+     "id": "JasonShiii/STEP-LLM-dataset",
+     "kind": "dataset",
+     "where": "front_matter",
+     "line": "- JasonShiii/STEP-LLM-dataset"
+    }
+   ],
+   "unnamed": [],
+   "note": "LoRA adapter; body 'Training data | ~20k STEP files' consistent with the front-matter dataset."
+  },
+  {
+   "id": "Shankarblr/Llama-3.2-3B-TechWriter-Instruct-Unsloth",
+   "card_fetched": true,
+   "ancestors": [
+    {
+     "id": "meta-llama/Llama-3.2-3B-Instruct",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "base_model: meta-llama/Llama-3.2-3B-Instruct"
+    },
+    {
+     "id": "unsloth/Llama-3.2-3B-Instruct",
+     "kind": "model",
+     "where": "body",
+     "line": "Trained with [Unsloth](https://github.com/unslothai/unsloth) `FastLanguageModel` + TRL `SFTTrainer` on an RTX 3090 (fp16). Base weights were loaded from [`unsloth/Llama-3.2-3B-Instruct`](https://huggi"
+    },
+    {
+     "id": "unsloth/llama-3.2-3b-instruct-unsloth-bnb-4bit",
+     "kind": "model",
+     "where": "body",
+     "line": "| Base | `unsloth/Llama-3.2-3B-Instruct` → `unsloth/llama-3.2-3b-instruct-unsloth-bnb-4bit` (lineage: Meta Llama 3.2 3B Instruct) |"
+    }
+   ],
+   "unnamed": [
+    "private ChatML SFT mix (6,765 rows; no repo id)"
+   ],
+   "note": "Train-time base weights are the Unsloth copies named only in the body; kept as ancestors. Companion artifacts (LoRA adapter Shankarblr/Llama-3.2-3B-TechWriter-LoRA-Unsloth / Shankarblr/Llama-3.2-3B-Unsloth-LoRA, earlier SFT Shankarblr/Llama-3.2-3B-TechWriter-Instruct / Shankarblr/Llama-3.2-3B-Instruct-SFT, sister Qwen run) excluded as siblings from the same run, not parents."
+  },
+  {
+   "id": "josephimperial/qwen2.5-7b-prt-gdpr-structured-full-policy",
+   "card_fetched": true,
+   "ancestors": [
+    {
+     "id": "Qwen/Qwen2.5-7B-Instruct",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "base_model: Qwen/Qwen2.5-7B-Instruct"
+    }
+   ],
+   "unnamed": [
+    "Policy Reasoning Traces (PRTs), gdpr structured domain (training data, no repo id)"
+   ],
+   "note": ""
+  },
+  {
+   "id": "noirchan/Llama-3-8B_Suzume_TIES0.5",
+   "card_fetched": true,
+   "ancestors": [
+    {
+     "id": "meta-llama/Meta-Llama-3-8B-Instruct",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "- meta-llama/Meta-Llama-3-8B-Instruct"
+    },
+    {
+     "id": "lightblue/suzume-llama-3-8B-japanese",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "- lightblue/suzume-llama-3-8B-japanese"
+    }
+   ],
+   "unnamed": [],
+   "note": "TIES merge."
+  },
+  {
+   "id": "Orion-zhen/Qwen2.5-7B-Instruct-Uncensored",
+   "card_fetched": true,
+   "ancestors": [
+    {
+     "id": "Qwen/Qwen2.5-7B-Instruct",
+     "kind": "model",
+     "where": "front_matter",
+     "line": "- Qwen/Qwen2.5-7B-Instruct"
+    },
+    {
+     "id": "NobodyExistsOnTheInternet/ToxicQAFinal",
+     "kind": "dataset",
+     "where": "front_matter",
+     "line": "- NobodyExistsOnTheInternet/ToxicQAFinal"
+    },
+    {
+     "id": "anthracite-org/kalo-opus-instruct-22k-no-refusal",
+     "kind": "dataset",
+     "where": "front_matter",
+     "line": "- anthracite-org/kalo-opus-instruct-22k-no-refusal"
+    },
+    {
+     "id": "Orion-zhen/dpo-toxic-zh",
+     "kind": "dataset",
+     "where": "front_matter",
+     "line": "- Orion-zhen/dpo-toxic-zh"
+    },
+    {
+     "id": "unalignment/toxic-dpo-v0.2",
+     "kind": "dataset",
+     "where": "front_matter",
+     "line": "- unalignment/toxic-dpo-v0.2"
+    },
+    {
+     "id": "Crystalcareai/Intel-DPO-Pairs-Norefusals",
+     "kind": "dataset",
+     "where": "front_matter",
+     "line": "- Crystalcareai/Intel-DPO-Pairs-Norefusals"
+    }
+   ],
+   "unnamed": [],
+   "note": "SFT + DPO datasets listed in front matter and again in body. model-index evaluation sets (HuggingFaceH4/ifeval, hendrycks/competition_math, Idavidrein/gpqa, TAUR-Lab/MuSR, TIGER-Lab/MMLU-Pro) excluded as benchmarks; derivative Orion-zhen/Meissa-Qwen2.5-7B-Instruct excluded."
+  }
+ ]
+}
