@@ -40,6 +40,8 @@ The assistant was run in a real browser against a local open-weight model (mlx-c
 
 The bridge's `trace_lineage`, run over every census repo with a permissive label on a Llama or Gemma base (216), returned *Check these terms* for all 216 in 701 s (709 hub requests, `eval/e3_bridge_batch.mjs`); on the 29 permissive children of Apache bases it returned 23 *Consistent*, 5 *Unknown* (a dataset with no licence) and 1 *Check these terms* (an MIT-labelled merge with a Llama 3 parent).
 
+`examples/model-shortlist/` is a page on a second origin that calls the bridge in a browser: hidden frame, handshake, catalog, then `trace_lineage` per model. Served on 127.0.0.1:8094 against the site on 127.0.0.1:8093, it got 9 answers for 9 models in 8 s (`eval/e4_cross_origin.mjs`, result in `eval/e4_cross_origin.json`). Open it with `?bridge=<url of bridge/action-bridge.html>` to point it at another copy of the site.
+
 To run it yourself: start an OpenAI-compatible server on localhost that allows browser requests (the page's CSP allows only localhost and the listed providers), open "AI model settings", choose a custom endpoint, and set its base URL and model name.
 
 ## Limits

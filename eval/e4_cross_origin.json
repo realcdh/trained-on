@@ -1,0 +1,148 @@
+{
+  "bridge": "http://127.0.0.1:8093/bridge/action-bridge.html",
+  "page_origin": "http://127.0.0.1:8094",
+  "started": "2026-12-11T17:19:21.015Z",
+  "catalog": [
+    "trace_lineage"
+  ],
+  "results": [
+    {
+      "id": "Vikhrmodels/Vikhr-Llama3.1-8B-Instruct-R-21-09-24",
+      "ok": true,
+      "verdict": "Check these terms",
+      "label": "apache-2.0",
+      "ancestors": 4,
+      "points": [
+        "Vikhrmodels/Vikhr-Llama3.1-8B-Instruct-R-21-09-24 says apache-2.0; meta-llama/Llama-3.1-8B-Instruct and meta-llama/Llama-3.1-8B are under Llama 3.1 Community License",
+        "Needs a separate licence above 700 million monthly active users",
+        "Attribution",
+        "Use restrictions travel with the model",
+        "Attribution"
+      ],
+      "ms": 1174
+    },
+    {
+      "id": "hfl/llama-3-chinese-8b-instruct-v3",
+      "ok": true,
+      "verdict": "Check these terms",
+      "label": "apache-2.0",
+      "ancestors": 5,
+      "points": [
+        "hfl/llama-3-chinese-8b-instruct-v3 says apache-2.0; meta-llama/Meta-Llama-3-8B-Instruct and meta-llama/Meta-Llama-3-8B are under Meta Llama 3 Community License",
+        "hfl/llama-3-chinese-8b says apache-2.0; meta-llama/Meta-Llama-3-8B is under Meta Llama 3 Community License",
+        "hfl/llama-3-chinese-8b-instruct says apache-2.0; meta-llama/Meta-Llama-3-8B is under Meta Llama 3 Community License",
+        "Needs a separate licence above 700 million monthly active users",
+        "Attribution",
+        "Use restrictions travel with the model",
+        "Limit on training other models from its outputs",
+        "Attribution"
+      ],
+      "ms": 1205
+    },
+    {
+      "id": "Kukedlc/NeuralLLaMa-3-8b-ORPO-v0.3",
+      "ok": true,
+      "verdict": "Check these terms",
+      "label": "apache-2.0",
+      "ancestors": 3,
+      "points": [
+        "Kukedlc/NeuralLLaMa-3-8b-ORPO-v0.3 says apache-2.0; meta-llama/Llama-3.1-8B-Instruct and meta-llama/Llama-3.1-8B are under Llama 3.1 Community License",
+        "Needs a separate licence above 700 million monthly active users",
+        "Attribution",
+        "Use restrictions travel with the model",
+        "Attribution"
+      ],
+      "ms": 1087
+    },
+    {
+      "id": "microsoft/UserLM-2.0",
+      "ok": true,
+      "verdict": "Check these terms",
+      "label": "mit",
+      "ancestors": 3,
+      "points": [
+        "microsoft/UserLM-2.0 says mit; meta-llama/Llama-3.1-8B-Instruct and meta-llama/Llama-3.1-8B are under Llama 3.1 Community License",
+        "Needs a separate licence above 700 million monthly active users",
+        "Attribution",
+        "Use restrictions travel with the model",
+        "Terms not in our table",
+        "Attribution"
+      ],
+      "ms": 990
+    },
+    {
+      "id": "QuantFactory/HuatuoGPT-o1-8B-GGUF",
+      "ok": true,
+      "verdict": "Check these terms",
+      "label": "apache-2.0",
+      "ancestors": 4,
+      "points": [
+        "QuantFactory/HuatuoGPT-o1-8B-GGUF says apache-2.0; meta-llama/Llama-3.1-8B-Instruct and meta-llama/Llama-3.1-8B are under Llama 3.1 Community License",
+        "Needs a separate licence above 700 million monthly active users",
+        "Attribution",
+        "Use restrictions travel with the model",
+        "Attribution"
+      ],
+      "ms": 920
+    },
+    {
+      "id": "varox34/Llama-3-Mistral-v0.2-Instruct-slerp",
+      "ok": true,
+      "verdict": "Check these terms",
+      "label": "mit",
+      "ancestors": 2,
+      "points": [
+        "varox34/Llama-3-Mistral-v0.2-Instruct-slerp says mit; meta-llama/Meta-Llama-3-8B-Instruct is under Meta Llama 3 Community License",
+        "Needs a separate licence above 700 million monthly active users",
+        "Attribution",
+        "Use restrictions travel with the model",
+        "Limit on training other models from its outputs",
+        "Attribution",
+        "Attribution"
+      ],
+      "ms": 424
+    },
+    {
+      "id": "microsoft/Sentiment-Analysis-7B",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "mit",
+      "ancestors": 1,
+      "points": [
+        "Attribution",
+        "Attribution"
+      ],
+      "ms": 443
+    },
+    {
+      "id": "OpenNoorIlm/Noor-ul-ilm-7B-Qwen-15-3-2026-GGUF",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "mit",
+      "ancestors": 3,
+      "points": [
+        "Attribution",
+        "Attribution"
+      ],
+      "ms": 638
+    },
+    {
+      "id": "Mungert/agentflow-planner-7b-GGUF",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "mit",
+      "ancestors": 2,
+      "points": [
+        "Attribution",
+        "Attribution"
+      ],
+      "ms": 628
+    }
+  ],
+  "finished": "2026-12-11T17:19:28.561Z",
+  "done": true,
+  "seconds": 8,
+  "console_errors": [
+    "Failed to load resource: the server responded with a status of 404 (File not found)"
+  ]
+}

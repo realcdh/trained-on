@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Model shortlist · calls Trained On</title>
+<style>
+  body { font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; margin: 0; background: #f6f7f9; color: #1d2433; }
+  main { max-width: 1080px; margin: 32px auto; padding: 0 24px; }
+  h1 { font-size: 24px; margin: 0 0 4px; }
+  p.lead { margin: 0 0 18px; color: #4a5468; }
+  table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid #dde1e8; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #e8ebf0; vertical-align: top; }
+  th { font-size: 13px; color: #4a5468; font-weight: 600; background: #fafbfc; }
+  td.id { font-family: ui-monospace, Menlo, monospace; font-size: 13px; }
+  .tag { display: inline-block; font: 12px ui-monospace, Menlo, monospace; padding: 1px 6px; border-radius: 4px; background: #eef1f5; }
+  .v { font-weight: 600; white-space: nowrap; }
+  .v.ok { color: #1b6e3a; } .v.check { color: #9a5b00; } .v.unknown { color: #5a6275; } .v.err { color: #a12a2a; }
+  ul { margin: 0; padding-left: 16px; font-size: 13px; }
+  #status { margin: 12px 0; font-size: 13px; color: #4a5468; }
+  footer { margin-top: 14px; font-size: 12px; color: #6a7386; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Model shortlist for a closed commercial product</h1>
+  <p class="lead">This page is a separate site. For each model it calls Trained On's shared <code>trace_lineage</code> action through the site's action bridge and shows the answer next to the model.</p>
+  <div id="status">Connecting to the bridge…</div>
+  <table>
+    <thead><tr><th>Model</th><th>Card licence</th><th>Trained On says</th><th>Ancestors (licence)</th><th>Points to check</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+  <footer>Answers come from <span id="bridge-origin"></span>. Hub tags only; licence labels on the hub are self-declared. Not legal advice.</footer>
+</main>
+<script type="module" src="./shortlist.js"></script>
+</body>
+</html>
