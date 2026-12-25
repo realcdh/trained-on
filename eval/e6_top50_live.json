@@ -1,0 +1,574 @@
+{
+  "bridge": "https://realcdh.github.io/trained-on/bridge/action-bridge.html",
+  "page_origin": "http://127.0.0.1:8095",
+  "started": "2026-12-25T13:09:24.024Z",
+  "catalog": [
+    "trace_lineage"
+  ],
+  "results": [
+    {
+      "id": "openai-community/gpt2",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "mit",
+      "ancestors": 0,
+      "points": [
+        "Attribution"
+      ],
+      "ms": 248
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V3.2",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "mit",
+      "ancestors": 1,
+      "points": [
+        "Attribution"
+      ],
+      "ms": 412
+    },
+    {
+      "id": "Qwen/Qwen3-14B",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "apache-2.0",
+      "ancestors": 1,
+      "points": [
+        "Attribution"
+      ],
+      "ms": 424
+    },
+    {
+      "id": "Qwen/Qwen3-0.6B",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "apache-2.0",
+      "ancestors": 1,
+      "points": [
+        "Attribution"
+      ],
+      "ms": 413
+    },
+    {
+      "id": "Qwen/Qwen3-4B-Instruct-2507",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "apache-2.0",
+      "ancestors": 0,
+      "points": [
+        "Attribution"
+      ],
+      "ms": 232
+    },
+    {
+      "id": "0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "apache-2.0",
+      "ancestors": 1,
+      "points": [
+        "Attribution"
+      ],
+      "ms": 435
+    },
+    {
+      "id": "ornith-ai/Ornith-1.5-9B-GGUF",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "mit",
+      "ancestors": 0,
+      "points": [
+        "Attribution"
+      ],
+      "ms": 212
+    },
+    {
+      "id": "facebook/opt-125m",
+      "ok": true,
+      "verdict": "Check these terms",
+      "label": "other",
+      "ancestors": 0,
+      "points": [
+        "Terms not in our table"
+      ],
+      "ms": 206
+    },
+    {
+      "id": "turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF",
+      "ok": true,
+      "verdict": "Check these terms",
+      "label": "other",
+      "ancestors": 5,
+      "points": [
+        "Terms not in our table",
+        "Attribution"
+      ],
+      "ms": 848
+    },
+    {
+      "id": "openai/gpt-oss-20b",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "apache-2.0",
+      "ancestors": 0,
+      "points": [
+        "Attribution"
+      ],
+      "ms": 227
+    },
+    {
+      "id": "dphn/dolphin-2.9.1-yi-1.5-34b",
+      "ok": true,
+      "verdict": "Unknown — licence missing",
+      "label": "apache-2.0",
+      "ancestors": 9,
+      "points": [
+        "Attribution"
+      ],
+      "ms": 960
+    },
+    {
+      "id": "Qwen/Qwen2.5-7B-Instruct",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "apache-2.0",
+      "ancestors": 1,
+      "points": [
+        "Attribution"
+      ],
+      "ms": 430
+    },
+    {
+      "id": "Qwen/Qwen3-8B",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "apache-2.0",
+      "ancestors": 1,
+      "points": [
+        "Attribution"
+      ],
+      "ms": 427
+    },
+    {
+      "id": "ornith-ai/Ornith-1.5-35B-A3B-GGUF",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "mit",
+      "ancestors": 0,
+      "points": [
+        "Attribution"
+      ],
+      "ms": 205
+    },
+    {
+      "id": "Qwen/Qwen3-32B",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "apache-2.0",
+      "ancestors": 0,
+      "points": [
+        "Attribution"
+      ],
+      "ms": 209
+    },
+    {
+      "id": "Qwen/Qwen2.5-0.5B-Instruct",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "apache-2.0",
+      "ancestors": 1,
+      "points": [
+        "Attribution"
+      ],
+      "ms": 423
+    },
+    {
+      "id": "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "apache-2.0",
+      "ancestors": 1,
+      "points": [
+        "Attribution"
+      ],
+      "ms": 434
+    },
+    {
+      "id": "meta-llama/Llama-3.1-8B-Instruct",
+      "ok": true,
+      "verdict": "Check these terms",
+      "label": "llama3.1",
+      "ancestors": 1,
+      "points": [
+        "Needs a separate licence above 700 million monthly active users",
+        "Naming rule for models made from it",
+        "Attribution",
+        "Use restrictions travel with the model"
+      ],
+      "ms": 641
+    },
+    {
+      "id": "Qwen/Qwen3-4B",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "apache-2.0",
+      "ancestors": 1,
+      "points": [
+        "Attribution"
+      ],
+      "ms": 417
+    },
+    {
+      "id": "Qwen/Qwen2.5-1.5B-Instruct",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "apache-2.0",
+      "ancestors": 1,
+      "points": [
+        "Attribution"
+      ],
+      "ms": 415
+    },
+    {
+      "id": "strata-engine/Qwen4-35B-A3B-Strata",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "apache-2.0",
+      "ancestors": 1,
+      "points": [
+        "Attribution"
+      ],
+      "ms": 416
+    },
+    {
+      "id": "nvidia/Qwen3.6-35B-A3B-NVFP4",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "apache-2.0",
+      "ancestors": 1,
+      "points": [
+        "Attribution"
+      ],
+      "ms": 442
+    },
+    {
+      "id": "peasantsmith/GLM-5.3-Flash-Maya-GGUF",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "mit",
+      "ancestors": 1,
+      "points": [
+        "Attribution"
+      ],
+      "ms": 428
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-R1",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "mit",
+      "ancestors": 0,
+      "points": [
+        "Attribution"
+      ],
+      "ms": 208
+    },
+    {
+      "id": "JonathanColetti/Qwen3.8-27B-Uncensored-GGUF",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "apache-2.0",
+      "ancestors": 1,
+      "points": [
+        "Attribution"
+      ],
+      "ms": 414
+    },
+    {
+      "id": "ornith-ai/Ornith-1.0-9B-GGUF",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "mit",
+      "ancestors": 0,
+      "points": [
+        "Attribution"
+      ],
+      "ms": 233
+    },
+    {
+      "id": "ukisai/Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF",
+      "ok": true,
+      "verdict": "Check these terms",
+      "label": "other",
+      "ancestors": 2,
+      "points": [
+        "Terms not in our table",
+        "Attribution"
+      ],
+      "ms": 631
+    },
+    {
+      "id": "Qwen/Qwen2.5-3B-Instruct",
+      "ok": true,
+      "verdict": "Check these terms",
+      "label": "qwen-research",
+      "ancestors": 1,
+      "points": [
+        "Terms not in our table"
+      ],
+      "ms": 422
+    },
+    {
+      "id": "AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF",
+      "ok": true,
+      "verdict": "Check these terms",
+      "label": "other",
+      "ancestors": 2,
+      "points": [
+        "Terms not in our table"
+      ],
+      "ms": 656
+    },
+    {
+      "id": "joshuaswarren/SelfForge-35B",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "apache-2.0",
+      "ancestors": 1,
+      "points": [
+        "Attribution"
+      ],
+      "ms": 431
+    },
+    {
+      "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "apache-2.0",
+      "ancestors": 1,
+      "points": [
+        "Attribution"
+      ],
+      "ms": 427
+    },
+    {
+      "id": "OsaurusAI/Diplodocus-preview-GGUF",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "apache-2.0",
+      "ancestors": 5,
+      "points": [
+        "Attribution"
+      ],
+      "ms": 675
+    },
+    {
+      "id": "Qwen/Qwen3-1.7B",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "apache-2.0",
+      "ancestors": 1,
+      "points": [
+        "Attribution"
+      ],
+      "ms": 416
+    },
+    {
+      "id": "Qwen/Qwen3-14B-AWQ",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "apache-2.0",
+      "ancestors": 2,
+      "points": [
+        "Attribution"
+      ],
+      "ms": 641
+    },
+    {
+      "id": "trl-internal-testing/tiny-Qwen3ForCausalLM",
+      "ok": true,
+      "verdict": "Unknown — licence missing",
+      "label": null,
+      "ancestors": 0,
+      "points": [],
+      "ms": 204
+    },
+    {
+      "id": "Qwen/Qwen3-4B-GGUF",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "apache-2.0",
+      "ancestors": 2,
+      "points": [
+        "Attribution"
+      ],
+      "ms": 644
+    },
+    {
+      "id": "Qwen/Qwen3-4B-Instruct-2507-FP8",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "apache-2.0",
+      "ancestors": 1,
+      "points": [
+        "Attribution"
+      ],
+      "ms": 423
+    },
+    {
+      "id": "Qwen/Qwen3-14B-FP8",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "apache-2.0",
+      "ancestors": 2,
+      "points": [
+        "Attribution"
+      ],
+      "ms": 739
+    },
+    {
+      "id": "unsloth/Qwen3-Coder-30B-A3B-Instruct-GGUF",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "apache-2.0",
+      "ancestors": 1,
+      "points": [
+        "Attribution"
+      ],
+      "ms": 424
+    },
+    {
+      "id": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "apache-2.0",
+      "ancestors": 0,
+      "points": [
+        "Attribution"
+      ],
+      "ms": 204
+    },
+    {
+      "id": "openai/gpt-oss-120b",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "apache-2.0",
+      "ancestors": 0,
+      "points": [
+        "Attribution"
+      ],
+      "ms": 212
+    },
+    {
+      "id": "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "apache-2.0",
+      "ancestors": 1,
+      "points": [
+        "Attribution"
+      ],
+      "ms": 425
+    },
+    {
+      "id": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "apache-2.0",
+      "ancestors": 2,
+      "points": [
+        "Attribution"
+      ],
+      "ms": 712
+    },
+    {
+      "id": "meta-llama/Llama-3.2-1B-Instruct",
+      "ok": true,
+      "verdict": "Check these terms",
+      "label": "llama3.2",
+      "ancestors": 0,
+      "points": [
+        "Needs a separate licence above 700 million monthly active users",
+        "Naming rule for models made from it",
+        "Attribution",
+        "Use restrictions travel with the model"
+      ],
+      "ms": 229
+    },
+    {
+      "id": "ornith-ai/Ornith-1.0-35B",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "mit",
+      "ancestors": 0,
+      "points": [
+        "Attribution"
+      ],
+      "ms": 219
+    },
+    {
+      "id": "unsloth/Ornith-1.5-122B-GGUF",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "mit",
+      "ancestors": 1,
+      "points": [
+        "Attribution"
+      ],
+      "ms": 408
+    },
+    {
+      "id": "ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "mit",
+      "ancestors": 1,
+      "points": [
+        "Attribution"
+      ],
+      "ms": 414
+    },
+    {
+      "id": "distilbert/distilgpt2",
+      "ok": true,
+      "verdict": "Check these terms",
+      "label": "apache-2.0",
+      "ancestors": 1,
+      "points": [
+        "Terms not in our table",
+        "Attribution"
+      ],
+      "ms": 608
+    },
+    {
+      "id": "openbmb/MiniCPM5-2B",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "apache-2.0",
+      "ancestors": 8,
+      "points": [
+        "Attribution"
+      ],
+      "ms": 772
+    },
+    {
+      "id": "ornith-ai/Ornith-1.5-397B-GGUF",
+      "ok": true,
+      "verdict": "Consistent",
+      "label": "mit",
+      "ancestors": 0,
+      "points": [
+        "Attribution"
+      ],
+      "ms": 209
+    }
+  ],
+  "finished": "2026-12-25T13:09:47.488Z",
+  "done": true,
+  "seconds": 23,
+  "console_errors": [
+    "Failed to load resource: the server responded with a status of 401 ()",
+    "Failed to load resource: the server responded with a status of 401 ()"
+  ]
+}
