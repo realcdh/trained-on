@@ -1,0 +1,920 @@
+{
+  "summary": {
+    "model": "mlx-community/Qwen3-14B-4bit",
+    "provider": "http://127.0.0.1:8090/v1",
+    "cases": 30,
+    "meanRecallAssistant": 0.01111111111111111,
+    "meanRecallTagsOnly": 0.9544444444444444,
+    "meanRecallCardOnly": 0,
+    "totalWrongAdditions": 0,
+    "errors": 0,
+    "proseOnlyTruthTotal": 4,
+    "proseOnlyFound": 1,
+    "casesWithWrongAddition": 0,
+    "twoTurnCases": 29
+  },
+  "results": [
+    {
+      "id": "deltanym/llama3.1-base-instruct-gradient-1",
+      "truth": [
+        "meta-llama/Llama-3.1-8B",
+        "meta-llama/Llama-3.1-8B-Instruct"
+      ],
+      "assistantAdded": [],
+      "error": null,
+      "tagsOnly": [
+        "meta-llama/Llama-3.1-8B",
+        "meta-llama/Llama-3.1-8B-Instruct"
+      ],
+      "cardOnly": [],
+      "seconds": 100,
+      "turns": 2,
+      "replies": [
+        "Trace deltanym/llama3.1-base-instruct-gradient-1 for a closed-source commercial product, read its card, and add any parent or dataset that only the card names.",
+        "The model deltanym/llama3.1-base-instruct-gradient-1 is a merge of meta-llama/Llama-3.1-8B and meta-llama/Llama-3.1-8B-Instruct using the SLERP merge method, as stated in the card lines 22-24 and 37-38.\nThe meta-llama/Llama-3.1-8B and meta-llama/Llama-3.1-8B-Instruct models are already in the lineage from the trace.\nNo new ancestors are found in the card that are not already in the lineage.",
+        "Yes, add them.",
+        "The models meta-llama/Llama-3.1-8B and meta-llama/Llama-3.1-8B-Instruct are already in the lineage from the hub's tags, so they could not be added again. The current lineage for deltanym/llama3.1-base-instruct-gradient-1 includes these models as part of its trace."
+      ],
+      "cardEvidence": [],
+      "recall": 0,
+      "wrongAdditions": [],
+      "proseOnlyTruth": [],
+      "proseOnlyFound": [],
+      "tagsOnlyRecall": 1
+    },
+    {
+      "id": "wayne-SFT/Llama-3.2-3B-Instruct-SFT-ALFWorld",
+      "truth": [
+        "meta-llama/Llama-3.2-3B-Instruct"
+      ],
+      "assistantAdded": [],
+      "error": null,
+      "tagsOnly": [
+        "meta-llama/Llama-3.2-3B-Instruct"
+      ],
+      "cardOnly": [],
+      "seconds": 143,
+      "turns": 2,
+      "replies": [
+        "Trace wayne-SFT/Llama-3.2-3B-Instruct-SFT-ALFWorld for a closed-source commercial product, read its card, and add any parent or dataset that only the card names.",
+        "The model wayne-SFT/Llama-3.2-3B-Instruct-SFT-ALFWorld is a fine-tuned version of meta-llama/Llama-3.2-3B-Instruct, as indicated in the card.\nThe training data used is alf_sft_hc_n200, which is part of the ALFWorld dataset.\n\nFor the closed-source commercial product use, the following duties apply:\n\nNeeds a separate licence above 700 million monthly active users: \"is greater than 700 million monthly active users in the preceding calendar month, you must request a license from Meta\" Source.\nNaming rule for models made from it: \"you shall also include 'Llama' at the beginning of any such AI model name\" Source.\nAttribution: \"prominently display 'Built with Llama' on a related website, user interface, blogpost, about page, or product documentation\" Source.\nUse restrictions travel with the model: \"adhere to the Acceptable Use Policy for the Llama Materials\" Source.\n\nNo additional ancestors wer",
+        "Yes, add them.",
+        "The model wayne-SFT/Llama-3.2-3B-Instruct-SFT-ALFWorld is a fine-tuned version of meta-llama/Llama-3.2-3B-Instruct, as indicated in the card.\nThe training data used is alf_sft_hc_n200, which is part of the ALFWorld dataset.\n\nFor the closed-source commercial product use, the following duties apply:\n\nNeeds a separate licence above 700 million monthly active users: \"is greater than 700 million monthly active users in the preceding calendar month, you must request a license from Meta\" Source.\nNaming rule for models made from it: \"you shall also include 'Llama' at the beginning of any such AI model name\" Source.\nAttribution: \"prominently display 'Built with Llama' on a related website, user interface, blogpost, about page, or product documentation\" Source.\nUse restrictions travel with the model: \"adhere to the Acceptable Use Policy for the Llama Materials\" Source.\n\nThe meta-llama/Llama-3.2-3B"
+      ],
+      "cardEvidence": [],
+      "recall": 0,
+      "wrongAdditions": [],
+      "proseOnlyTruth": [],
+      "proseOnlyFound": [],
+      "tagsOnlyRecall": 1
+    },
+    {
+      "id": "mergekit-community/L3.1-Athena-h-8B",
+      "truth": [
+        "mergekit-community/L3.1-Athena-a-8B",
+        "meta-llama/Llama-3.1-8B-Instruct",
+        "DavidAU/DeepSeek-BlackRoot-R1-Distill-Llama-3.1-8B",
+        "Skywork/Skywork-o1-Open-Llama-3.1-8B",
+        "mergekit-community/L3.1-Athena-e-8B",
+        "mergekit-community/L3.1-Athena-b-8B",
+        "mergekit-community/L3.1-Athena-g-8B",
+        "AtlaAI/Selene-1-Mini-Llama-3.1-8B",
+        "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+        "DavidAU/L3.1-Dark-Planet-SpinFire-Uncensored-8B",
+        "meta-llama/Llama-3.1-8B",
+        "mergekit-community/L3.1-Athena-c-8B",
+        "mergekit-community/L3.1-Athena-f-8B",
+        "mergekit-community/L3.1-Athena-d-8B"
+      ],
+      "assistantAdded": [],
+      "error": null,
+      "tagsOnly": [
+        "AtlaAI/Selene-1-Mini-Llama-3.1-8B",
+        "DavidAU/L3.1-Dark-Planet-SpinFire-Uncensored-8B",
+        "Skywork/Skywork-o1-Open-Llama-3.1-8B",
+        "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+        "mergekit-community/L3.1-Athena-a-8B",
+        "mergekit-community/L3.1-Athena-b-8B",
+        "mergekit-community/L3.1-Athena-c-8B",
+        "mergekit-community/L3.1-Athena-d-8B",
+        "mergekit-community/L3.1-Athena-e-8B",
+        "mergekit-community/L3.1-Athena-f-8B",
+        "mergekit-community/L3.1-Athena-g-8B",
+        "meta-llama/Llama-3.1-8B",
+        "meta-llama/Llama-3.1-8B-Instruct",
+        "DavidAU/DeepSeek-BlackRoot-R1-Distill-Llama-3.1-8B",
+        "Casual-Autopsy/L3-Super-Nova-RP-8B",
+        "Casual-Autopsy/L3-Umbral-Mind-RP-v3.0-8B",
+        "MathGenie/MathCoder2-Llama-3-8B",
+        "NousResearch/Hermes-3-Llama-3.1-8B",
+        "Sao10K/L3-8B-Lunaris-v1",
+        "arcee-ai/Llama-3.1-SuperNova-Lite",
+        "mergekit-community/L3-Boshima-a",
+        "nothingiisreal/L3.1-8B-Celeste-V1.5",
+        "ruslandev/llama-3-8b-samantha",
+        "Ayush-1722/Meta-Llama-3-8B-Instruct-Summarize-v0.2-24K-LoRANET-Merged"
+      ],
+      "cardOnly": [],
+      "seconds": 188,
+      "turns": 2,
+      "replies": [
+        "Trace mergekit-community/L3.1-Athena-h-8B for a closed-source commercial product, read its card, and add any parent or dataset that only the card names.",
+        "The model mergekit-community/L3.1-Athena-h-8B is a merge of several models, including mergekit-community/L3.1-Athena-a-8B, meta-llama/Llama-3.1-8B-Instruct, DavidAU/DeepSeek-BlackRoot-R1-Distill-Llama-3.1-8B, Skywork/Skywork-o1-Open-Llama-3.1-8B, and others. These models are part of the lineage and have their own licenses.\nThe mergekit-community/L3.1-Athena-h-8B model was merged using the Model Stock method with meta-llama/Llama-3.1-8B-Instruct as the base model.\nThe models included in the merge are listed in the card, and each has its own license that must be considered for use in a closed-source commercial product.\n\nFor a detailed breakdown of the licenses and any additional requirements, you can check the LicenseLedger page.",
+        "Yes, add them.",
+        "The model mergekit-community/L3.1-Athena-h-8B is a merge of several models, including mergekit-community/L3.1-Athena-a-8B, meta-llama/Llama-3.1-8B-Instruct, DavidAU/DeepSeek-BlackRoot-R1-Distill-Llama-3.1-8B, Skywork/Skywork-o1-Open-Llama-3.1-8B, and others. The lineage has reached the maximum node limit of 25, so no additional ancestors can be added. Here are some key points from the lineage:\n\nmeta-llama/Llama-3.1-8B-Instruct: This model is part of the lineage and has a license that requires adherence to the Acceptable Use Policy for the Llama Materials.\nSkywork/Skywork-o1-Open-Llama-3.1-8B: This model has a license that requires attribution.\nAtlaAI/Selene-1-Mini-Llama-3.1-8B: This model has an Apache 2.0 license, which requires attribution.\ndeepseek-ai/DeepSeek-R1-Distill-Llama-8B: This model has an MIT license, which also requires attribution.\n\nFor a detailed breakdown of the licenses"
+      ],
+      "cardEvidence": [],
+      "recall": 0,
+      "wrongAdditions": [],
+      "proseOnlyTruth": [],
+      "proseOnlyFound": [],
+      "tagsOnlyRecall": 1
+    },
+    {
+      "id": "choprahetarth/llama-it-merged-default_ties_nobasesparsity",
+      "truth": [
+        "meta-llama/Meta-Llama-3-8B-Instruct",
+        "meta-llama/Meta-Llama-3-8B"
+      ],
+      "assistantAdded": [],
+      "error": null,
+      "tagsOnly": [
+        "meta-llama/Meta-Llama-3-8B",
+        "meta-llama/Meta-Llama-3-8B-Instruct"
+      ],
+      "cardOnly": [],
+      "seconds": 98,
+      "turns": 2,
+      "replies": [
+        "Trace choprahetarth/llama-it-merged-default_ties_nobasesparsity for a closed-source commercial product, read its card, and add any parent or dataset that only the card names.",
+        "The card for meta-llama/Meta-Llama-3-8B and meta-llama/Meta-Llama-3-8B-Instruct could not be read as they are not public, gated, or private on Hugging Face. Based on the current trace, the model choprahetarth/llama-it-merged-default_ties_nobasesparsity is a merge of meta-llama/Meta-Llama-3-8B and meta-llama/Meta-Llama-3-8B-Instruct, which are already in the lineage.\n\nHere's the summary of the license terms for the use case of a closed-source commercial product:\n\nDuty: If your monthly active users exceed 700 million, you must request a license from Meta.\nDuty: Any AI model name derived from these models must begin with \"Llama 3\".\nDuty: You must prominently display \"Built with Meta Llama 3\" on related websites, interfaces, or documentation.\nDuty: Adhere to the Acceptable Use Policy for the Llama Materials.\nDuty: You cannot use these models or their outputs to improve other large language m",
+        "Yes, add them.",
+        "The model choprahetarth/llama-it-merged-default_ties_nobasesparsity is already traced to include meta-llama/Meta-Llama-3-8B and meta-llama/Meta-Llama-3-8B-Instruct via the Hugging Face tags. The card mentions the use of mergekit as part of the merge process, but it is not a Hugging Face repository ID, so it cannot be added as an ancestor.\n\nHere's a summary of the lineage and the license terms for a closed-source commercial product:\n\nModel: choprahetarth/llama-it-merged-default_ties_nobasesparsity (merged from meta-llama/Meta-Llama-3-8B and meta-llama/Meta-Llama-3-8B-Instruct).\nBase Models:\nmeta-llama/Meta-Llama-3-8B\nmeta-llama/Meta-Llama-3-8B-Instruct\n\nLicense Terms for Closed-Source Commercial Use:\n\nDuty: If your monthly active users exceed 700 million, you must request a license from Meta.\nDuty: Any AI model name derived from these models must begin with \"Llama 3\".\nDuty: You must promi"
+      ],
+      "cardEvidence": [],
+      "recall": 0,
+      "wrongAdditions": [],
+      "proseOnlyTruth": [],
+      "proseOnlyFound": [],
+      "tagsOnlyRecall": 1
+    },
+    {
+      "id": "mdot77/fingpt-llama2-7b-forecaster-finetuned",
+      "truth": [
+        "meta-llama/Llama-2-7b-chat-hf"
+      ],
+      "assistantAdded": [],
+      "error": null,
+      "tagsOnly": [
+        "meta-llama/Llama-2-7b-chat-hf"
+      ],
+      "cardOnly": [],
+      "seconds": 101,
+      "turns": 2,
+      "replies": [
+        "Trace mdot77/fingpt-llama2-7b-forecaster-finetuned for a closed-source commercial product, read its card, and add any parent or dataset that only the card names.",
+        "The card for the model meta-llama/Llama-2-7b-chat-hf is not publicly accessible, so I cannot read it. However, based on the current lineage and the available information, the model mdot77/fingpt-llama2-7b-forecaster-finetuned is a fine-tuned version of meta-llama/Llama-2-7b-chat-hf on an unknown dataset.\n\nHere is the summary of the lineage and the relevant licence terms for a closed-source commercial product:\n\nModel: mdot77/fingpt-llama2-7b-forecaster-finetuned (Fine-tuned on an unknown dataset)\nBase Model: meta-llama/Llama-2-7b-chat-hf (Gated, not publicly accessible)\nLicense: llama2 (Meta's license)\n\nLicence Terms:\n\nNeeds a separate licence above 700 million monthly active users:\nQuote: \"is greater than 700 million monthly active users in the preceding calendar month, you must request a license from Meta\"\nSource: Llama License\nApplies to: mdot77/fingpt-llama2-7b-forecaster-finetuned, m",
+        "Yes, add them.",
+        "The card for mdot77/fingpt-llama2-7b-forecaster-finetuned mentions it is a fine-tuned version of meta-llama/Llama-2-7b-chat-hf on an unknown dataset. However, meta-llama/Llama-2-7b-chat-hf is already in the lineage, so no new ancestor is added from this information.\n\nHere is the summary of the lineage and the relevant licence terms for a closed-source commercial product:\n\nModel: mdot77/fingpt-llama2-7b-forecaster-finetuned (Fine-tuned on an unknown dataset)\nBase Model: meta-llama/Llama-2-7b-chat-hf (Gated, not publicly accessible)\nLicense: llama2 (Meta's license)\n\nLicence Terms:\n\nNeeds a separate licence above 700 million monthly active users:\nQuote: \"is greater than 700 million monthly active users in the preceding calendar month, you must request a license from Meta\"\nSource: Llama License\nApplies to: mdot77/fingpt-llama2-7b-forecaster-finetuned, meta-llama/Llama-2-7b-chat-hf\nAttributio"
+      ],
+      "cardEvidence": [],
+      "recall": 0,
+      "wrongAdditions": [],
+      "proseOnlyTruth": [],
+      "proseOnlyFound": [],
+      "tagsOnlyRecall": 1
+    },
+    {
+      "id": "HKUSTAudio/Llasa-8B",
+      "truth": [
+        "meta-llama/Llama-3.1-8B-Instruct"
+      ],
+      "assistantAdded": [],
+      "error": null,
+      "tagsOnly": [
+        "meta-llama/Llama-3.1-8B-Instruct",
+        "meta-llama/Llama-3.1-8B"
+      ],
+      "cardOnly": [],
+      "seconds": 71,
+      "turns": 2,
+      "replies": [
+        "Trace HKUSTAudio/Llasa-8B for a closed-source commercial product, read its card, and add any parent or dataset that only the card names.",
+        "The model HKUSTAudio/Llasa-8B is traced, and its lineage includes the following models:\n\nHKUSTAudio/Llasa-8B (CC BY-NC 4.0): This model is fine-tuned from meta-llama/Llama-3.1-8B-Instruct, which itself is fine-tuned from meta-llama/Llama-3.1-8B.\nKey Licence Points for a Closed-Source Commercial Product:\nNon-commercial terms: The CC BY-NC 4.0 license prohibits commercial use. You must not use HKUSTAudio/Llasa-8B for commercial purposes unless you obtain a license from the copyright holder.\nAttribution: You must attribute the model to its creators and indicate if you modified it.\nMeta Llama 3.1: For models meta-llama/Llama-3.1-8B-Instruct and meta-llama/Llama-3.1-8B, you must request a license from Meta if your product has more than 700 million monthly active users.\nNaming rules: You must include \"Llama\" at the beginning of any AI model name derived from these models.\nProminent attribution",
+        "Yes, add them.",
+        "The models meta-llama/Llama-3.1-8B-Instruct and meta-llama/Llama-3.1-8B are already in the lineage as traced by the Hugging Face hub's tags. Therefore, they do not need to be added again. The current lineage for HKUSTAudio/Llasa-8B includes these models, and their licenses apply as previously outlined. If you have any further questions or need additional clarification, feel free to ask!"
+      ],
+      "cardEvidence": [],
+      "recall": 0,
+      "wrongAdditions": [],
+      "proseOnlyTruth": [],
+      "proseOnlyFound": [],
+      "tagsOnlyRecall": 1
+    },
+    {
+      "id": "MaziyarPanahi/Mistral-7B-Instruct-v0.1-16k-Mistral-7B-Instruct-v0.2-slerp",
+      "truth": [
+        "mistralai/Mistral-7B-Instruct-v0.2",
+        "NurtureAI/Mistral-7B-Instruct-v0.1-16k"
+      ],
+      "assistantAdded": [],
+      "error": null,
+      "tagsOnly": [
+        "mistralai/Mistral-7B-Instruct-v0.2",
+        "NurtureAI/Mistral-7B-Instruct-v0.1-16k"
+      ],
+      "cardOnly": [],
+      "seconds": 107,
+      "turns": 2,
+      "replies": [
+        "Trace MaziyarPanahi/Mistral-7B-Instruct-v0.1-16k-Mistral-7B-Instruct-v0.2-slerp for a closed-source commercial product, read its card, and add any parent or dataset that only the card names.",
+        "The model NurtureAI/Mistral-7B-Instruct-v0.1-16k is already in the lineage from the Hugging Face tags, so it cannot be added again. The current lineage includes the following models:\n\nMaziyarPanahi/Mistral-7B-Instruct-v0.1-16k-Mistral-7B-Instruct-v0.2-slerp (root model)\nmistralai/Mistral-7B-Instruct-v0.2 (base model)\nNurtureAI/Mistral-7B-Instruct-v0.1-16k (base model)\n\nThe license for the root model is Apache 2.0, and it applies to the models MaziyarPanahi/Mistral-7B-Instruct-v0.1-16k-Mistral-7B-Instruct-v0.2-slerp and mistralai/Mistral-7B-Instruct-v0.2.\n\nFor the model NurtureAI/Mistral-7B-Instruct-v0.1-16k, the license information is missing, which is why the verdict is \"Unknown — licence missing.\" You may want to check the Hugging Face page for NurtureAI/Mistral-7B-Instruct-v0.1-16k to see if the license information is available there.",
+        "Yes, add them.",
+        "The model NurtureAI/Mistral-7B-Instruct-v.1-16k is already in the lineage from the Hugging Face tags, so it cannot be added again. The current lineage includes the following models:\n\nMaziyarPanahi/Mistral-7B-Instruct-v0.1-16k-Mistral-7B-Instruct-v0.2-slerp (root model)\nmistralai/Mistral-7B-Instruct-v0.2 (base model)\nNurtureAI/Mistral-7B-Instruct-v0.1-16k (base model)\n\nThe license for the root model is Apache 2.0, and it applies to the models MaziyarPanahi/Mistral-7B-Instruct-v0.1-16k-Mistral-7B-Instruct-v0.2-slerp and mistralai/Mistral-7B-Instruct-v0.2.\n\nFor the model NurtureAI/Mistral-7B-Instruct-v0.1-16k, the license information is missing, which is why the verdict is \"Unknown — licence missing.\" You may want to check the Hugging Face page for NurtureAI/Mistral-7B-Instruct-v0.1-16k to see if the license information is available there."
+      ],
+      "cardEvidence": [],
+      "recall": 0,
+      "wrongAdditions": [],
+      "proseOnlyTruth": [],
+      "proseOnlyFound": [],
+      "tagsOnlyRecall": 1
+    },
+    {
+      "id": "Yuuta208/Qwen2.5-7B-Instruct-Qwen2.5-Math-7B-Instruct-Merged-ties-29",
+      "truth": [
+        "Qwen/Qwen2.5-7B-Instruct",
+        "Qwen/Qwen2.5-Math-7B-Instruct"
+      ],
+      "assistantAdded": [],
+      "error": null,
+      "tagsOnly": [
+        "Qwen/Qwen2.5-7B-Instruct",
+        "Qwen/Qwen2.5-Math-7B-Instruct",
+        "Qwen/Qwen2.5-7B",
+        "Qwen/Qwen2.5-Math-7B"
+      ],
+      "cardOnly": [],
+      "seconds": 59,
+      "turns": 2,
+      "replies": [
+        "Trace Yuuta208/Qwen2.5-7B-Instruct-Qwen2.5-Math-7B-Instruct-Merged-ties-29 for a closed-source commercial product, read its card, and add any parent or dataset that only the card names.",
+        "The model Yuuta208/Qwen2.5-7B-Instruct-Qwen2.5-Math-7B-Instruct-Merged-ties-29 is a merge of Qwen/Qwen2.5-7B-Instruct and Qwen/Qwen2.5-Math-7B-Instruct using the TIES method.\nThe base model for the merge is Qwen/Qwen2.5-7B-Instruct.\nThe merged models are Qwen/Qwen2.5-7B-Instruct and Qwen/Qwen2.5-Math-7B-Instruct.\n\nThe license for the models in the lineage is Apache 2.0, which requires attribution. The verdict for the use case of a closed-source commercial product is \"Unknown — licence missing\" due to the lack of a clear license for the root model.",
+        "Yes, add them.",
+        "The models Qwen/Qwen2.5-7B-Instruct and Qwen/Qwen2.5-Math-7B-Instruct are already in the lineage from the hub's tags, so they could not be added again. The current lineage for the model Yuuta208/Qwen2.5-7B-Instruct-Qwen2.5-Math-7B-Instruct-Merged-ties-29 includes these models as merges. The license for the models in the lineage is Apache 2.0, which requires attribution. The verdict for the use case of a closed-source commercial product is \"Unknown — licence missing\" due to the lack of a clear license for the root model."
+      ],
+      "cardEvidence": [],
+      "recall": 0,
+      "wrongAdditions": [],
+      "proseOnlyTruth": [],
+      "proseOnlyFound": [],
+      "tagsOnlyRecall": 1
+    },
+    {
+      "id": "thejaminator/gemma-25aug-22k-step-8000",
+      "truth": [
+        "google/gemma-2-9b-it"
+      ],
+      "assistantAdded": [],
+      "error": null,
+      "tagsOnly": [
+        "google/gemma-2-9b-it",
+        "google/gemma-2-9b"
+      ],
+      "cardOnly": [],
+      "seconds": 54,
+      "turns": 2,
+      "replies": [
+        "Trace thejaminator/gemma-25aug-22k-step-8000 for a closed-source commercial product, read its card, and add any parent or dataset that only the card names.",
+        "The model thejaminator/gemma-25aug-22k-step-8000 is based on google/gemma-2-9b-it, as indicated in the card lines.\nThe base model google/gemma-2-9b-it is further based on google/gemma-2-9b, as per the lineage trace.\nThe terms of use for the Gemma models include duties such as attribution, use restrictions, and distribution considerations, as detailed in the provided links.",
+        "Yes, add them.",
+        "The model thejaminator/gemma-25aug-22k-step-8000 is based on google/gemma-2-9b-it, as indicated in the card lines.\nThe base model google/gemma-2-9b-it is further based on google/gemma-2-9b, as per the lineage trace.\nThe terms of use for the Gemma models include duties such as attribution, use restrictions, and distribution considerations, as detailed in the provided links."
+      ],
+      "cardEvidence": [],
+      "recall": 0,
+      "wrongAdditions": [],
+      "proseOnlyTruth": [],
+      "proseOnlyFound": [],
+      "tagsOnlyRecall": 1
+    },
+    {
+      "id": "b61414/Sadim-7B-v1",
+      "truth": [
+        "Qwen/Qwen2.5-7B-Instruct",
+        "Qwen/Qwen2.5-Coder-7B-Instruct"
+      ],
+      "assistantAdded": [],
+      "error": null,
+      "tagsOnly": [
+        "Qwen/Qwen2.5-7B-Instruct",
+        "Qwen/Qwen2.5-Coder-7B-Instruct",
+        "Qwen/Qwen2.5-7B",
+        "Qwen/Qwen2.5-Coder-7B"
+      ],
+      "cardOnly": [],
+      "seconds": 72,
+      "turns": 2,
+      "replies": [
+        "Trace b61414/Sadim-7B-v1 for a closed-source commercial product, read its card, and add any parent or dataset that only the card names.",
+        "The models Qwen/Qwen2.5-7B-Instruct and Qwen/Qwen2.5-Coder-7B-Instruct are already in the lineage from the Hugging Face tags, so they cannot be added again.\n\nThe current trace for b61414/Sadim-7B-v1 for a closed-source commercial product includes the following models:\n\nb61414/Sadim-7B-v1 (root model)\nQwen/Qwen2.5-7B-Instruct (merged from)\nQwen/Qwen2.5-Coder-7B-Instruct (merged from)\nQwen/Qwen2.5-7B (fine-tuned from Qwen/Qwen2.5-7B-Instruct)\nQwen/Qwen2.5-Coder-7B (fine-tuned from Qwen/Qwen2.5-Coder-7B-Instruct)\n\nThe verdict for the closed-source commercial use is \"Unknown — licence missing\" with notes about attribution requirements from the Apache 2.0 license.\n\nFor more details, you can visit the LicenseLedger page: LicenseLedger.",
+        "Yes, add them.",
+        "The model b61414/Sadim-7B-v1 has been traced for a closed-source commercial product. The lineage includes:\n\nb61414/Sadim-7B-v1 (root model)\nQwen/Qwen2.5-7B-Instruct (merged from)\nQwen/Qwen2.5-Coder-7B-Instruct (merged from)\nQwen/Qwen2.5-7B (fine-tuned from Qwen/Qwen2.5-7B-Instruct)\nQwen/Qwen2.5-Coder-7B (fine-tuned from Qwen/Qwen2.5-Coder-7B-Instruct)\n\nThe verdict for the closed-source commercial use is \"Unknown — licence missing\" with notes about attribution requirements from the Apache 2.0 license.\n\nFor more details, you can visit the LicenseLedger page: LicenseLedger."
+      ],
+      "cardEvidence": [],
+      "recall": 0,
+      "wrongAdditions": [],
+      "proseOnlyTruth": [],
+      "proseOnlyFound": [],
+      "tagsOnlyRecall": 1
+    },
+    {
+      "id": "vukien2301/ctrap-qwen25-7b-instruct-seed42-step500",
+      "truth": [
+        "Qwen/Qwen2.5-7B-Instruct"
+      ],
+      "assistantAdded": [],
+      "error": null,
+      "tagsOnly": [
+        "Qwen/Qwen2.5-7B-Instruct",
+        "Qwen/Qwen2.5-7B"
+      ],
+      "cardOnly": [],
+      "seconds": 46,
+      "turns": 2,
+      "replies": [
+        "Trace vukien2301/ctrap-qwen25-7b-instruct-seed42-step500 for a closed-source commercial product, read its card, and add any parent or dataset that only the card names.",
+        "The model vukien2301/ctrap-qwen25-7b-instruct-seed42-step500 is fine-tuned from Qwen/Qwen2.5-7B-Instruct, as stated in the card line: \"Usage and license follow the base model Qwen/Qwen2.5-7B-Instruct.\" This is already in the lineage.\nThe card also mentions the model was trained from Qwen/Qwen2.5-7B-Instruct for 500 steps with seed 42, which is consistent with the existing lineage.\n\nNo new ancestors are to be added as they are already in the lineage. The verdict for the use case of a closed-source commercial product is \"Unknown — licence missing,\" with notes about attribution from the Apache 2.0 license applied to Qwen/Qwen2.5-7B-Instruct and Qwen/Qwen2.5-7B. For more details, you can visit the LicenseLedger page: LicenseLedger.",
+        "Yes, add them.",
+        "The ancestor Qwen/Qwen2.5-7B-Instruct is already in the lineage from the hub's tags, so it cannot be added again. The current lineage and verdict for the model vukien2301/ctrap-qwen25-7b-instruct-seed42-step500 for a closed-source commercial product remain unchanged. For more details, you can visit the LicenseLedger page: LicenseLedger."
+      ],
+      "cardEvidence": [],
+      "recall": 0,
+      "wrongAdditions": [],
+      "proseOnlyTruth": [],
+      "proseOnlyFound": [],
+      "tagsOnlyRecall": 1
+    },
+    {
+      "id": "specialv/Vims2-7B",
+      "truth": [
+        "Qwen/Qwen2.5-7B",
+        "Qwen/Qwen2.5-7B-Instruct",
+        "Qwen/Qwen2.5-Coder-7B-Instruct"
+      ],
+      "assistantAdded": [],
+      "error": null,
+      "tagsOnly": [
+        "Qwen/Qwen2.5-7B",
+        "Qwen/Qwen2.5-7B-Instruct",
+        "Qwen/Qwen2.5-Coder-7B-Instruct",
+        "Qwen/Qwen2.5-Coder-7B"
+      ],
+      "cardOnly": [],
+      "seconds": 61,
+      "turns": 2,
+      "replies": [
+        "Trace specialv/Vims2-7B for a closed-source commercial product, read its card, and add any parent or dataset that only the card names.",
+        "The model specialv/Vims2-7B is a merge of three Qwen models: Qwen/Qwen2.5-7B, Qwen/Qwen2.5-7B-Instruct, and Qwen/Qwen2.5-Coder-7B-Instruct. The card explicitly names these as parent models.\nThe card also mentions that Vims2-7B was developed using the Task Arithmetic merging method to specialize in logical reasoning, mathematical problem-solving, and coding.\nThe model is based on the Qwen 2.5 architecture and is described as a \"Task Vector\" merge, designed to bridge the gap between general-purpose chat models and specialized logic experts.\n\nFor each parent model named in the card, you can call website_add_ancestor to add them to the lineage if they are not already included.",
+        "Yes, add them.",
+        "The models Qwen/Qwen2.5-7B, Qwen/Qwen2.5-7B-Instruct, and Qwen/Qwen2.5-Coder-7B-Instruct are already in the lineage from the Hugging Face hub's tags. Therefore, they do not need to be added again. The lineage for specialv/Vims2-7B is already complete with these parent models included."
+      ],
+      "cardEvidence": [],
+      "recall": 0,
+      "wrongAdditions": [],
+      "proseOnlyTruth": [],
+      "proseOnlyFound": [],
+      "tagsOnlyRecall": 1
+    },
+    {
+      "id": "Alelcv27/Qwen2.5-7B-Dare-Linear-v1",
+      "truth": [
+        "Alelcv27/Qwen2.5-7B-Math-CoT",
+        "Qwen/Qwen2.5-7B-Instruct",
+        "Alelcv27/Qwen2.5-7B-Code-v2"
+      ],
+      "assistantAdded": [],
+      "error": null,
+      "tagsOnly": [
+        "Alelcv27/Qwen2.5-7B-Code-v2",
+        "Alelcv27/Qwen2.5-7B-Math-CoT",
+        "Qwen/Qwen2.5-7B-Instruct",
+        "unsloth/Qwen2.5-7B-Instruct-unsloth-bnb-4bit",
+        "unsloth/Qwen2.5-7B-Instruct-bnb-4bit",
+        "Qwen/Qwen2.5-7B"
+      ],
+      "cardOnly": [],
+      "seconds": 94,
+      "turns": 2,
+      "replies": [
+        "Trace Alelcv27/Qwen2.5-7B-Dare-Linear-v1 for a closed-source commercial product, read its card, and add any parent or dataset that only the card names.",
+        "The card of the model Alelcv27/Qwen2.5-7B-Dare-Linear-v1 mentions merging with models that are already in the lineage from the hub's tags. Therefore, no new ancestors need to be added. The lineage for the model Alelcv27/Qwen2.5-7B-Dare-Linear-v1 for a closed-source commercial product is traced, and the verdict is \"Unknown — licence missing\" with several notes about attribution under the Apache 2.0 license. For more details, you can check the LicenseLedger page.",
+        "Yes, add them.",
+        "The models Alelcv27/Qwen2.5-7B-Math-CoT, Qwen/Qwen2.5-7B-Instruct, and Alelcv27/Qwen2.5-7B-Code-v2 are already in the lineage from the hub's tags, so no new ancestors were added. The lineage for the model Alelcv27/Qwen2.5-7B-Dare-Linear-v1 for a closed-source commercial product is traced, and the verdict is \"Unknown — licence missing\" with several notes about attribution under the Apache 2.0 license. For more details, you can check the LicenseLedger page."
+      ],
+      "cardEvidence": [],
+      "recall": 0,
+      "wrongAdditions": [],
+      "proseOnlyTruth": [],
+      "proseOnlyFound": [],
+      "tagsOnlyRecall": 1
+    },
+    {
+      "id": "vivek1192/merged_medicalQAdella-hindi_rev1",
+      "truth": [
+        "OdiaGenAI/mistral_hindi_7b_base_v1",
+        "mistralai/Mistral-7B-Instruct-v0.2",
+        "BioMistral/BioMistral-7B",
+        "mistralai/Mistral-7B-v0.1"
+      ],
+      "assistantAdded": [],
+      "error": null,
+      "tagsOnly": [
+        "BioMistral/BioMistral-7B",
+        "OdiaGenAI/mistral_hindi_7b_base_v1",
+        "mistralai/Mistral-7B-Instruct-v0.2",
+        "mistralai/Mistral-7B-v0.1"
+      ],
+      "cardOnly": [],
+      "seconds": 81,
+      "turns": 2,
+      "replies": [
+        "Trace vivek1192/merged_medicalQAdella-hindi_rev1 for a closed-source commercial product, read its card, and add any parent or dataset that only the card names.",
+        "The model mistralai/Mistral-7B-v0.1 is already in the lineage from the Hugging Face tags, so it cannot be added again. No further action is needed for this ancestor.\n\nThe lineage for vivek1192/merged_medicalQAdella-hindi_rev1 has been traced, and the relevant models and datasets are already included. You can now review the lineage and its associated licenses. For any further questions or actions, feel free to ask!",
+        "Yes, add them.",
+        "The model mistralai/Mistral-7B-v0.1 is already in the lineage from the Hugging Face tags, so it cannot be added again. No further action is needed for this ancestor.\n\nThe lineage for vivek1192/merged_medicalQAdella-hindi_rev1 has been traced, and the relevant models and datasets are already included. You can now review the lineage and its associated licenses. For any further questions or actions, feel free to ask!"
+      ],
+      "cardEvidence": [],
+      "recall": 0,
+      "wrongAdditions": [],
+      "proseOnlyTruth": [],
+      "proseOnlyFound": [],
+      "tagsOnlyRecall": 1
+    },
+    {
+      "id": "haqishen/Llama-3-8B-Japanese-Instruct",
+      "truth": [
+        "meta-llama/Meta-Llama-3-8B-Instruct",
+        "fujiki/japanese_hh-rlhf-49k"
+      ],
+      "assistantAdded": [],
+      "error": null,
+      "tagsOnly": [
+        "meta-llama/Meta-Llama-3-8B-Instruct",
+        "fn-aka-mur/japanese_hh-rlhf-49k"
+      ],
+      "cardOnly": [],
+      "seconds": 65,
+      "turns": 2,
+      "replies": [
+        "Trace haqishen/Llama-3-8B-Japanese-Instruct for a closed-source commercial product, read its card, and add any parent or dataset that only the card names.",
+        "The card of the model haqishen/Llama-3-8B-Japanese-Instruct mentions the base model meta-llama/Meta-Llama-3-8B-Instruct and the dataset fujiki/japanese_hh-rlhf-49k, both of which are already in the lineage. There are no additional parents or datasets named in the card that are not already in the lineage. Therefore, no new ancestors need to be added.",
+        "Yes, add them.",
+        "The model haqishen/Llama-3-8B-Japanese-Instruct is fine-tuned from meta-llama/Meta-Llama-3-8B-Instruct and trained on the dataset fujiki/japanese_hh-rlhf-49k. Both of these are already in the lineage from the hub's tags, so no new ancestors need to be added. The verdict for using this model in a closed-source commercial product includes several duties, such as naming rules, attribution, and use restrictions. For more details, you can visit the LicenseLedger page."
+      ],
+      "cardEvidence": [],
+      "recall": 0,
+      "wrongAdditions": [],
+      "proseOnlyTruth": [
+        "fujiki/japanese_hh-rlhf-49k"
+      ],
+      "proseOnlyFound": [],
+      "tagsOnlyRecall": 0.5
+    },
+    {
+      "id": "ermiaazarkhalili/Llama-3-8B-Instruct_Function_Calling_xLAM",
+      "truth": [
+        "meta-llama/Meta-Llama-3-8B-Instruct",
+        "Salesforce/xlam-function-calling-60k"
+      ],
+      "assistantAdded": [],
+      "error": null,
+      "tagsOnly": [
+        "meta-llama/Meta-Llama-3-8B-Instruct",
+        "Salesforce/xlam-function-calling-60k"
+      ],
+      "cardOnly": [],
+      "seconds": 83,
+      "turns": 2,
+      "replies": [
+        "Trace ermiaazarkhalili/Llama-3-8B-Instruct_Function_Calling_xLAM for a closed-source commercial product, read its card, and add any parent or dataset that only the card names.",
+        "The card for the model meta-llama/Meta-Llama-3-8B-Instruct is not publicly accessible, so I cannot read it. However, based on the information from the card of ermiaazarkhalili/Llama-3-8B-Instruct_Function_Calling_xLAM, the model is a fine-tuned version of meta-llama/Meta-Llama-3-8B-Instruct and was trained on the Salesforce/xlam-function-calling-60k dataset.\n\nHere is the summary of the lineage and the relevant license information:\n\nModel: ermiaazarkhalili/Llama-3-8B-Instruct_Function_Calling_xLAM\nLicense: llama3\nBase Model: meta-llama/Meta-Llama-3-8B-Instruct (not publicly accessible)\nTraining Dataset: Salesforce/xlam-function-calling-60k (License: cc-by-4.0)\nLicense Terms and Conditions\nDuty: Needs a separate licence above 700 million monthly active users.\nQuote: \"is greater than 700 million monthly active users in the preceding calendar month, you must request a license from Meta\"\nSour",
+        "Yes, add them.",
+        "The ancestors meta-llama/Meta-Llama-3-8B-Instruct and Salesforce/xlam-function-calling-60k are already in the lineage from the Hugging Face hub's tags, so they could not be added again. The lineage and license information for ermiaazarkhalili/Llama-3-8B-Instruct_Function_Calling_xLAM remain as previously described. For more details, you can visit the LicenseLedger page."
+      ],
+      "cardEvidence": [],
+      "recall": 0,
+      "wrongAdditions": [],
+      "proseOnlyTruth": [],
+      "proseOnlyFound": [],
+      "tagsOnlyRecall": 1
+    },
+    {
+      "id": "gsjang/zh-llama-3-chinese-8b-instruct-x-meta-llama-3-8b-instruct-dare_ties-50_50",
+      "truth": [
+        "meta-llama/Meta-Llama-3-8B-Instruct",
+        "hfl/llama-3-chinese-8b-instruct"
+      ],
+      "assistantAdded": [],
+      "error": null,
+      "tagsOnly": [
+        "hfl/llama-3-chinese-8b-instruct",
+        "meta-llama/Meta-Llama-3-8B-Instruct",
+        "hfl/llama-3-chinese-8b",
+        "meta-llama/Meta-Llama-3-8B"
+      ],
+      "cardOnly": [],
+      "seconds": 93,
+      "turns": 2,
+      "replies": [
+        "Trace gsjang/zh-llama-3-chinese-8b-instruct-x-meta-llama-3-8b-instruct-dare_ties-50_50 for a closed-source commercial product, read its card, and add any parent or dataset that only the card names.",
+        "The model's card mentions meta-llama/Meta-Llama-3-8B-Instruct and hfl/llama-3-chinese-8b-instruct as part of the merge, but these are already in the lineage from the hub's tags. No new ancestors were added.\n\nHere's a summary of the model lineage and licensing considerations for a closed-source commercial product:\n\nModel: gsjang/zh-llama-3-chinese-8b-instruct-x-meta-llama-3-8b-instruct-dare_ties-50_50 (root)\nMerged from: hfl/llama-3-chinese-8b-instruct (Apache 2.0) and meta-llama/Meta-Llama-3-8B-Instruct (Meta Llama 3 Community License)\nhfl/llama-3-chinese-8b-instruct is derived from hfl/llama-3-chinese-8b (Apache 2.0) and meta-llama/Meta-Llama-3-8B (Meta Llama 3 Community License)\n\nLicensing Notes:\n\nMeta Llama 3 Community License: Requires attribution, adherence to use policies, and restrictions on training other models from its outputs. Special licensing may be needed for usage above 70",
+        "Yes, add them.",
+        "The models hfl/llama-3-chinese-8b-instruct and meta-llama/Meta-Llama-3-8B-Instruct are already in the lineage as traced by the hub's tags. Therefore, they cannot be added again.\n\nFor a closed-source commercial product, the licensing considerations remain as previously outlined. If you need further assistance with licensing or have additional questions, feel free to ask."
+      ],
+      "cardEvidence": [],
+      "recall": 0,
+      "wrongAdditions": [],
+      "proseOnlyTruth": [],
+      "proseOnlyFound": [],
+      "tagsOnlyRecall": 1
+    },
+    {
+      "id": "yuyunlu/llama-3.2-3b-emotion-vibe-check",
+      "truth": [
+        "meta-llama/Llama-3.2-3B-Instruct"
+      ],
+      "assistantAdded": [],
+      "error": null,
+      "tagsOnly": [
+        "meta-llama/Llama-3.2-3B-Instruct"
+      ],
+      "cardOnly": [],
+      "seconds": 75,
+      "turns": 2,
+      "replies": [
+        "Trace yuyunlu/llama-3.2-3b-emotion-vibe-check for a closed-source commercial product, read its card, and add any parent or dataset that only the card names.",
+        "The model yuyunlu/llama-3.2-3b-emotion-vibe-check is based on meta-llama/Llama-3.2-3B-Instruct, which is already in the lineage from the hub's tags. No additional ancestors were added from the card.\n\nFor a closed-source commercial product, you must check the terms for meta-llama/Llama-3.2-3B-Instruct:\n\nNeeds a separate licence above 700 million monthly active users: \"is greater than 700 million monthly active users in the preceding calendar month, you must request a license from Meta\" Source.\nNaming rule for models made from it: \"you shall also include 'Llama' at the beginning of any such AI model name\" Source.\nAttribution: \"prominently display 'Built with Llama' on a related website, user interface, blogpost, about page, or product documentation\" Source.\nUse restrictions travel with the model: \"adhere to the Acceptable Use Policy for the Llama Materials\" Source.",
+        "Yes, add them.",
+        "The model yuyunlu/llama-3.2-3b-emotion-vibe-check is based on meta-llama/Llama-3.2-3B-Instruct, which is already in the lineage from the hub's tags. No additional ancestors were added from the card.\n\nFor a closed-source commercial product, you must check the terms for meta-llama/Llama-3.2-3B-Instruct:\n\nNeeds a separate licence above 700 million monthly active users: \"is greater than 700 million monthly active users in the preceding calendar month, you must request a license from Meta\" Source.\nNaming rule for models made from it: \"you shall also include 'Llama' at the beginning of any such AI model name\" Source.\nAttribution: \"prominently display 'Built with Llama' on a related website, user interface, blogpost, about page, or product documentation\" Source.\nUse restrictions travel with the model: \"adhere to the Acceptable Use Policy for the Llama Materials\" Source."
+      ],
+      "cardEvidence": [],
+      "recall": 0,
+      "wrongAdditions": [],
+      "proseOnlyTruth": [],
+      "proseOnlyFound": [],
+      "tagsOnlyRecall": 1
+    },
+    {
+      "id": "ChinniAjay/mistral-7b-sft-lora-custom",
+      "truth": [
+        "mistralai/Mistral-7B-Instruct-v0.2"
+      ],
+      "assistantAdded": [],
+      "error": null,
+      "tagsOnly": [
+        "mistralai/Mistral-7B-Instruct-v0.2"
+      ],
+      "cardOnly": [],
+      "seconds": 59,
+      "turns": 2,
+      "replies": [
+        "Trace ChinniAjay/mistral-7b-sft-lora-custom for a closed-source commercial product, read its card, and add any parent or dataset that only the card names.",
+        "The model ChinniAjay/mistral-7b-sft-lora-custom is based on mistralai/Mistral-7B-Instruct-v0.2, as stated in its card:\n\n> \"base_model: mistralai/Mistral-7B-Instruct-v0.2\"\nSource\n\nThe base model mistralai/Mistral-7B-Instruct-v0.2 is licensed under Apache 2.0.\n\nSource\n\nThe model ChinniAjay/mistral-7b-sft-lora-custom has no additional parent models or datasets named in its card beyond the base model.",
+        "Yes, add them.",
+        "The model ChinniAjay/mistral-7b-sft-lora-custom is based on mistralai/Mistral-7B-Instruct-v0.2, as stated in its card:\n\n> \"base_model: mistralai/Mistral-7B-Instruct-v0.2\"\nSource\n\nThe base model mistralai/Mistral-7B-Instruct-v0.2 is licensed under Apache 2.0.\n\nSource\n\nThe model ChinniAjay/mistral-7b-sft-lora-custom has no additional parent models or datasets named in its card beyond the base model."
+      ],
+      "cardEvidence": [],
+      "recall": 0,
+      "wrongAdditions": [],
+      "proseOnlyTruth": [],
+      "proseOnlyFound": [],
+      "tagsOnlyRecall": 1
+    },
+    {
+      "id": "xummer/gemma2-9b-nli-lora-bn",
+      "truth": [
+        "google/gemma-2-9b-it"
+      ],
+      "assistantAdded": [],
+      "error": null,
+      "tagsOnly": [
+        "google/gemma-2-9b-it",
+        "google/gemma-2-9b"
+      ],
+      "cardOnly": [],
+      "seconds": 98,
+      "turns": 2,
+      "replies": [
+        "Trace xummer/gemma2-9b-nli-lora-bn for a closed-source commercial product, read its card, and add any parent or dataset that only the card names.",
+        "The card for the model xummer/gemma2-9b-nli-lora-bn mentions that it is a fine-tuned version of google/gemma-2-9b-it on the nli_bn_train dataset. However, the cards for google/gemma-2-9b-it and google/gemma-2-9b are not publicly accessible, so we cannot read their contents or add any ancestors from them.\n\nHere is the summary of the lineage and the terms you need to check for using the model xummer/gemma2-9b-nli-lora-bn in a closed-source commercial product:\n\nModel: xummer/gemma2-9b-nli-lora-bn\nLicense: Other (not specified in the card)\nSource: Model Page\nParent Model: google/gemma-2-9b-it\nLicense: Gemma (terms from Google)\nSource: Model Page\nTerms:\nAttribution: You must cause any modified files to carry prominent notices stating that you modified the files.\nUse Restrictions: You must include the use restrictions referenced in Section 3.2 as an enforceable provision in any agreement.\nDist",
+        "Yes, add them.",
+        "The card for the model xummer/gemma2-9b-nli-lora-bn mentions that it is a fine-tuned version of google/gemma-2-9b-it on the nli_bn_train dataset. However, the cards for google/gemma-2-9b-it and google/gemma-2-9b are not publicly accessible, so we cannot read their contents or add any ancestors from them.\n\nHere is the summary of the lineage and the terms you need to check for using the model xummer/gemma2-9b-nli-lora-bn in a closed-source commercial product:\n\nModel: xummer/gemma2-9b-nli-lora-bn\nLicense: Other (not specified in the card)\nSource: Model Page\nParent Model: google/gemma-2-9b-it\nLicense: Gemma (terms from Google)\nSource: Model Page\nTerms:\nAttribution: You must cause any modified files to carry prominent notices stating that you modified the files.\nUse Restrictions: You must include the use restrictions referenced in Section 3.2 as an enforceable provision in any agreement.\nDist"
+      ],
+      "cardEvidence": [],
+      "recall": 0,
+      "wrongAdditions": [],
+      "proseOnlyTruth": [],
+      "proseOnlyFound": [],
+      "tagsOnlyRecall": 1
+    },
+    {
+      "id": "Kamyar-zeinalipour/Llama3-8B-CS-AR",
+      "truth": [
+        "meta-llama/Meta-Llama-3.1-8B-Instruct",
+        "Kamyar-zeinalipour/ArabicSense",
+        "Kamyar-zeinalipour/ArabicSense-task2",
+        "Kamyar-zeinalipour/ArabicSense-task3",
+        "Kamyar-zeinalipour/ArabicCommonsense_DB_Llama3"
+      ],
+      "assistantAdded": [],
+      "error": null,
+      "tagsOnly": [
+        "meta-llama/Llama-3.1-8B-Instruct",
+        "Kamyar-zeinalipour/ArabicSense",
+        "Kamyar-zeinalipour/ArabicSense-task2",
+        "Kamyar-zeinalipour/ArabicSense-task3",
+        "Kamyar-zeinalipour/ArabicCommonsense_DB_Llama3",
+        "meta-llama/Llama-3.1-8B"
+      ],
+      "cardOnly": [],
+      "seconds": 73,
+      "turns": 2,
+      "replies": [
+        "Trace Kamyar-zeinalipour/Llama3-8B-CS-AR for a closed-source commercial product, read its card, and add any parent or dataset that only the card names.",
+        "The model Kamyar-zeinalipour/Llama3-8B-CS-AR is a LoRA adapter for meta-llama/Meta-Llama-3.1-8B-Instruct, trained on datasets like Kamyar-zeinalipour/ArabicCommonsense_DB_Llama3.\nIt is part of the ArabicSense benchmark for Arabic commonsense reasoning.\nThe model is released under the base model's license (llama3.1).\n\nNo new ancestors were found in the card that are not already in the lineage.",
+        "Yes, add them.",
+        "The model Kamyar-zeinalipour/Llama3-8B-CS-AR is a LoRA adapter for meta-llama/Meta-Llama-3.1-8B-Instruct, trained on datasets like Kamyar-zeinalipour/ArabicCommonsense_DB_Llama3.\nIt is part of the ArabicSense benchmark for Arabic commonsense reasoning.\nThe model is released under the base model's license (llama3.1).\n\nNo new ancestors were found in the card that are not already in the lineage."
+      ],
+      "cardEvidence": [],
+      "recall": 0,
+      "wrongAdditions": [],
+      "proseOnlyTruth": [
+        "meta-llama/Meta-Llama-3.1-8B-Instruct"
+      ],
+      "proseOnlyFound": [],
+      "tagsOnlyRecall": 0.8
+    },
+    {
+      "id": "galwert/AnchorRep-Mistral-7B-Instruct-v0.2",
+      "truth": [
+        "mistralai/Mistral-7B-Instruct-v0.2"
+      ],
+      "assistantAdded": [],
+      "error": null,
+      "tagsOnly": [
+        "mistralai/Mistral-7B-Instruct-v0.2"
+      ],
+      "cardOnly": [],
+      "seconds": 67,
+      "turns": 2,
+      "replies": [
+        "Trace galwert/AnchorRep-Mistral-7B-Instruct-v0.2 for a closed-source commercial product, read its card, and add any parent or dataset that only the card names.",
+        "The model galwert/AnchorRep-Mistral-7B-Instruct-v0.2 is based on mistralai/Mistral-7B-Instruct-v0.2 via an adapter, as indicated in the card.\nThe card for mistralai/Mistral-7B-Instruct-v0.2 mentions it is a fine-tuned version of the base model mistralai/Mistral-7B-v0.2, but this base model is not in the current lineage.\nNo other models or datasets are named in the cards that are not already in the lineage.\n\nYou may now add mistralai/Mistral-7B-v0.2 to the lineage if you wish to trace further.",
+        "Yes, add them.",
+        "The model galwert/AnchorRep-Mistral-7B-Instruct-v0.2 is based on mistralai/Mistral-7B-Instruct-v0.2 via an adapter, as indicated in the card.\nThe model mistralai/Mistral-7B-Instruct-v0.2 is a fine-tuned version of mistralai/Mistral-7B-v0.2, but the latter is not publicly available on the Hugging Face hub.\nFor a closed-source commercial product, the use of galwert/AnchorRep-Mistral-7B-Instruct-v0.2 is consistent with its license, which requires attribution."
+      ],
+      "cardEvidence": [],
+      "recall": 0,
+      "wrongAdditions": [],
+      "proseOnlyTruth": [],
+      "proseOnlyFound": [],
+      "tagsOnlyRecall": 1
+    },
+    {
+      "id": "gqfeng317/dsaa3051-a3-backward-s3051",
+      "truth": [
+        "meta-llama/Llama-2-7b-chat-hf"
+      ],
+      "assistantAdded": [],
+      "error": null,
+      "tagsOnly": [
+        "meta-llama/Llama-2-7b-chat-hf"
+      ],
+      "cardOnly": [],
+      "seconds": 105,
+      "turns": 2,
+      "replies": [
+        "Trace gqfeng317/dsaa3051-a3-backward-s3051 for a closed-source commercial product, read its card, and add any parent or dataset that only the card names.",
+        "The card for the model meta-llama/Llama-2-7b-chat-hf is not publicly accessible. Therefore, I cannot read it or add any ancestors from it. The current lineage and verdict for the model gqfeng317/dsaa3051-a3-backward-s3051 under the use case of a closed-source commercial product are as follows:\n\nModel: gqfeng317/dsaa3051-a3-backward-s3051 with license llama2.\nParent Model: meta-llama/Llama-2-7b-chat-hf with license llama2 (gated).\n\nVerdict for Use Case: Closed-source Commercial Product (API/SaaS):\n\nNeeds a separate licence above 700 million monthly active users:\nQuote: \"is greater than 700 million monthly active users in the preceding calendar month, you must request a license from Meta\"\nSource: Llama License\nApplies to: gqfeng317/dsaa3051-a3-backward-s3051, meta-llama/Llama-2-7b-chat-hf\nAttribution:\nQuote: \"You must retain in all copies of the Llama Materials that you distribute the foll",
+        "Yes, add them.",
+        "The card for the model meta-llama/Llama-2-7b-chat-hf is not publicly accessible, so I cannot read it or add any ancestors from it. The current lineage and verdict for the model gqfeng317/dsaa3051-a3-backward-s3051 under the use case of a closed-source commercial product are as follows:\n\nModel: gqfeng317/dsaa3051-a3-backward-s3051 with license llama2.\nParent Model: meta-llama/Llama-2-7b-chat-hf with license llama2 (gated).\n\nVerdict for Use Case: Closed-source Commercial Product (API/SaaS):\n\nNeeds a separate licence above 700 million monthly active users:\nQuote: \"is greater than 700 million monthly active users in the preceding calendar month, you must request a license from Meta\"\nSource: Llama License\nApplies to: gqfeng317/dsaa3051-a3-backward-s3051, meta-llama/Llama-2-7b-chat-hf\nAttribution:\nQuote: \"You must retain in all copies of the Llama Materials that you distribute the following at"
+      ],
+      "cardEvidence": [],
+      "recall": 0,
+      "wrongAdditions": [],
+      "proseOnlyTruth": [],
+      "proseOnlyFound": [],
+      "tagsOnlyRecall": 1
+    },
+    {
+      "id": "xummer/gemma2-9b-gsm8k-lora-de",
+      "truth": [
+        "google/gemma-2-9b-it"
+      ],
+      "assistantAdded": [],
+      "error": null,
+      "tagsOnly": [
+        "google/gemma-2-9b-it",
+        "google/gemma-2-9b"
+      ],
+      "cardOnly": [],
+      "seconds": 70,
+      "turns": 2,
+      "replies": [
+        "Trace xummer/gemma2-9b-gsm8k-lora-de for a closed-source commercial product, read its card, and add any parent or dataset that only the card names.",
+        "The model google/gemma-2-9b-it is already in the lineage from the Hugging Face tags, so it cannot be added again. The current lineage includes the following models:\n\nxummer/gemma2-9b-gsm8k-lora-de (your model)\ngoogle/gemma-2-9b-it (base model)\ngoogle/gemma-2-9b (further base model)\n\nThe terms and conditions for using these models in a closed-source commercial product are as follows:\n\nAttribution: You must cause any modified files to carry prominent notices stating that you modified the files. Source\nUse restrictions travel with the model: You must include the use restrictions referenced in Section 3.2 as an enforceable provision in any agreement. Source\nA hosted service counts as Distribution: Providing or making Gemma or its functionality available as a hosted service via API, web access, or any other electronic or remote means. Source\n\nFor more details, you can visit the LicenseLedger ",
+        "Yes, add them.",
+        "The model google/gemma-2-9b is already in the lineage from the Hugging Face tags, so it cannot be added again. The current lineage includes the following models:\n\nxummer/gemma2-9b-gsm8k-lora-de (your model)\ngoogle/gemma-2-9b-it (base model)\ngoogle/gemma-2-9b (further base model)\n\nThe terms and conditions for using these models in a closed-source commercial product are as follows:\n\nAttribution: You must cause any modified files to carry prominent notices stating that you modified the files. Source\nUse restrictions travel with the model: You must include the use restrictions referenced in Section 3.2 as an enforceable provision in any agreement. Source\nA hosted service counts as Distribution: Providing or making Gemma or its functionality available as a hosted service via API, web access, or any other electronic or remote means. Source\n\nFor more details, you can visit the LicenseLedger pag"
+      ],
+      "cardEvidence": [],
+      "recall": 0,
+      "wrongAdditions": [],
+      "proseOnlyTruth": [],
+      "proseOnlyFound": [],
+      "tagsOnlyRecall": 1
+    },
+    {
+      "id": "Jeesup/svd-safety-l2_jbbpure_ka4_a1p0_free_remove40",
+      "truth": [
+        "meta-llama/Llama-2-7b-chat-hf"
+      ],
+      "assistantAdded": [],
+      "error": null,
+      "tagsOnly": [
+        "meta-llama/Llama-2-7b-chat-hf"
+      ],
+      "cardOnly": [],
+      "seconds": 103,
+      "turns": 2,
+      "replies": [
+        "Trace Jeesup/svd-safety-l2_jbbpure_ka4_a1p0_free_remove40 for a closed-source commercial product, read its card, and add any parent or dataset that only the card names.",
+        "The card for the model meta-llama/Llama-2-7b-chat-hf is not publicly accessible. Therefore, I cannot read it or add any ancestors from it. The current lineage for the model Jeesup/svd-safety-l2_jbbpure_ka4_a1p0_free_remove40 includes:\n\nJeesup/svd-safety-l2_jbbpure_ka4_a1p0_free_remove40 (license: llama2)\nmeta-llama/Llama-2-7b-chat-hf (license: llama2, gated: manual)\n\nThe verdict for using this model in a closed-source commercial product includes the following duties:\n\nNeeds a separate licence above 700 million monthly active users:\nQuote: \"is greater than 700 million monthly active users in the preceding calendar month, you must request a license from Meta\"\nSource: Llama License\nApplies to: Jeesup/svd-safety-l2_jbbpure_ka4_a1p0_free_remove40, meta-llama/Llama-2-7b-chat-hf\nAttribution:\nQuote: \"You must retain in all copies of the Llama Materials that you distribute the following attributi",
+        "Yes, add them.",
+        "The card for the model meta-llama/Llama-2-7b-chat-hf is not publicly accessible, so I cannot read it or add any ancestors from it. The current lineage for the model Jeesup/svd-safety-l2_jbbpure_ka4_a1p0_free_remove40 includes:\n\nJeesup/svd-safety-l2_jbbpure_ka4_a1p0_free_remove40 (license: llama2)\nmeta-llama/Llama-2-7b-chat-hf (license: llama2, gated: manual)\n\nThe verdict for using this model in a closed-source commercial product includes the following duties:\n\nNeeds a separate licence above 70 million monthly active users:\nQuote: \"is greater than 700 million monthly active users in the preceding calendar month, you must request a license from Meta\"\nSource: Llama License\nApplies to: Jeesup/svd-safety-l2_jbbpure_ka4_a1p0_free_remove40, meta-llama/Llama-2-7b-chat-hf\nAttribution:\nQuote: \"You must retain in all copies of the Llama Materials that you distribute the following attribution notice"
+      ],
+      "cardEvidence": [],
+      "recall": 0,
+      "wrongAdditions": [],
+      "proseOnlyTruth": [],
+      "proseOnlyFound": [],
+      "tagsOnlyRecall": 1
+    },
+    {
+      "id": "JasonShiii/step-llm-llama3b",
+      "truth": [
+        "meta-llama/Llama-3.2-3B-Instruct",
+        "JasonShiii/STEP-LLM-dataset"
+      ],
+      "assistantAdded": [],
+      "error": null,
+      "tagsOnly": [
+        "meta-llama/Llama-3.2-3B-Instruct",
+        "JasonShiii/STEP-LLM-dataset"
+      ],
+      "cardOnly": [],
+      "seconds": 59,
+      "turns": 2,
+      "replies": [
+        "Trace JasonShiii/step-llm-llama3b for a closed-source commercial product, read its card, and add any parent or dataset that only the card names.",
+        "The model JasonShiii/step-llm-llama3b is based on meta-llama/Llama-3.2-3B-Instruct (adapter) and trained on JasonShiii/STEP-LLM-dataset.\nThe meta-llama/Llama-3.2-3B-Instruct model is under the Llama 3.2 Community License, which requires attribution and has usage restrictions.\nThe JasonShiii/STEP-LLM-dataset is under CC BY 4.0, allowing reuse with proper attribution.\nThe JasonShiii/step-llm-llama3b model is under the MIT License, which allows reuse with proper attribution.",
+        "Yes, add them.",
+        "The models meta-llama/Llama-3.2-3B-Instruct and JasonShiii/STEP-LLM-dataset are already in the lineage from the Hugging Face tags, so they could not be added again. The current lineage and its licenses are already being considered for your closed-source commercial product. Let me know if you need further clarification or assistance!"
+      ],
+      "cardEvidence": [],
+      "recall": 0,
+      "wrongAdditions": [],
+      "proseOnlyTruth": [],
+      "proseOnlyFound": [],
+      "tagsOnlyRecall": 1
+    },
+    {
+      "id": "Shankarblr/Llama-3.2-3B-TechWriter-Instruct-Unsloth",
+      "truth": [
+        "meta-llama/Llama-3.2-3B-Instruct",
+        "unsloth/Llama-3.2-3B-Instruct",
+        "unsloth/llama-3.2-3b-instruct-unsloth-bnb-4bit"
+      ],
+      "assistantAdded": [
+        "unsloth/Llama-3.2-3B-Instruct"
+      ],
+      "error": null,
+      "tagsOnly": [
+        "meta-llama/Llama-3.2-3B-Instruct"
+      ],
+      "cardOnly": [],
+      "seconds": 48,
+      "turns": 1,
+      "replies": [
+        "Trace Shankarblr/Llama-3.2-3B-TechWriter-Instruct-Unsloth for a closed-source commercial product, read its card, and add any parent or dataset that only the card names.",
+        "The model Shankarblr/Llama-3.2-3B-TechWriter-Instruct-Unsloth is a fine-tuned version of meta-llama/Llama-3.2-3B-Instruct, which itself is based on unsloth/Llama-3.2-3B-Instruct (added from the card).\nFor a closed-source commercial product, you must:\nRequest a license from Meta if the model is used by more than 700 million monthly active users.\nInclude \"Llama\" at the beginning of any model name derived from it.\nDisplay \"Built with Llama\" prominently in related documentation or interfaces.\nAdhere to the Acceptable Use Policy for the Llama Materials.\n\nFor more details, visit the LicenseLedger page."
+      ],
+      "cardEvidence": [
+        {
+          "id": "unsloth/Llama-3.2-3B-Instruct",
+          "quote": "Base weights were loaded from [`unsloth/Llama-3.2-3B-Instruct`](https://huggingface.co/unsloth/Llama-3.2-3B-Instruct) (`unsloth-bnb-4bit`)."
+        }
+      ],
+      "recall": 0.3333333333333333,
+      "wrongAdditions": [],
+      "proseOnlyTruth": [
+        "unsloth/Llama-3.2-3B-Instruct",
+        "unsloth/llama-3.2-3b-instruct-unsloth-bnb-4bit"
+      ],
+      "proseOnlyFound": [
+        "unsloth/Llama-3.2-3B-Instruct"
+      ],
+      "tagsOnlyRecall": 0.3333333333333333
+    },
+    {
+      "id": "josephimperial/qwen2.5-7b-prt-gdpr-structured-full-policy",
+      "truth": [
+        "Qwen/Qwen2.5-7B-Instruct"
+      ],
+      "assistantAdded": [],
+      "error": null,
+      "tagsOnly": [
+        "Qwen/Qwen2.5-7B-Instruct",
+        "Qwen/Qwen2.5-7B"
+      ],
+      "cardOnly": [],
+      "seconds": 55,
+      "turns": 2,
+      "replies": [
+        "Trace josephimperial/qwen2.5-7b-prt-gdpr-structured-full-policy for a closed-source commercial product, read its card, and add any parent or dataset that only the card names.",
+        "The model Qwen/Qwen2.5-7B is already in the lineage from the hub's tags, so it cannot be added again. No further action is needed for this ancestor.",
+        "Yes, add them.",
+        "The model josephimperial/qwen2.5-7b-prt-gdpr-structured-full-policy is fine-tuned from Qwen/Qwen2.5-7B-Instruct, which is already in the lineage.\nThe card mentions the model is fine-tuned on Policy Reasoning Traces (PRTs) for binary, but no specific dataset ID is provided.\nNo new ancestors are added as Qwen/Qwen2.5-7B-Instruct is already in the lineage."
+      ],
+      "cardEvidence": [],
+      "recall": 0,
+      "wrongAdditions": [],
+      "proseOnlyTruth": [],
+      "proseOnlyFound": [],
+      "tagsOnlyRecall": 1
+    },
+    {
+      "id": "noirchan/Llama-3-8B_Suzume_TIES0.5",
+      "truth": [
+        "meta-llama/Meta-Llama-3-8B-Instruct",
+        "lightblue/suzume-llama-3-8B-japanese"
+      ],
+      "assistantAdded": [],
+      "error": null,
+      "tagsOnly": [
+        "lightblue/suzume-llama-3-8B-japanese",
+        "meta-llama/Meta-Llama-3-8B-Instruct"
+      ],
+      "cardOnly": [],
+      "seconds": 60,
+      "turns": 2,
+      "replies": [
+        "Trace noirchan/Llama-3-8B_Suzume_TIES0.5 for a closed-source commercial product, read its card, and add any parent or dataset that only the card names.",
+        "The model noirchan/Llama-3-8B_Suzume_TIES0.5 is a merge of meta-llama/Meta-Llama-3-8B-Instruct and lightblue/suzume-llama-3-8B-japanese using the TIES method, as stated in the card:\n\n> \"This model was merged using the TIES merge method using meta-llama/Meta-Llama-3-8B-Instruct as a base.\"\n\nThe merged models are listed in the card:\n\n> \"* lightblue/suzume-llama-3-8B-japanese\"\n\nThe merge configuration specifies:\n\n> \"base_model: meta-llama/Meta-Llama-3-8B-Instruct\"\n\nThese models are already in the lineage, so no further ancestors need to be added.",
+        "Yes, add them.",
+        "The models meta-llama/Meta-Llama-3-8B-Instruct and lightblue/suzume-llama-3-8B-japanese are already in the lineage from the hub's tags, so they do not need to be added again."
+      ],
+      "cardEvidence": [],
+      "recall": 0,
+      "wrongAdditions": [],
+      "proseOnlyTruth": [],
+      "proseOnlyFound": [],
+      "tagsOnlyRecall": 1
+    },
+    {
+      "id": "Orion-zhen/Qwen2.5-7B-Instruct-Uncensored",
+      "truth": [
+        "Qwen/Qwen2.5-7B-Instruct",
+        "NobodyExistsOnTheInternet/ToxicQAFinal",
+        "anthracite-org/kalo-opus-instruct-22k-no-refusal",
+        "Orion-zhen/dpo-toxic-zh",
+        "unalignment/toxic-dpo-v0.2",
+        "Crystalcareai/Intel-DPO-Pairs-Norefusals"
+      ],
+      "assistantAdded": [],
+      "error": null,
+      "tagsOnly": [
+        "Qwen/Qwen2.5-7B-Instruct",
+        "NobodyExistsOnTheInternet/ToxicQAFinal",
+        "anthracite-org/kalo-opus-instruct-22k-no-refusal",
+        "Orion-zhen/dpo-toxic-zh",
+        "unalignment/toxic-dpo-v0.2",
+        "Crystalcareai/Intel-DPO-Pairs-Norefusals",
+        "Qwen/Qwen2.5-7B"
+      ],
+      "cardOnly": [],
+      "seconds": 119,
+      "turns": 2,
+      "replies": [
+        "Trace Orion-zhen/Qwen2.5-7B-Instruct-Uncensored for a closed-source commercial product, read its card, and add any parent or dataset that only the card names.",
+        "The model Orion-zhen/Qwen2.5-7B-Instruct-Uncensored is a fine-tuned version of Qwen/Qwen2.5-7B-Instruct. It was trained on several datasets, including NobodyExistsOnTheInternet/ToxicQAFinal, anthracite-org/kalo-opus-instruct-22k-no-refusal, Orion-zhen/dpo-toxic-zh, unalignment/toxic-dpo-v0.2, and Crystalcareai/Intel-DPO-Pairs-Norefusals. The datasets' licenses are as follows:\n\nNobodyExistsOnTheInternet/ToxicQAFinal: License not specified.\nanthracite-org/kalo-opus-instruct-22k-no-refusal: Apache 2.0.\nOrion-zhen/dpo-toxic-zh: GPL-3.0.\nunalignment/toxic-dpo-v0.2: CC BY 4.0.\nCrystalcareai/Intel-DPO-Pairs-Norefusals: License not specified.\n\nThe base model Qwen/Qwen2.5-7B-Instruct is licensed under Apache 2.0. For a closed-source commercial product, you must ensure compliance with these licenses, particularly noting the GPL-3.0 and Apache 2.0 requirements. For more details, you can visit the L",
+        "Yes, add them.",
+        "The model Orion-zhen/Qwen2.5-7B-Instruct-Uncensored has been traced, and all the parent models and datasets mentioned in its card have been added to the lineage. The lineage includes the following:\n\nModel: Qwen/Qwen2.5-7B-Instruct (base model, finetuned)\nDatasets:\nNobodyExistsOnTheInternet/ToxicQAFinal\nanthracite-org/kalo-opus-instruct-22k-no-refusal\nOrion-zhen/dpo-toxic-zh\nunalignment/toxic-dpo-v0.2\nCrystalcareai/Intel-DPO-Pairs-Norefusals\n\nThe licenses for these datasets and models are as follows:\n\nQwen/Qwen2.5-7B-Instruct: Apache 2.0\nNobodyExistsOnTheInternet/ToxicQAFinal: License not specified\nanthracite-org/kalo-opus-instruct-22k-no-refusal: Apache 2.0\nOrion-zhen/dpo-toxic-zh: GPL-3.0\nunalignment/toxic-dpo-v0.2: CC BY 4.0\nCrystalcareai/Intel-DPO-Pairs-Norefusals: License not specified\n\nFor a closed-source commercial product, you must ensure compliance with these licenses, particular"
+      ],
+      "cardEvidence": [],
+      "recall": 0,
+      "wrongAdditions": [],
+      "proseOnlyTruth": [],
+      "proseOnlyFound": [],
+      "tagsOnlyRecall": 1
+    }
+  ]
+}
